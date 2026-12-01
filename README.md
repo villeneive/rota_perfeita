@@ -3,40 +3,40 @@
 Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de Controle Logística com IA Preditiva, Gêmeo Digital, Telemetria Satelital LEO e Multimídia de Cabine).
 
 - **Aplicação Web Pronta (HTML + CSS + JS Externos):** [`index.html`](./index.html) · [`style.css`](./style.css) · [`script.js`](./script.js)
-- **Proposta Comercial Detalhada (Teto `R$ 12M` · 650 Caminhões · Equipe Truck Tracker):** [`PROPOSTA_ORCAMENTARIA_12M.md`](./PROPOSTA_ORCAMENTARIA_12M.md)
 
 ---
 
-## 1. Proposta Comercial e Justificativa Técnica (Equipe Truck Tracker)
+## 1. Proposta Comercial e Justificativa Técnica
 
-### 1.1 Problema vs. Solução (Base: Modernização de 650 Caminhões Pesados)
+### 1.1 Problema vs. Solução (Base: Frota de 500 Caminhões Pesados)
 
-| Dor Operacional | Solução Rota Perfeita (Truck Tracker) | Impacto / ROI Mensurável |
+| Dor Operacional | Solução Rota Perfeita | Impacto / ROI Mensurável |
 |---|---|---|
-| Alto consumo de diesel e desgaste prematuro | Telemetria OBD-II/CAN J1939 + sensores capacitivos de tanque + Copiloto Eco-Driving IA GOAT | Economia conservadora de **-8,5% a -18,8%** em diesel (`R$ 1,18M/mês`) |
-| Frete morto (retorno vazio ~38% das viagens) | Motor geoespacial de Match de Retorno em tempo real no corredor da rota | Alocação de retorno elevando margem líquida (`+R$ 585 mil/mês`) |
-| Roubo de carga e sinistros climáticos | Bloqueio dinâmico de rodovias por mancha criminal horária + radar meteorológico + trava eletrônica | **-92% em sinistros** e queda em manutenção corretiva/seguro (`+R$ 347,5 mil/mês`) |
+| Alto consumo de diesel e desgaste prematuro | Telemetria OBD-II/CAN J1939 + sensores capacitivos de tanque + Copiloto Eco-Driving IA GOAT | Redução de R$ 5,94/km para **R$ 4,82/km** (-18,8% a -21%) |
+| Frete morto (retorno vazio ~38% das viagens) | Motor geoespacial de Match de Retorno em tempo real no corredor da rota | Ocupação de retorno elevada para **>94%** (+28% margem líquida) |
+| Roubo de carga e sinistros climáticos | Bloqueio dinâmico de rodovias por mancha criminal horária + radar meteorológico + trava satelital | **-92% em sinistros** e -35% no prêmio de seguro (RCTR-C/RC-DC) |
 | Ociosidade por Lei do Descanso (Lei 13.103/2015) | Orquestração *drop-and-hook* em Hubs de revezamento (troca de carreta/motorista) | Ativo rodando **22h/dia** legalmente (+40% giro de frota) |
 | Restrições urbanas de peso (ZMRC) e quebras | Sugestão automática de baldeação p/ VUC + Manutenção Preditiva via Gêmeo Digital | **-78% em panes na estrada** e -22% no custo de última milha |
 
-- **Payback Estimado:** 5,6 meses | **ROI Líquido no Ano 1:** 114,1% (benefício operacional consolidado de `R$ 25,35 milhões/ano` na frota de 650 caminhões).
+- **Payback Estimado:** 7,4 meses | **ROI em 24 meses:** 342% (economia líquida anual projetada: R$ 54,8 milhões).
 
 ### 1.2 Stack Tecnológica Enterprise
 
-- **IA Preditiva ("IA GOAT") & Roteirização:** Cluster Cloud GPU sob demanda + otimização VRP dinâmica (`< 500 ms`) + PyTorch / TensorRT + mensageria MQTT/Kafka.
-- **Digital Twin (Gêmeo Digital):** Réplica 1:1 sincronizada por veículo (motor, freios, pneus TPMS, suspensão e consumo).
-- **Telemetria IoT & Borda (Edge AI):** Gateway embarcado CAN-Bus SAE J1939 / OBD-II + sonda capacitiva de diesel + **RotaCAM** (MDVR SSD + 4 câmeras IP68 Full-HD IR com visão computacional ADAS/DMS).
-- **Conectividade Híbrida Realista:** Dual-SIM 5G/4G Multi-Operadora + contingência satelital M2M nos **650 caminhões**, somada a **100 antenas satelitais LEO (Starlink Mobilidade)** dedicadas à subfrota de rotas críticas sem cobertura celular (Norte/Centro-Oeste).
-- **Segurança & Cabine:** mTLS 1.3 + AES-256-GCM; Central Multimídia industrial 10" antirreflexo 24V (padrão CarPlay) com GPS offline e comando de voz.
+- **IA Preditiva ("IA GOAT") & Roteirização:** Cluster Cloud GPU NVIDIA H200 + NVIDIA cuOpt (VRP dinâmico `< 500 ms`) + PyTorch / TensorRT + Apache Kafka & Apache Flink.
+- **Digital Twin (Gêmeo Digital):** NVIDIA Omniverse / Azure Digital Twins sincronizado a 10 Hz por veículo (motor, freios, pneus TPMS, suspensão e consumo).
+- **Telemetria IoT & Borda (Edge AI):** Módulo embarcado NVIDIA Jetson Orin Nano + interface CAN-Bus SAE J1939 / OBD-II + sensor ultrassônico/capacitivo de diesel (`±0,2%`) + **RotaCAM** (4 câmeras PoE Full-HD IR com visão computacional ADAS/DMS).
+- **Conectividade Híbrida:** Antenas planas **Starlink Flat High Performance (LEO)** em movimento + Dual-SIM 5G Multi-Operadora com failover SD-WAN sub-segundo + cache SQLite criptografado em borda.
+- **Segurança & Cabine:** HSM Automotivo TPM 2.0, mTLS 1.3 + AES-256-GCM; Central Multimídia 10" antirreflexo Android Automotive com síntese e comando de voz offline.
 
-### 1.3 Orçamento Consolidado — Ano 1 (Teto `R$ 12M` · 650 Caminhões Equipados)
+### 1.3 Orçamento Estimado — Ano 1 (500 Caminhões)
 
-| Bloco Orçamentário | Investimento (Ano 1) | % | Justificativa Técnica e Comercial |
-|---|---:|---:|---|
-| **A. Tecnologia Embarcada nos Caminhões (650 un.)** | `R$ 7.704.500,00` | 65,1% | Multimídia 10" CarPlay, gateway CAN/Edge AI, 4 câmeras RotaCAM SSD, sensores IoT, Dual-SIM 5G/Satélite M2M, 100 terminais LEO, instalação 24V e 20 kits reserva (`R$ 11.853,08`/caminhão). |
-| **B. Infraestrutura Cloud, GPU & APIs (12m)** | `R$ 1.056.000,00` | 8,9% | Cluster Cloud/GPU elástico, licenças Google Maps Routes/Traffic API, radar climático/risco e mensageria IoT segura (`R$ 88.000,00`/mês). |
-| **C. Equipe Truck Tracker (Aplicações, IA & SaaS)** | `R$ 3.078.000,00` | 26,0% | Desenvolvimento Torre Web, App CarPlay/CAN, IA Preditiva, rollout em pátio e licença SaaS + suporte 24x7 (`R$ 110`/cam/mês), gerando **`R$ 1.222.000,00` de lucro líquido** p/ a Truck Tracker no Ano 1 + ARR de `R$ 858 mil/ano`. |
-| **Total Global Turnkey (Ano 1)** | **`R$ 11.838.500,00`** | **100%** | **Respeita o teto de `R$ 12.000.000,00` (folga de `R$ 161.500,00`) com foco em volume de caminhões.** |
+| Categoria | Investimento (Ano 1) | Justificativa Técnica |
+|---|---|---|
+| Infraestrutura Cloud & Cluster GPU IA | R$ 4.800.000 | Instâncias NVIDIA H200 redundantes multi-região, streaming Kafka/Flink e réplicas Digital Twin em tempo real (`<500 ms` p99). |
+| Hardware IoT, RotaCAM & Satélite LEO | R$ 11.250.000 | Kits por caminhão (Jetson Orin Edge, terminal Starlink móvel, 4 câmeras RotaCAM IR, leitor CAN J1939, sensores de tanque e TPM 2.0). |
+| Desenvolvimento & Engenharia Sênior | R$ 6.400.000 | Squads dedicadas (Arquitetura Distribuída, MLOps/Visão Computacional, Engenharia Embarcada CAN, UX Cabine Nielsen, SecOps). |
+| Licenças de APIs & Dados Externos | R$ 1.550.000 | Mapas HD logísticos (restrição de altura/peso/pedágio por eixo), radar meteorológico hiperlocal, bases de inteligência criminal SSP/seguradoras e bolsas de frete. |
+| **Total CAPEX + OPEX Ano 1** | **R$ 24.000.000** | **Retorno bruto anual de ~R$ 54,8M em economia de diesel, frete de retorno e queda de sinistralidade.** |
 
 ### 1.4 Cronograma Macro de Execução (12 Sprints / 24 Semanas)
 
@@ -45,7 +45,7 @@ Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de 
 | 1. Fundação & Telemetria Edge | Sprints 1–3 | Ingestão CAN/OBD-II + sensores de tanque, failover 5G/Starlink e segurança mTLS/TPM 2.0 | Telemetria Real-Time |
 | 2. Gêmeo Digital & IA GOAT | Sprints 4–6 | Réplica Digital Twin da frota, modelos preditivos de falha/consumo e motor NVIDIA cuOpt (`<500 ms`) | Motor Preditivo Ativo |
 | 3. Reversa, Hubs & Risco | Sprints 7–9 | Match de frete de retorno, orquestrador de revezamento/baldeação VUC e bloqueio dinâmico de risco | Torre de Controle Web |
-| 4. Cabine UX & Rollout Nacional | Sprints 10–12 | Multimídia GPS + RotaCAM validado pelas Heurísticas de Nielsen, piloto em 50 carretas e escala p/ 650 caminhões | **Go-Live Nacional** |
+| 4. Cabine UX & Rollout Nacional | Sprints 10–12 | Multimídia GPS + RotaCAM validado pelas Heurísticas de Nielsen, piloto em 50 carretas e escala p/ 500 | **Go-Live Nacional** |
 
 ---
 
@@ -95,36 +95,71 @@ $$SR(t) = \min\Big(100,\; 100 \cdot \big(0{,}35 \cdot I_{crim}(r,h) + 0{,}25 \cd
 ### 3.1 Diagrama de Casos de Uso
 ```mermaid
 flowchart LR
-  MOT["Ator: Motorista"]
-  TOR["Ator: Torre de Controle"]
-  GOAT["Ator: IA GOAT (GPU)"]
-  IOT["Ator: Sensores IoT / OBD-II / Starlink"]
+  MOT(["Motorista"])
+  TOR(["Operador da Torre de Controle"])
+  GOAT(["Motor IA GOAT - Cloud GPU"])
+  IOT(["Sensores IoT / OBD-II / RotaCAM"])
+  EXT(["APIs Externas - Mapas, Clima, Risco"])
 
   subgraph RP["Sistema Rota Perfeita"]
-    UC1["UC01: Calcular Custo Real R$/km por Carga"]
-    UC2["UC02: Sugerir Baldeação p/ VUC Urbano"]
-    UC3["UC03: Guiar Condução Eco-Driving e Prever Falhas"]
-    UC4["UC04: Alocar Frete de Retorno (Zero Frete Morto)"]
-    UC5["UC05: Orquestrar Revezamento em Hub (Lei Descanso)"]
-    UC6["UC06: Bloquear Rota de Risco por Horário/Clima"]
-    UC7["UC07: Navegar via Multimídia e RotaCAM 4 Câmeras"]
+    subgraph MOD1["Modulo 1: Telemetria e Custos"]
+      UC01["UC01: Calcular Custo Real R$/km por Carga"]
+      UC02["UC02: Sugerir e Autorizar Baldeacao VUC"]
+      UC03["UC03: Planejar Rota Customizada"]
+    end
+
+    subgraph MOD2["Modulo 2: IA GOAT e Gemeo Digital"]
+      UC04["UC04: Orientar Conducao Eco-Driving"]
+      UC05["UC05: Monitorar Integridade de Pecas 8 Subsistemas"]
+      UC06["UC06: Prever Falha e Agendar Check-up em Hub"]
+    end
+
+    subgraph MOD3["Modulo 3: Logistica Reversa e Risco"]
+      UC07["UC07: Alocar Frete de Retorno - Zero Frete Morto"]
+      UC08["UC08: Orquestrar Revezamento em Hub - Lei Descanso"]
+      UC09["UC09: Bloquear Rota Perigosa e Recalcular Desvio"]
+    end
+
+    subgraph MOD4["Modulo 4: Central Multimidia CarPlay"]
+      UC10["UC10: Navegar Turn-by-Turn com Guia de Voz"]
+      UC11["UC11: Visualizar 4 Cameras RotaCAM"]
+      UC12["UC12: Acionar Torre, SOS ou Aviso a Familia"]
+    end
   end
 
-  IOT --> UC1
-  IOT --> UC3
-  GOAT --> UC1
-  GOAT --> UC2
-  GOAT --> UC3
-  GOAT --> UC4
-  GOAT --> UC5
-  GOAT --> UC6
-  TOR --> UC2
-  TOR --> UC4
-  TOR --> UC5
-  TOR --> UC6
-  MOT --> UC3
-  MOT --> UC5
-  MOT --> UC7
+  IOT --> UC01
+  IOT --> UC05
+  IOT --> UC11
+
+  EXT --> UC03
+  EXT --> UC07
+  EXT --> UC09
+
+  GOAT --> UC01
+  GOAT --> UC02
+  GOAT --> UC04
+  GOAT --> UC06
+  GOAT --> UC07
+  GOAT --> UC08
+  GOAT --> UC09
+
+  TOR --> UC01
+  TOR --> UC02
+  TOR --> UC03
+  TOR --> UC05
+  TOR --> UC06
+  TOR --> UC07
+  TOR --> UC08
+  TOR --> UC09
+
+  MOT --> UC04
+  MOT --> UC08
+  MOT --> UC10
+  MOT --> UC11
+  MOT --> UC12
+
+  UC05 -. "<<extend>> anomalia termica/desgaste" .-> UC06
+  UC09 -. "<<include>> alerta prioritario" .-> UC10
 ```
 
 ### 3.2 Diagrama de Classes
@@ -133,12 +168,25 @@ classDiagram
   class Caminhao {
     +String idVeiculo
     +String placa
-    +String tipo Conjunto_VUC
+    +String modelo
+    +String tipoConjunto
     +Float pesoAtualTons
     +Float capacidadeMaxTons
-    +String linkAtivo_5G_Starlink
-    +calcularCustoAtualKm() Float
-    +solicitarBaldeacaoVUC() Boolean
+    +Float consumoMedioKmL
+    +Float custoAtualKm
+    +String statusOperacional
+    +String linkConectividade
+    +calcularCustoRealKm() Float
+    +atualizarPosicaoGPS(Float lat, Float lng) Void
+  }
+
+  class Motorista {
+    +String idMotorista
+    +String nome
+    +String categoriaCNH
+    +Int minutosAteDescanso
+    +confirmarOrientacaoIA(String alertaId) Void
+    +acionarSOS() Void
   }
 
   class TelemetriaOBD {
@@ -146,88 +194,211 @@ classDiagram
     +Float nivelTanqueLitros
     +Float consumoInstantaneoKmL
     +Int rpmMotor
+    +Float velocidadeKmh
     +Float tempFreiosC
-    +lerBarramentoCAN() TelemetriaOBD
+    +Float pressaoPneusPSI
+    +coletarPacoteCAN10Hz() TelemetriaOBD
+    +criptografarPayloadAES256() ByteArray
   }
 
   class GemeoDigital {
     +String idReplica
-    +Float indiceSaudeMecanica
-    +Float desgastePrevistoFreios
-    +simularViagemPrevia(Rota) Float
-    +preverFalhaMecanica() AlertaCabine
+    +Float integridadeGeralPct
+    +DateTime ultimaSincronizacao
+    +simularViagem(Rota rota) Float
+    +avaliarSaudeSubsistemas() List~SubsistemaPeca~
+    +gerarOrdemPreventiva(HubRevezamento hub) Void
+  }
+
+  class SubsistemaPeca {
+    +Int numero
+    +String chave
+    +String nome
+    +Int integridadePct
+    +String leituraPrincipal
+    +String parecerIA
+    +detectarAnomalia() Boolean
   }
 
   class Rota {
     +String idRota
-    +List~Trecho~ trechos
+    +String origem
+    +String destino
     +Float distanciaTotalKm
     +Float custoTotalLiquido
     +Int scoreRiscoAtual
-    +aplicarDesvioSeguro(List~Trecho~) Void
+    +List~Trecho~ trechos
+    +aplicarDesvioSeguro(List~Trecho~ desvio) Void
+    +calcularETA(Float velocidadeMedia) String
+  }
+
+  class Trecho {
+    +String rodovia
+    +Float distanciaMetros
+    +Float indiceRelevo
+    +Float indiceCriminalidade
+    +Float indiceClima
+    +Boolean bloqueado
   }
 
   class MotorIAGoat {
-    +Int latenciaMs
-    +recalcularRotaSub500ms(Caminhao, Rota) Rota
-    +avaliarRiscoHorarioClima(Rota, Int) Int
-    +buscarMatchRetorno(Caminhao) FreteRetorno
-    +orquestrarHubRevezamento(Caminhao, Caminhao) HubRevezamento
+    +Int latenciaMediaMs
+    +calcularCustoRota(Caminhao cam, Rota rota) Float
+    +calcularScoreRisco(Trecho trecho, Int hora) Int
+    +recalcularRotaSub500ms(Caminhao cam, Rota rota) Rota
+    +buscarMatchRetorno(Caminhao cam) FreteRetorno
+    +sugerirBaldeacaoVUC(Caminhao cam) OrdemBaldeacaoVUC
+    +orquestrarHub(Caminhao camA, Caminhao camB) HubRevezamento
   }
 
   class FreteRetorno {
     +String idCarga
-    +String origemColeta
+    +String localColeta
     +Float pesoTons
-    +Float receitaLiquida
-    +alocarAoVeiculo(Caminhao) Void
+    +Float receitaLiquidaBRL
+    +Boolean alocado
+    +alocarAoCaminhao(Caminhao cam) Void
   }
 
   class HubRevezamento {
     +String idHub
+    +String nomeLocal
     +String rodoviaKm
     +DateTime janelaEncontro
-    +validarLeiDescanso(String) Boolean
-    +registrarTrocaCarreta(Caminhao, Caminhao) Void
+    +validarLeiDescanso(Motorista mot) Boolean
+    +registrarTrocaCarreta(Caminhao camA, Caminhao camB) Void
+  }
+
+  class OrdemBaldeacaoVUC {
+    +String idOrdem
+    +String hubUrbano
+    +Int quantidadeVUCs
+    +Float economiaEstimadaBRL
+    +Boolean autorizada
+    +autorizarTransferencia() Void
+  }
+
+  class CentralCarPlay {
+    +String modoTela
+    +Boolean modo3D
+    +Boolean vozAtiva
+    +exibirAlertaPrioritario(AlertaCabine alerta) Void
+    +lerInstrucaoPorVoz(String texto) Void
+    +alternarCameraRotaCAM(Int canal) Void
   }
 
   class AlertaCabine {
-    +String tipo Eco_Seguranca_Hub
+    +String idAlerta
+    +String categoria
     +String mensagemSimples
-    +Boolean leituraVozAtiva
-    +exibirNoMultimidia() Void
+    +Int prioridade
+    +Boolean confirmado
   }
 
-  Caminhao "1" *-- "1" TelemetriaOBD : coleta 10Hz
+  Caminhao "1" --> "1" Motorista : conduzidoPor
+  Caminhao "1" *-- "1" TelemetriaOBD : coleta10Hz
   Caminhao "1" -- "1" GemeoDigital : sincroniza
+  GemeoDigital "1" *-- "8" SubsistemaPeca : monitora
   Caminhao "1" --> "1" Rota : percorre
+  Rota "1" *-- "1..*" Trecho : compostaPor
+  Caminhao "1" *-- "1" CentralCarPlay : embarca
+  CentralCarPlay "1" o-- "0..*" AlertaCabine : exibe
   MotorIAGoat ..> Rota : otimiza
   MotorIAGoat ..> FreteRetorno : aloca
   MotorIAGoat ..> HubRevezamento : agenda
+  MotorIAGoat ..> OrdemBaldeacaoVUC : recomenda
   MotorIAGoat ..> AlertaCabine : emite
 ```
 
-### 3.3 Diagrama de Sequência (Recálculo `<500 ms` por Risco ou Frete de Retorno)
+### 3.3 Diagrama de Sequência (Recálculo `<500 ms` por Risco, Frete de Retorno ou Falha Preditiva)
 ```mermaid
 sequenceDiagram
   autonumber
-  participant IOT as Sensores OBD-II & Starlink
-  participant TWIN as Gêmeo Digital (Cloud)
+  participant IOT as Sensores OBD-II / Starlink
+  participant TWIN as Gemeo Digital (Cloud)
   participant GOAT as Motor IA GOAT (GPU)
   participant TORRE as Torre de Controle Web
-  participant CAB as Multimídia Motorista
+  participant CAR as Central CarPlay (Cabine)
 
-  IOT->>TWIN: Stream mTLS (GPS, Peso PBTC, RPM, Clima Local)
-  TWIN->>GOAT: Atualiza estado da frota + consulta Risco/Bolsas Frete
-  alt Score de Risco >= 70 (Ex: BR-X às 22h + Chuva Intensa)
-    GOAT->>GOAT: Bloqueia trecho crítico e recalcula grafo (<500ms)
-    GOAT-->>TORRE: Atualiza Mapa Brasil + KPI Risco (86 -> 19/100)
-    GOAT-->>CAB: Push Alerta Simples + Voz ("Evitando BR-X p/ sua segurança")
-    CAB-->>IOT: Confirma recebimento via link redundante LEO/5G
-  else Caminhão Vazio Detectado (Frete Morto no Retorno)
-    GOAT->>GOAT: Match geoespacial de carga no raio da rota (<500ms)
-    GOAT-->>TORRE: Exibe card "Oportunidade de Retorno" (+R$ líquidos)
-    TORRE->>GOAT: Aprova alocação (ou auto-match parametrizado)
-    GOAT-->>CAB: Atualiza parada de coleta clara no Guia de Estrada
+  IOT->>TWIN: Telemetria criptografada mTLS/AES-256 (GPS, Peso, RPM, Temp. Freios)
+  TWIN->>GOAT: Atualiza estado do caminhao + consulta clima, risco e fretes
+
+  alt Score de Risco >= 70 (Ex: BR-116 Serra as 22h + Chuva)
+    GOAT->>GOAT: Bloqueia trecho e recalcula desvio BR-040 (< 500 ms)
+    GOAT-->>TORRE: Atualiza Mapa Brasil, banner de alerta e KPI Risco (86 -> 19)
+    GOAT-->>CAR: Push de rota desviada + Alerta simples + Leitura por voz
+    CAR-->>IOT: Confirma recebimento via link redundante 5G/Starlink
+  else Retorno Vazio Detectado (CAM-04 na BR-050)
+    GOAT->>GOAT: Match geoespacial de carga 18t no corredor (< 500 ms)
+    GOAT-->>TORRE: Exibe oportunidade (+R$ 6.400 liquidos)
+    TORRE->>GOAT: Operador aprova alocacao do frete de retorno
+    GOAT-->>CAR: Atualiza parada de coleta (Uberlandia Doca B) no Guia de Rota
+  else Anomalia Preditiva no Gemeo Digital (Freio Eixo 2 a 214 C)
+    TWIN->>GOAT: Sinaliza degradacao termica antes de pane
+    GOAT-->>TORRE: Destaca peca #7 em vermelho no Raio-X e alerta operador
+    TORRE->>TWIN: Agenda check-up preventivo no proximo Hub
+    GOAT-->>CAR: Notifica motorista com orientacao simples de parada segura
   end
+```
+
+### 3.4 Diagrama de Estados (Ciclo Operacional do Caminhão)
+```mermaid
+stateDiagram-v2
+  [*] --> EmPatio: Simulacao previa no Gemeo Digital
+  EmPatio --> EmRotaOtima: Viagem iniciada (OBD-II + LEO ativos)
+
+  EmRotaOtima --> DesvioSeguranca: Score de Risco >= 70 (RF06)
+  DesvioSeguranca --> EmRotaOtima: Trecho critico contornado (Risco < 30)
+
+  EmRotaOtima --> AlertaManutencao: Anomalia termica/vibracao (RF07)
+  AlertaManutencao --> EmHubRevezamento: Check-up preventivo agendado
+
+  EmRotaOtima --> EmHubRevezamento: Janela Lei do Descanso / Troca Carreta (RF05)
+  EmHubRevezamento --> EmRotaOtima: Motorista ou semirreboque trocado
+
+  EmRotaOtima --> EmBaldeacaoVUC: Restricao urbana ZMRC detectada (RF02)
+  EmBaldeacaoVUC --> RetornoVazio: Carga transferida para VUCs
+
+  EmRotaOtima --> RetornoVazio: Entrega final concluida sem carga de volta
+  RetornoVazio --> MatchAlocado: IA GOAT + Torre alocam frete de retorno (RF04)
+  MatchAlocado --> EmRotaOtima: Coleta realizada no corredor
+
+  RetornoVazio --> EmPatio: Retorno a base concluido
+```
+
+### 3.5 Diagrama de Componentes (Arquitetura Enterprise vs. Protótipo)
+```mermaid
+flowchart TB
+  subgraph EDGE["Camada de Borda e Cabine (Embarcado)"]
+    OBD["Barramento CAN J1939 / OBD-II + Tanque + TPMS"]
+    CAM["RotaCAM - 4 Cameras PoE IR"]
+    JET["Edge AI - NVIDIA Jetson Orin + TPM 2.0"]
+    NET["SD-WAN Hibrido - 5G Dual-SIM + Starlink LEO"]
+    CP["Central Multimidia CarPlay - Prototipo"]
+  end
+
+  subgraph CLOUD["Camada Cloud Enterprise (SRS / Simulado)"]
+    ING["Ingestao Streaming - Kafka / Flink"]
+    DT["Gemeo Digital 10 Hz - 8 Subsistemas"]
+    AI["Motor IA GOAT - NVIDIA H200 / cuOpt < 500ms"]
+    EXT["APIs Externas - Google Routes / OSRM / Clima / Risco"]
+  end
+
+  subgraph WEB["Camada de Operacao (Prototipo)"]
+    TOW["Torre de Controle Web - Mapa Brasil + KPIs"]
+    INS["Garagem Virtual - Gemeo Digital WebGL (Three.js)"]
+  end
+
+  OBD --> JET
+  CAM --> JET
+  JET --> NET
+  JET --> CP
+  NET <--> ING
+  ING --> DT
+  DT <--> AI
+  EXT --> AI
+  AI --> TOW
+  DT --> INS
+  AI --> CP
+  TOW --> AI
 ```

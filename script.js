@@ -354,8 +354,314 @@ const fleet = [
     hubNotice: 'Vaga especial para prancha reservada no Hub Joinville.',
     traveledMeters: 620,
     direction: 1
+  },
+  {
+    id: 'CAM-31',
+    plate: 'RPT-1V31',
+    driver: 'Henrique Costa',
+    cnh: 'CNH Cat. E · MOPP',
+    model: 'Volvo VNL 860 Bicudo Tanque',
+    cabStyle: 'bicudo',
+    cargoName: 'Biodiesel B15 (32.000 L)',
+    cityArea: 'Paulínia/SP',
+    route: 'São Paulo, SP → Brasília, DF (BR-050)',
+    nextHubName: 'Base Combustíveis Ribeirão Preto',
+    etaClock: '03:40',
+    totalRouteKm: 1015,
+    status: 'optimal',
+    loadTons: 31.2,
+    kmL: 2.38,
+    costKm: 4.74,
+    tankDesc: '680 L (89% · roda +840 km)',
+    restMin: 92,
+    urbanSpeedKmh: 52,
+    highwaySpeedKmh: 76,
+    liveSpeed: 55,
+    idealKmh: 75,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 99%',
+    healthPct: 99,
+    aiNote: 'Aerodinâmica bicuda reduz arrasto em 6,5% na rodovia',
+    driverTip: 'Mantenha 75 km/h na Anhanguera com piloto adaptativo ligado para máxima economia no tanque cheio.',
+    securityMsg: 'Escolta satelital ativa · Válvulas do tanque lacradas e sem variação de pressão.',
+    hubNotice: 'Parada técnica programada na Base Ribeirão Preto com vaga exclusiva MOPP.',
+    traveledMeters: 740,
+    direction: 1
+  },
+  {
+    id: 'CAM-35',
+    plate: 'RPT-5S35',
+    driver: 'Lucas Ferreira',
+    cnh: 'CNH Cat. E',
+    model: 'Scania S770 Highline Container',
+    cabStyle: 'scania_s',
+    cargoName: 'Container 40ft Exportação',
+    cityArea: 'Cubatão/SP',
+    route: 'Porto de Santos, SP → Curitiba, PR (BR-116)',
+    nextHubName: 'Terminal Intermodal Registro',
+    etaClock: '23:55',
+    totalRouteKm: 465,
+    status: 'optimal',
+    loadTons: 29.4,
+    kmL: 2.44,
+    costKm: 4.69,
+    tankDesc: '540 L (77% · roda +640 km)',
+    restMin: 64,
+    urbanSpeedKmh: 54,
+    highwaySpeedKmh: 75,
+    liveSpeed: 57,
+    idealKmh: 74,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 98%',
+    healthPct: 98,
+    aiNote: 'V8 770cv em faixa verde de torque · Zero alerta de fadiga DMS',
+    driverTip: 'Use o retarder hidráulico na descida da Serra do Cafezal para poupar 100% das lonas de freio.',
+    securityMsg: 'Container 40ft com lacre eletrônico ativo e monitoramento RotaCAM 360°.',
+    hubNotice: 'Janela de conferência rápida liberada no Terminal Registro.',
+    traveledMeters: 390,
+    direction: 1
+  },
+  {
+    id: 'CAM-39',
+    plate: 'RPT-9A39',
+    driver: 'Eduardo Rocha',
+    cnh: 'CNH Cat. E',
+    model: 'Volvo FH Aero Globetrotter',
+    cabStyle: 'aero_saia',
+    cargoName: 'Fármacos & Hospitalar (22 t)',
+    cityArea: 'Belo Horizonte/MG',
+    route: 'Belo Horizonte, MG → Rio de Janeiro, RJ (BR-040)',
+    nextHubName: 'Hub Juiz de Fora (BR-040)',
+    etaClock: '22:30',
+    totalRouteKm: 434,
+    status: 'optimal',
+    loadTons: 22.0,
+    kmL: 2.64,
+    costKm: 4.52,
+    tankDesc: '460 L (66% · roda +580 km)',
+    restMin: 78,
+    urbanSpeedKmh: 56,
+    highwaySpeedKmh: 78,
+    liveSpeed: 58,
+    idealKmh: 76,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 99%',
+    healthPct: 99,
+    aiNote: 'Kit defletor + saia lateral reduz consumo em 5,2% no corredor BR-040',
+    driverTip: 'Corredor BR-040 livre: mantenha 76 km/h constante aproveitando o pacote aerodinâmico.',
+    securityMsg: 'Carga farmacêutica sob criptografia AES-256 e monitoramento contínuo.',
+    hubNotice: 'Troca rápida de motorista pré-agendada no Hub Juiz de Fora.',
+    traveledMeters: 510,
+    direction: 1
+  },
+  {
+    id: 'CAM-42',
+    plate: 'RPT-2B42',
+    driver: 'Thiago Almeida',
+    cnh: 'CNH Cat. E',
+    model: 'MB Arocs 8x4 Basculante',
+    cabStyle: 'offroad',
+    cargoName: 'Minério & Brita (34,0 t)',
+    cityArea: 'Betim/MG',
+    route: 'Belo Horizonte, MG → São Paulo, SP (BR-381)',
+    nextHubName: 'Hub Extrema-MG (Fernão Dias)',
+    etaClock: '01:15',
+    totalRouteKm: 586,
+    status: 'optimal',
+    loadTons: 34.0,
+    kmL: 2.18,
+    costKm: 4.94,
+    tankDesc: '510 L (73% · roda +540 km)',
+    restMin: 58,
+    urbanSpeedKmh: 48,
+    highwaySpeedKmh: 72,
+    liveSpeed: 50,
+    idealKmh: 70,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 96%',
+    healthPct: 96,
+    aiNote: 'Suspensão reforçada 8x4 e pistão basculante 100% pressurizados',
+    driverTip: 'Use freio-motor contínuo nas descidas da Fernão Dias devido ao peso bruto de 34 t.',
+    securityMsg: 'Monitoramento contínuo BR-381 · Pista seca e visibilidade total.',
+    hubNotice: 'Check-up rápido de pressão dos eixos no Hub Extrema.',
+    traveledMeters: 440,
+    direction: 1
+  },
+  {
+    id: 'CAM-45',
+    plate: 'RPT-5C45',
+    driver: 'Gabriel Mendes',
+    cnh: 'CNH Cat. E · Cegonha',
+    model: 'Scania R560 Cegonha',
+    cabStyle: 'scania_s',
+    cargoName: 'Veículos 0km (11 Unidades)',
+    cityArea: 'São Bernardo/SP',
+    route: 'São Paulo, SP → Salvador, BA (BR-116)',
+    nextHubName: 'Hub Vitória da Conquista-BA',
+    etaClock: '05:20',
+    totalRouteKm: 1962,
+    status: 'optimal',
+    loadTons: 19.6,
+    kmL: 2.55,
+    costKm: 4.66,
+    tankDesc: '620 L (88% · roda +790 km)',
+    restMin: 104,
+    urbanSpeedKmh: 50,
+    highwaySpeedKmh: 74,
+    liveSpeed: 52,
+    idealKmh: 74,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 99%',
+    healthPct: 99,
+    aiNote: 'Sensores de altura (4,75 m) validando viadutos automaticamente',
+    driverTip: 'Atenção à altura da plataforma superior (4,75 m): rota já desvia de viadutos baixos.',
+    securityMsg: 'Cegonha escoltada por telemetria 360° e travas de rampa ativas.',
+    hubNotice: 'Pernoite com pátio monitorado reservado no Hub Vitória da Conquista.',
+    traveledMeters: 680,
+    direction: 1
+  },
+  {
+    id: 'CAM-48',
+    plate: 'RPT-8F48',
+    driver: 'Rafael Duarte',
+    cnh: 'CNH Cat. E · Florestal',
+    model: 'Peterbilt 579 Bicudo Florestal',
+    cabStyle: 'bicudo_chrome',
+    cargoName: 'Toras de Eucalipto (38,0 t)',
+    cityArea: 'Três Lagoas/MS',
+    route: 'Cuiabá, MT → Curitiba, PR (BR-163)',
+    nextHubName: 'Hub Cascavel-PR (Apoio Florestal)',
+    etaClock: '04:10',
+    totalRouteKm: 1670,
+    status: 'optimal',
+    loadTons: 38.0,
+    kmL: 2.12,
+    costKm: 4.89,
+    tankDesc: '710 L (93% · roda +820 km)',
+    restMin: 88,
+    urbanSpeedKmh: 46,
+    highwaySpeedKmh: 70,
+    liveSpeed: 49,
+    idealKmh: 70,
+    link: 'Starlink LEO Exclusivo',
+    health: 'Saúde 97%',
+    healthPct: 97,
+    aiNote: 'Cintas e fueiros florestais com tensão uniforme monitorada',
+    driverTip: 'Mantenha 70 km/h em pista simples na BR-163 para estabilidade da carga de toras.',
+    securityMsg: 'Sinal Starlink LEO ativo em 100% do trecho florestal sem torre celular.',
+    hubNotice: 'Troca de motorista sincronizada no Hub Cascavel.',
+    traveledMeters: 520,
+    direction: 1
+  },
+  {
+    id: 'CAM-51',
+    plate: 'RPT-1U51',
+    driver: 'Bruno Teixeira',
+    cnh: 'CNH Cat. C · Urbano',
+    model: 'Iveco Tector VUC Elétrico',
+    cabStyle: 'vuc',
+    cargoName: 'Última Milha E-Commerce (4,2 t)',
+    cityArea: 'Pinheiros · São Paulo/SP',
+    route: 'Hub Guarulhos → Centro SP (ZMRC)',
+    nextHubName: 'Micro-Hub Paulista (Recarga Rápida)',
+    etaClock: '21:05',
+    totalRouteKm: 64,
+    status: 'hub',
+    loadTons: 4.2,
+    kmL: 5.80,
+    costKm: 2.35,
+    tankDesc: 'Bateria 84% (roda +260 km)',
+    restMin: 135,
+    urbanSpeedKmh: 48,
+    highwaySpeedKmh: 65,
+    liveSpeed: 42,
+    idealKmh: 50,
+    link: '5G Multi-Operadora',
+    health: 'Elétrico 99%',
+    healthPct: 99,
+    aiNote: 'VUC livre de restrição ZMRC · Regeneração de frenagem +14%',
+    driverTip: 'Use frenagem regenerativa no trânsito da Marginal para recuperar até 14% da bateria.',
+    securityMsg: 'Baú urbano com trava biométrica e rastreamento em tempo real.',
+    hubNotice: 'Recarga rápida de 25 min reservada no Micro-Hub Paulista.',
+    traveledMeters: 260,
+    direction: 1
+  },
+  {
+    id: 'CAM-54',
+    plate: 'RPT-4L54',
+    driver: 'Marcelo Vieira',
+    cnh: 'CNH Cat. E · Granel',
+    model: 'DAF XG+ 530 Silo Cimento',
+    cabStyle: 'aero_saia',
+    cargoName: 'Cimento a Granel (33,5 t)',
+    cityArea: 'Joinville/SC',
+    route: 'Porto Alegre, RS → São Paulo, SP (BR-101)',
+    nextHubName: 'Hub Registro-SP (Descarga Pneumática)',
+    etaClock: '02:45',
+    totalRouteKm: 1120,
+    status: 'optimal',
+    loadTons: 33.5,
+    kmL: 2.34,
+    costKm: 4.78,
+    tankDesc: '560 L (81% · roda +680 km)',
+    restMin: 74,
+    urbanSpeedKmh: 52,
+    highwaySpeedKmh: 74,
+    liveSpeed: 54,
+    idealKmh: 74,
+    link: 'Starlink LEO + 5G',
+    health: 'Saúde 98%',
+    healthPct: 98,
+    aiNote: 'Pressão do silo pneumático estável em 2,0 bar · Zero umidade',
+    driverTip: 'Mantenha 74 km/h na BR-101 Sul aproveitando o embalo nas descidas suaves.',
+    securityMsg: 'Silo lacrado e monitorado por telemetria contínua via satélite.',
+    hubNotice: 'Compressor de descarga pneumática pronto no Hub Registro.',
+    traveledMeters: 590,
+    direction: 1
   }
 ];
+
+// Garante rotas reais no mapa para os novos caminhões adicionados à frota
+FLEET_ROUTES_DATA['CAM-31'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-04'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-04'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-04'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-35'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-12'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-12'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-12'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-39'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-08'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-08'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-08'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-42'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-01'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-01'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-01'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-45'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-23'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-23'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-23'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-48'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-19'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-19'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-19'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-51'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-01'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-01'].pts.slice(),
+  steps: FLEET_ROUTES_DATA['CAM-01'].steps.slice()
+};
+FLEET_ROUTES_DATA['CAM-54'] = {
+  localCount: FLEET_ROUTES_DATA['CAM-27'].localCount,
+  pts: FLEET_ROUTES_DATA['CAM-27'].pts.slice().reverse(),
+  steps: FLEET_ROUTES_DATA['CAM-27'].steps.slice()
+};
 
 // Inicializa geometria de rua, tabela de metros e ângulo inicial suave para cada caminhão
 fleet.forEach((tr) => {
@@ -368,16 +674,46 @@ fleet.forEach((tr) => {
   tr.smoothHeading = initSample.heading;
 });
 
-const truckParts = [
-  { key: 'engine', num: 1, name: 'Motor Turbo-Diesel & Injeção', code: 'SAE J1939 · Amostragem 100 ms', health: 98, m1: '91 °C (Óleo normal)', m2: '2,1 bar (Turbo OK)', m3: '0,14 g (Vibração limpa)', m4: '14.200 km p/ revisão', verdict: 'Queima equilibrada nos 6 cilindros e bicos injetores calibrados. Sem risco de falha mecânica.' },
-  { key: 'gearbox', num: 2, name: 'Transmissão Automatizada & Embreagem', code: 'Sensor TCU · Caixa 12 Velocidades', health: 96, m1: '78 °C (Fluido OK)', m2: 'Desgaste disco: 12%', m3: 'Trocas suaves IA', m4: '38.000 km restantes', verdict: 'Trocas de marcha sincronizadas com a topografia pela IA GOAT, reduzindo desgaste.' },
-  { key: 'tanks', num: 3, name: 'Tanques de Diesel Duplos & Arla 32', code: 'Sensor Ultrassônico/Capacitivo (±0,2%)', health: 99, m1: '412 L / 700 L (59%)', m2: 'Vazão: 2,42 km/L', m3: 'Arla 32: 74% nível', m4: 'Zero vazamento/furto', verdict: 'Curva de consumo compatível com a carga atual. Nenhuma queda abrupta detectada.' },
-  { key: 'starlink', num: 4, name: 'Antena Starlink LEO + Câmeras RotaCAM', code: 'SD-WAN Híbrido 5G + Satélite LEO', health: 100, m1: 'Latência: 142 ms', m2: 'Uptime: 99,98%', m3: '4 Câmeras PoE IR OK', m4: 'Lentes limpas / REC', verdict: 'Visibilidade 360° ativa sem pontos cegos e telemetria contínua mesmo em serras.' },
-  { key: 'coupling', num: 5, name: 'Quinta Roda, Pino-Rei & Suspensão Ar', code: 'Células de Carga por Eixo + Trava', health: 97, m1: 'Carga monitorada', m2: 'Trava: Engatada OK', m3: 'Bolsas ar: 6,8 bar', m4: '22.500 km p/ lubrif.', verdict: 'Peso distribuído uniformemente entre cavalo e semirreboque. Trava antifurto selada.' },
-  { key: 'battery', num: 6, name: 'Sistema 24V, Alternador & Edge AI TPM', code: 'NVIDIA Jetson Orin + Chip TPM 2.0', health: 98, m1: 'Tensão: 28,1 V', m2: 'GPU Borda: 54 °C', m3: 'Cripto AES-256 OK', m4: 'Baterias 95% SoH', verdict: 'Alimentação elétrica estável e telemetria criptografada ponta a ponta.' },
-  { key: 'brakes', num: 7, name: 'Freios Pneumáticos ABS/EBS (6 Eixos)', code: 'Sensores Térmicos e Espessura de Lonas', health: 94, m1: 'Temp. máx: 138 °C', m2: 'Linha ar: 8,4 bar', m3: 'Lonas: 82% vida', m4: '18.600 km restantes', verdict: 'Temperatura simétrica em todos os tambores/discos.' },
-  { key: 'tires', num: 8, name: 'Conjunto de 22 Pneus (Sensores TPMS)', code: 'Monitoramento Sem Fio de Pressão e Banda', health: 95, m1: 'Pressão: 115 PSI', m2: 'Temp. banda: 52 °C', m3: 'Sulco médio: 11,4 mm', m4: '26.000 km estimados', verdict: 'Calibragem ideal nos 22 pneus, economizando até 3% de diesel.' }
-];
+function createTruckPartsForVehicle(tr) {
+  const baseH = tr.healthPct || 97;
+  const loadLabel = tr.loadTons > 0 ? `${tr.loadTons.toFixed(1).replace('.', ',')} t (${tr.cargoName})` : 'Sem carga (0,0 t)';
+  const oilTemp = 88 + (fleet.indexOf(tr) % 5);
+  return [
+    { key: 'engine', num: 1, name: 'Motor Turbo-Diesel & Injeção', code: `SAE J1939 · ${tr.model}`, health: Math.min(100, baseH), m1: `${oilTemp} °C (Óleo normal)`, m2: '2,1 bar (Turbo OK)', m3: '0,14 g (Vibração limpa)', m4: '14.200 km p/ revisão', verdict: `Queima equilibrada no ${tr.id} (${tr.model}). Sem risco de falha mecânica.` },
+    { key: 'gearbox', num: 2, name: 'Transmissão Automatizada & Embreagem', code: 'Sensor TCU · Caixa 12 Velocidades', health: Math.max(90, baseH - 2), m1: '78 °C (Fluido OK)', m2: 'Desgaste disco: 12%', m3: 'Trocas suaves IA', m4: '38.000 km restantes', verdict: 'Trocas de marcha sincronizadas com a topografia pela IA GOAT, reduzindo desgaste.' },
+    { key: 'tanks', num: 3, name: 'Tanques de Diesel Duplos & Arla 32', code: 'Sensor Ultrassônico/Capacitivo (±0,2%)', health: 99, m1: tr.tankDesc, m2: `Vazão: ${tr.kmL.toFixed(2).replace('.', ',')} km/L`, m3: 'Arla 32: 74% nível', m4: 'Zero vazamento/furto', verdict: `Curva de consumo do ${tr.id} compatível com a carga atual (${loadLabel}).` },
+    { key: 'starlink', num: 4, name: 'Antena Starlink LEO + Câmeras RotaCAM', code: `SD-WAN · ${tr.link}`, health: 100, m1: 'Latência: 142 ms', m2: 'Uptime: 99,98%', m3: '4 Câmeras PoE IR OK', m4: 'Lentes limpas / REC', verdict: `Visibilidade 360° ativa no ${tr.id} via ${tr.link}.` },
+    { key: 'coupling', num: 5, name: 'Quinta Roda, Pino-Rei & Suspensão Ar', code: 'Células de Carga por Eixo + Trava', health: Math.max(92, baseH - 1), m1: loadLabel, m2: 'Trava: Engatada OK', m3: 'Bolsas ar: 6,8 bar', m4: '22.500 km p/ lubrif.', verdict: `Peso distribuído uniformemente no ${tr.id}. Trava antifurto selada.` },
+    { key: 'battery', num: 6, name: 'Sistema 24V, Alternador & Edge AI TPM', code: 'NVIDIA Jetson Orin + Chip TPM 2.0', health: 98, m1: 'Tensão: 28,1 V', m2: 'GPU Borda: 54 °C', m3: 'Cripto AES-256 OK', m4: 'Baterias 95% SoH', verdict: 'Alimentação elétrica estável e telemetria criptografada ponta a ponta.' },
+    { key: 'brakes', num: 7, name: 'Freios Pneumáticos ABS/EBS (6 Eixos)', code: 'Sensores Térmicos e Espessura de Lonas', health: Math.max(91, baseH - 4), m1: 'Temp. máx: 138 °C', m2: 'Linha ar: 8,4 bar', m3: 'Lonas: 82% vida', m4: '18.600 km restantes', verdict: 'Temperatura simétrica em todos os tambores/discos.' },
+    { key: 'tires', num: 8, name: 'Conjunto de 22 Pneus (Sensores TPMS)', code: 'Monitoramento Sem Fio de Pressão e Banda', health: Math.max(92, baseH - 3), m1: 'Pressão: 115 PSI', m2: 'Temp. banda: 52 °C', m3: 'Sulco médio: 11,4 mm', m4: '26.000 km estimados', verdict: 'Calibragem ideal nos pneus, economizando até 3% de diesel.' }
+  ];
+}
+
+const truckPartsByVehicle = {};
+fleet.forEach((tr) => {
+  tr.partAnomalyActive = false;
+  truckPartsByVehicle[tr.id] = createTruckPartsForVehicle(tr);
+});
+
+// Deixa um caminhão (CAM-12) em situação "Com Alerta" por padrão na Garagem Virtual
+(function initDefaultAlertTruck() {
+  const alertTruck = fleet.find((t) => t.id === 'CAM-12');
+  if (!alertTruck) return;
+  alertTruck.partAnomalyActive = true;
+  const brakes = truckPartsByVehicle['CAM-12'].find((p) => p.key === 'brakes');
+  if (brakes) {
+    brakes.health = 62;
+    brakes.m1 = 'Temp. Eixo 2 Dir: 214 °C';
+    brakes.m3 = 'Lona direita: 24% (Gasta)';
+    brakes.m4 = 'Revisar em até 180 km';
+    brakes.verdict = `ALERTA PREDITIVO IA (${alertTruck.id}): Aquecimento assimétrico no tambor do 2º eixo direito na Serra do Cafezal. Ordem preventiva recomendada em ${alertTruck.nextHubName}.`;
+  }
+})();
+
+function getCurrentTruckParts() {
+  return truckPartsByVehicle[state.selectedTruckId] || truckPartsByVehicle['CAM-01'];
+}
 
 const radioStations = [
   'Rádio Estrada Brasil · Boletim das Rodovias',
@@ -390,11 +726,17 @@ const state = {
   mainView: 'tower',
   selectedTruckId: 'CAM-01',
   selectedPartKey: 'engine',
+  trackingFilter: 'all',
+  garageFilter: 'all',
+  garageXray: true,
+  garageAutoSpin: false,
+  garageLineColor: 'orange', // 'orange' | 'white'
+  garageShowTrailer: true,
   simSpeed: 1, // 1x = Velocidade Física Real em m/s!
   riskActive: false,
-  partAnomalyActive: false,
   backhaulDone: false,
   vucDone: false,
+  relayDone: false,
   savingsTotal: 418400,
   radioIdx: 0,
   radioPlaying: true,
@@ -408,9 +750,25 @@ const state = {
   dashOffset: 0
 };
 
-const statusColors = { optimal: '#188038', empty: '#f29900', hub: '#1967d2', danger: '#d93025' };
+const statusColors = { optimal: '#f97316', empty: '#f59e0b', hub: '#38bdf8', danger: '#ef4444' };
 
 const svgIcons = {
+  'route-logo': '<circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/>',
+  home: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  radio: '<circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/>',
+  calendar: '<rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
+  filter: '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>',
+  search: '<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
+  crosshair: '<circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/>',
+  layers: '<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>',
+  plus: '<line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>',
+  minus: '<line x1="5" y1="12" x2="19" y2="12"/>',
+  truck: '<rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>',
+  'chevron-right': '<polyline points="9 18 15 12 9 6"/>',
+  'chevron-left': '<polyline points="15 18 9 12 15 6"/>',
+  'alert-triangle': '<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>',
+  activity: '<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>',
+  moon: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
   radar: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="12" x2="18.5" y2="5.5"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   navigation: '<polygon points="3 11 21 3 13 21 11 13 3 11"/>',
@@ -561,12 +919,13 @@ class GoogleRealtimeSlippyMap {
     const topLeftX = centerW.x - W / 2;
     const topLeftY = centerW.y - H / 2;
 
+    this.tilesEl.classList.toggle('dark-tiles', this.mode === 'road');
     this.renderStreetAndNationalBase(W, H, z, topLeftX, topLeftY);
     this.renderGoogleTiles(W, H, z, maxTile, topLeftX, topLeftY);
     this.renderOverlaySvg(W, H, z, topLeftX, topLeftY);
   }
 
-  // Malha Cartográfica Urbana + Rodoviária Padrão Google Maps (Exibe quadras, ruas, avenidas e nomes se offline/sandbox)
+  // Malha Cartográfica Urbana + Rodoviária (Dark Charcoal no tema escuro, claro no tema dia)
   renderStreetAndNationalBase(W, H, z, topLeftX, topLeftY) {
     if (this.canvas.width !== W || this.canvas.height !== H) {
       this.canvas.width = W;
@@ -574,58 +933,55 @@ class GoogleRealtimeSlippyMap {
     }
     const ctx = this.canvas.getContext('2d');
     const isSat = this.mode === 'satellite';
+    const isDark = !document.body.classList.contains('theme-day');
 
     if (z >= 11) {
-      // Fundo Urbano Padrão Google Maps (Quadras #f1f3f4, Parques #ceead6, Ruas #ffffff, Avenidas #fde293)
-      ctx.fillStyle = isSat ? '#152a1e' : '#eaecef';
+      ctx.fillStyle = isSat ? '#152a1e' : isDark ? '#14171d' : '#eaecef';
       ctx.fillRect(0, 0, W, H);
 
       const gridStep = z >= 15 ? 92 : z >= 13 ? 64 : 44;
       const startGx = Math.floor(topLeftX / gridStep) * gridStep;
       const startGy = Math.floor(topLeftY / gridStep) * gridStep;
 
-      // Quadras e Áreas Verdes Urbanas
       for (let gx = startGx; gx < topLeftX + W + gridStep; gx += gridStep) {
         for (let gy = startGy; gy < topLeftY + H + gridStep; gy += gridStep) {
           const hash = Math.abs(Math.sin(gx * 0.013 + gy * 0.017));
           const sx = gx - topLeftX;
           const sy = gy - topLeftY;
           if (hash > 0.84) {
-            ctx.fillStyle = isSat ? '#1b3f29' : '#ceead6';
+            ctx.fillStyle = isSat ? '#1b3f29' : isDark ? '#17231e' : '#ceead6';
             ctx.fillRect(sx + 6, sy + 6, gridStep - 12, gridStep - 12);
           } else {
-            ctx.fillStyle = isSat ? '#1d2d3a' : '#f8f9fa';
+            ctx.fillStyle = isSat ? '#1d2d3a' : isDark ? '#191d24' : '#f8f9fa';
             ctx.fillRect(sx + 5, sy + 5, gridStep - 10, gridStep - 10);
           }
         }
       }
 
-      // Ruas Locais (Casings #dadce0 + Leito Branco #ffffff) e Avenidas Arteriais (#fde293)
       for (let gx = startGx; gx < topLeftX + W + gridStep; gx += gridStep) {
         const sx = Math.round(gx - topLeftX);
         const isArterial = Math.abs(Math.round(gx / gridStep)) % 4 === 0;
-        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.22)' : isArterial ? '#fbbc04' : '#dadce0';
-        ctx.lineWidth = isArterial ? (z >= 14 ? 11 : 7) : (z >= 14 ? 7 : 4);
+        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.22)' : isDark ? (isArterial ? '#2d3340' : '#21252f') : (isArterial ? '#fbbc04' : '#dadce0');
+        ctx.lineWidth = isArterial ? (z >= 14 ? 10 : 6) : (z >= 14 ? 6 : 3.5);
         ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, H); ctx.stroke();
 
-        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.35)' : isArterial ? '#fef08a' : '#ffffff';
-        ctx.lineWidth = isArterial ? (z >= 14 ? 8 : 5) : (z >= 14 ? 5 : 2.5);
+        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.35)' : isDark ? (isArterial ? '#3b4252' : '#262b36') : (isArterial ? '#fef08a' : '#ffffff');
+        ctx.lineWidth = isArterial ? (z >= 14 ? 7 : 4) : (z >= 14 ? 4 : 2);
         ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, H); ctx.stroke();
       }
 
       for (let gy = startGy; gy < topLeftY + H + gridStep; gy += gridStep) {
         const sy = Math.round(gy - topLeftY);
         const isArterial = Math.abs(Math.round(gy / gridStep)) % 4 === 0;
-        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.22)' : isArterial ? '#fbbc04' : '#dadce0';
-        ctx.lineWidth = isArterial ? (z >= 14 ? 11 : 7) : (z >= 14 ? 7 : 4);
+        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.22)' : isDark ? (isArterial ? '#2d3340' : '#21252f') : (isArterial ? '#fbbc04' : '#dadce0');
+        ctx.lineWidth = isArterial ? (z >= 14 ? 10 : 6) : (z >= 14 ? 6 : 3.5);
         ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(W, sy); ctx.stroke();
 
-        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.35)' : isArterial ? '#fef08a' : '#ffffff';
-        ctx.lineWidth = isArterial ? (z >= 14 ? 8 : 5) : (z >= 14 ? 5 : 2.5);
+        ctx.strokeStyle = isSat ? 'rgba(255,255,255,0.35)' : isDark ? (isArterial ? '#3b4252' : '#262b36') : (isArterial ? '#fef08a' : '#ffffff');
+        ctx.lineWidth = isArterial ? (z >= 14 ? 7 : 4) : (z >= 14 ? 4 : 2);
         ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(W, sy); ctx.stroke();
       }
 
-      // Desenha os Corredores Rodoviários Reais em Destaque
       fleet.forEach((tr) => {
         ctx.beginPath();
         tr.waypoints.forEach(([lat, lng], idx) => {
@@ -633,29 +989,28 @@ class GoogleRealtimeSlippyMap {
           if (idx === 0) ctx.moveTo(p.x - topLeftX, p.y - topLeftY);
           else ctx.lineTo(p.x - topLeftX, p.y - topLeftY);
         });
-        ctx.strokeStyle = '#e37400';
-        ctx.lineWidth = z >= 14 ? 15 : 10;
+        ctx.strokeStyle = isDark ? '#3a2a1e' : '#e37400';
+        ctx.lineWidth = z >= 14 ? 12 : 8;
         ctx.lineCap = 'round';
         ctx.lineJoin = 'round';
         ctx.stroke();
 
-        ctx.strokeStyle = '#fde293';
-        ctx.lineWidth = z >= 14 ? 11 : 7;
+        ctx.strokeStyle = isDark ? '#593b22' : '#fde293';
+        ctx.lineWidth = z >= 14 ? 8 : 5;
         ctx.stroke();
       });
 
-      // Rótulos Reais das Ruas e Rodovias do Caminhão Selecionado
       const selTr = fleet.find((i) => i.id === state.selectedTruckId) || fleet[0];
-      ctx.font = '700 12px "IBM Plex Sans", sans-serif';
+      ctx.font = '600 11px "Plus Jakarta Sans", sans-serif';
       selTr.steps.forEach((st) => {
         const p = latLngToWorld(st.loc[0], st.loc[1], z);
         const px = p.x - topLeftX;
         const py = p.y - topLeftY;
         if (px > 10 && px < W - 120 && py > 20 && py < H - 20) {
-          ctx.fillStyle = isSat ? 'rgba(9,16,24,0.82)' : 'rgba(255,255,255,0.9)';
+          ctx.fillStyle = (isSat || isDark) ? 'rgba(18,20,24,0.88)' : 'rgba(255,255,255,0.9)';
           const tw = Math.min(240, ctx.measureText(st.road).width + 12);
           ctx.fillRect(px + 8, py - 11, tw, 18);
-          ctx.fillStyle = isSat ? '#f8fafc' : '#202124';
+          ctx.fillStyle = (isSat || isDark) ? '#e5e7eb' : '#202124';
           ctx.fillText(st.road, px + 14, py + 2);
         }
       });
@@ -663,7 +1018,7 @@ class GoogleRealtimeSlippyMap {
     }
 
     // Visão Regional / Brasil (z < 11)
-    ctx.fillStyle = isSat ? '#082032' : '#aadaff';
+    ctx.fillStyle = isSat ? '#082032' : isDark ? '#0e1116' : '#aadaff';
     ctx.fillRect(0, 0, W, H);
 
     ctx.beginPath();
@@ -673,9 +1028,9 @@ class GoogleRealtimeSlippyMap {
       else ctx.lineTo(p.x - topLeftX, p.y - topLeftY);
     });
     ctx.closePath();
-    ctx.fillStyle = isSat ? '#183626' : '#f5f3f0';
+    ctx.fillStyle = isSat ? '#183626' : isDark ? '#181c23' : '#f5f3f0';
     ctx.fill();
-    ctx.strokeStyle = isSat ? '#4f7c63' : '#bdc1c6';
+    ctx.strokeStyle = isSat ? '#4f7c63' : isDark ? '#2d3340' : '#bdc1c6';
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
@@ -686,13 +1041,13 @@ class GoogleRealtimeSlippyMap {
         if (idx === 0) ctx.moveTo(p.x - topLeftX, p.y - topLeftY);
         else ctx.lineTo(p.x - topLeftX, p.y - topLeftY);
       });
-      ctx.strokeStyle = '#fbbc04';
-      ctx.lineWidth = z >= 7 ? 3.5 : 2.2;
+      ctx.strokeStyle = isDark ? 'rgba(249, 115, 22, 0.35)' : '#fbbc04';
+      ctx.lineWidth = z >= 7 ? 3 : 2;
       ctx.stroke();
     });
 
-    ctx.font = '600 12px "IBM Plex Sans", sans-serif';
-    ctx.fillStyle = isSat ? '#ffffff' : '#3c4043';
+    ctx.font = '600 11px "Plus Jakarta Sans", sans-serif';
+    ctx.fillStyle = (isSat || isDark) ? '#9ca3af' : '#3c4043';
     BRAZIL_CITIES.forEach(([lat, lng, name]) => {
       const p = latLngToWorld(lat, lng, z);
       const px = p.x - topLeftX, py = p.y - topLeftY;
@@ -773,16 +1128,16 @@ class GoogleRealtimeSlippyMap {
       svgParts.push(`<path d="${blockedD}" fill="none" stroke="#ea4335" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>`);
     }
 
-    // 1. Trajeto já percorrido pelo caminhão selecionado
+    // 1. Trajeto já percorrido pelo caminhão selecionado (Laranja Sólido)
     if (traveledPts.length > 1) {
-      svgParts.push(`<path d="${polyD(traveledPts)}" fill="none" stroke="#5f6368" stroke-width="${this.isCarPlay ? 10 : 7}" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>`);
+      svgParts.push(`<path d="${polyD(traveledPts)}" fill="none" stroke="#f97316" stroke-width="${this.isCarPlay ? 9 : 6}" stroke-linecap="round" stroke-linejoin="round"/>`);
     }
 
-    // 2. Rota Ativa à Frente (Azul Oficial Google Maps #4285F4 com Borda #185ABC)
+    // 2. Rota Ativa à Frente (Laranja Vibrante com Destaque + Tracejado no Dashboard)
     if (remainingPts.length > 1) {
       const remD = polyD(remainingPts);
-      svgParts.push(`<path d="${remD}" fill="none" stroke="#185abc" stroke-width="${this.isCarPlay ? 13 : 9}" stroke-linecap="round" stroke-linejoin="round"/>`);
-      svgParts.push(`<path d="${remD}" fill="none" stroke="#4285f4" stroke-width="${this.isCarPlay ? 8.5 : 5.5}" stroke-linecap="round" stroke-linejoin="round"/>`);
+      svgParts.push(`<path d="${remD}" fill="none" stroke="#9a3412" stroke-width="${this.isCarPlay ? 12 : 8}" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>`);
+      svgParts.push(`<path d="${remD}" fill="none" stroke="#f97316" stroke-width="${this.isCarPlay ? 7.5 : 4.5}" ${this.isCarPlay ? '' : 'stroke-dasharray="9 6"'} stroke-linecap="round" stroke-linejoin="round"/>`);
 
       // Setas brancas direcionais sobre o trajeto no modo Rua/CarPlay
       if (z >= 12) {
@@ -799,12 +1154,13 @@ class GoogleRealtimeSlippyMap {
         }
       }
 
-      // Pino Vermelho Google no Destino Final da Rota do Caminhão
+      // Pino Laranja no Destino Final da Rota do Caminhão
       const [dx, dy] = toPx(remainingPts[remainingPts.length - 1]);
       svgParts.push(`
         <g transform="translate(${dx.toFixed(1)}, ${dy.toFixed(1)})">
-          <path d="M0,0 C-7,-10 -11,-15 -11,-21 A11,11 0 1,1 11,-21 C11,-15 7,-10 0,0 Z" fill="#ea4335" stroke="#ffffff" stroke-width="1.5"/>
-          <circle cx="0" cy="-21" r="4" fill="#800000"/>
+          <circle cx="0" cy="-16" r="18" fill="#f97316" fill-opacity="0.22"/>
+          <path d="M0,0 C-7,-10 -11,-15 -11,-21 A11,11 0 1,1 11,-21 C11,-15 7,-10 0,0 Z" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+          <circle cx="0" cy="-21" r="4" fill="#ffffff"/>
         </g>`);
     }
 
@@ -841,8 +1197,8 @@ class GoogleRealtimeSlippyMap {
         if (hx > -50 && hx < W + 50 && hy > -30 && hy < H + 30) {
           svgParts.push(`
             <g transform="translate(${hx.toFixed(1)}, ${hy.toFixed(1)})">
-              <rect x="-38" y="-24" width="76" height="19" rx="5" fill="#1967d2" stroke="#ffffff" stroke-width="1.4"/>
-              <text x="0" y="-11" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">${label}</text>
+              <rect x="-38" y="-22" width="76" height="19" rx="5" fill="#17191e" stroke="#f97316" stroke-width="1.2"/>
+              <text x="0" y="-9" text-anchor="middle" fill="#f4f5f7" font-size="11" font-weight="700">${label}</text>
             </g>`);
         }
       });
@@ -853,31 +1209,31 @@ class GoogleRealtimeSlippyMap {
       const [px, py] = toPx(curPt);
       svgParts.push(`
         <g transform="translate(${px.toFixed(1)}, ${py.toFixed(1)})">
-          <circle cx="0" cy="0" r="30" fill="#4285f4" fill-opacity="0.20"/>
-          <circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#185abc" stroke-width="2"/>
+          <circle cx="0" cy="0" r="28" fill="#f97316" fill-opacity="0.22"/>
+          <circle cx="0" cy="0" r="15" fill="#17191e" stroke="#f97316" stroke-width="2.5"/>
           <g transform="rotate(${selTr.smoothHeading.toFixed(1)})">
-            <polygon points="0,-10 8,8 0,4 -8,8" fill="#1a73e8"/>
+            <polygon points="0,-9 7,7 0,3.5 -7,7" fill="#f97316"/>
           </g>
-          <rect x="-52" y="21" width="104" height="20" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
-          <text x="0" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">${selTr.id} · ${Math.round(selTr.liveSpeed)} km/h</text>
+          <rect x="-52" y="20" width="104" height="20" rx="6" fill="#121418" stroke="#f97316" stroke-width="1.2"/>
+          <text x="0" y="34" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">${selTr.id} · ${Math.round(selTr.liveSpeed)} km/h</text>
         </g>`);
     } else {
       fleet.forEach((tr) => {
         const pos = samplePolylineAtMeters(tr.waypoints, tr.arc, tr.traveledMeters);
         const [px, py] = toPx([pos.lat, pos.lng]);
         if (px < -60 || px > W + 60 || py < -40 || py > H + 40) return;
-        const color = statusColors[tr.status] || '#188038';
+        const color = statusColors[tr.status] || '#f97316';
         const isSel = tr.id === state.selectedTruckId;
-        const halo = isSel ? `<circle cx="0" cy="0" r="18" fill="#4285f4" fill-opacity="0.28" stroke="#1a73e8" stroke-width="2"/>` : '';
+        const halo = isSel ? `<circle cx="0" cy="0" r="18" fill="#f97316" fill-opacity="0.26" stroke="#f97316" stroke-width="1.8"/>` : '';
         svgParts.push(`
           <g data-truck-click="${tr.id}" transform="translate(${px.toFixed(1)}, ${py.toFixed(1)})" style="cursor:pointer" onclick="selectTruck('${tr.id}')">
             ${halo}
-            <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="${color}" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="10" fill="#17191e" stroke="${color}" stroke-width="2.4"/>
             <g transform="rotate(${tr.smoothHeading.toFixed(1)})">
-              <polygon points="0,-7 5.5,5.5 0,2.8 -5.5,5.5" fill="${color}"/>
+              <polygon points="0,-6 5,5 0,2.5 -5,5" fill="${color}"/>
             </g>
-            <rect x="13" y="-11" width="54" height="20" rx="5" fill="#ffffff" stroke="#dadce0" stroke-width="1.2"/>
-            <text x="40" y="3" text-anchor="middle" fill="#202124" font-size="12" font-weight="700">${tr.id}</text>
+            <rect x="13" y="-10" width="56" height="19" rx="5" fill="#17191e" stroke="${isSel ? '#f97316' : '#343946'}" stroke-width="1.2"/>
+            <text x="41" y="3" text-anchor="middle" fill="#f4f5f7" font-size="11" font-weight="700">${tr.id}</text>
           </g>`);
       });
     }
@@ -957,15 +1313,14 @@ function computeLiveNavigationTelemetry(tr) {
 
 function updateLiveCabinTelemetryUI(tr) {
   const nav = computeLiveNavigationTelemetry(tr);
-  const pos = samplePolylineAtMeters(tr.waypoints, tr.arc, tr.traveledMeters);
 
   document.getElementById('cpCurrentStreet').textContent =
-    `Na via: ${nav.currentStreet} · ${tr.cityArea} (${pos.lat.toFixed(4)}, ${pos.lng.toFixed(4)})`;
+    `${nav.currentStreet} · ${tr.cityArea}`;
 
   if (!state.riskActive || tr.id !== 'CAM-01') {
     document.getElementById('signDistText').textContent = nav.turnDistFmt;
     document.getElementById('signRoadCode').textContent = nav.nextStreet;
-    document.getElementById('signRoadName').textContent = `Atual: ${nav.currentStreet}`;
+    document.getElementById('signRoadName').textContent = `Siga pela faixa indicada`;
     document.getElementById('gpsEta').textContent = `${nav.timeFmt} · ${nav.remKm} km · Chegada ${tr.etaClock}`;
   } else {
     document.getElementById('signDistText').textContent = '350 m';
@@ -973,8 +1328,11 @@ function updateLiveCabinTelemetryUI(tr) {
     document.getElementById('signRoadName').textContent = 'Pegue a saída patrulhada à direita';
     document.getElementById('gpsEta').textContent = '6 h 02 min · 522 km · Chegada 19:50';
   }
-  document.getElementById('cpNextStopSub').textContent = `Rota: ${tr.route} · Parada: ${tr.nextHubName}`;
+  document.getElementById('cpNextStopSub').textContent = `Rota: ${tr.route}`;
   document.getElementById('driverSpeedVal').textContent = String(Math.round(tr.liveSpeed));
+  const restMinsInt = Math.max(0, Math.round(tr.restMin));
+  const rMini = document.getElementById('cpRestMini');
+  if (rMini) rMini.textContent = restMinsInt > 0 ? `${restMinsInt} min` : 'Agora';
 }
 
 // Opção de usar a localização GPS real do navegador do usuário
@@ -1212,13 +1570,158 @@ function toggleGoogleApiDrawer() {
   document.getElementById('googleApiDrawer').classList.toggle('hidden');
 }
 
+function toggleRoutePlanner() {
+  if (state.mainView !== 'tower') switchMainView('tower');
+  const bar = document.getElementById('routePlannerBar');
+  if (!bar) return;
+  const hidden = bar.classList.toggle('hidden');
+  const btn = document.getElementById('btnTogglePlanner');
+  const railBtn = document.getElementById('railRouteBtn');
+  if (btn) btn.classList.toggle('active', !hidden);
+  if (railBtn) railBtn.classList.toggle('active', !hidden);
+}
+
+function parseRouteEndpoints(routeStr) {
+  const clean = routeStr.replace(/\([^)]*\)/g, '').trim();
+  const parts = clean.split('→').map((s) => s.trim());
+  const orig = parts[0] || 'São Paulo, SP';
+  const dest = parts[1] || 'Rio de Janeiro, RJ';
+  const toCode = (str) => {
+    const m = str.match(/,\s*([A-Z]{2})/);
+    if (m) return m[1];
+    return str.slice(0, 3).toUpperCase();
+  };
+  return {
+    origCode: toCode(orig),
+    origCity: orig.split(',')[0].trim(),
+    destCode: toCode(dest),
+    destCity: dest.split(',')[0].trim()
+  };
+}
+
+function getTruckProgressPct(tr) {
+  const ratio = tr.arc && tr.arc.totalMeters > 0 ? tr.traveledMeters / tr.arc.totalMeters : 0.35;
+  // Mantém barra visual expressiva entre 18% e 92% conforme avanço real
+  const baseOffset = (fleet.indexOf(tr) * 11 + 24) % 58;
+  return Math.max(14, Math.min(94, Math.round(baseOffset + ratio * 38)));
+}
+
+function renderTrackingList() {
+  const container = document.getElementById('trackingListContainer');
+  if (!container) return;
+  const q = (document.getElementById('trackingSearchInput')?.value || '').trim().toLowerCase();
+  const filter = state.trackingFilter;
+
+  const filterTag = document.getElementById('trackingFilterTag');
+  const filterBtn = document.getElementById('trackingFilterBtn');
+  const filterLabels = { all: '', optimal: 'Em Rota', empty: 'Vazio', hub: 'Hubs' };
+  if (filterTag) {
+    filterTag.textContent = filterLabels[filter] || '';
+    filterTag.classList.toggle('hidden', filter === 'all');
+  }
+  if (filterBtn) filterBtn.classList.toggle('active', filter !== 'all');
+
+  const items = fleet.filter((tr) => {
+    if (filter !== 'all' && tr.status !== filter) return false;
+    if (!q) return true;
+    const hay = `${tr.id} ${tr.plate} ${tr.driver} ${tr.route} ${tr.cargoName}`.toLowerCase();
+    return hay.includes(q);
+  });
+
+  if (!items.length) {
+    container.innerHTML = '<p class="text-muted" style="padding:16px 8px;text-align:center">Nenhum veículo encontrado para este filtro.</p>';
+    return;
+  }
+
+  container.innerHTML = items
+    .map((tr) => {
+      const ep = parseRouteEndpoints(tr.route);
+      const pct = getTruckProgressPct(tr);
+      const isSel = tr.id === state.selectedTruckId;
+      const isRiskTruck = state.riskActive && tr.id === 'CAM-01';
+      const badgeText = isRiskTruck
+        ? 'DESVIO IA'
+        : tr.status === 'empty'
+          ? 'VAZIO · MATCH'
+          : tr.status === 'hub'
+            ? 'HUB SYNC'
+            : 'EM ROTA';
+      const badgeCls = isRiskTruck
+        ? 'pill-danger'
+        : tr.status === 'empty'
+          ? 'pill-amber'
+          : tr.status === 'hub'
+            ? 'pill-sky'
+            : 'pill-accent';
+
+      return `
+        <button type="button" role="listitem" class="track-card ${isSel ? 'selected' : ''}" onclick="selectTruck('${tr.id}'); focusSelectedTruckOnMap();">
+          <div class="track-card-top">
+            <span class="track-id mono-num">#${tr.id}</span>
+            <span class="status-pill ${badgeCls}">${badgeText}</span>
+          </div>
+          <div class="track-subcode mono-num">${tr.plate} · ${tr.driver}</div>
+          <div class="track-endpoints">
+            <div class="track-city-col">
+              <span class="track-code">${ep.origCode}</span>
+              <span class="track-city">${ep.origCity}</span>
+              <span class="track-eta-tag mono-num">R$ ${formatBRL(tr.costKm)}/km</span>
+            </div>
+            <div class="track-city-col right">
+              <span class="track-code">${ep.destCode}</span>
+              <span class="track-city">${ep.destCity}</span>
+              <span class="track-eta-tag mono-num">ETA ${tr.etaClock}</span>
+            </div>
+          </div>
+          <div class="track-progress-row" aria-hidden="true">
+            <span class="track-dot-start"></span>
+            <div class="track-bar">
+              <div class="track-bar-fill" style="width:${pct}%"></div>
+              <span class="track-thumb" style="left:${pct}%"></span>
+            </div>
+            <span class="track-pin-end"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          </div>
+        </button>`;
+    })
+    .join('');
+}
+
+function cycleTrackingFilter() {
+  const order = ['all', 'optimal', 'empty', 'hub'];
+  state.trackingFilter = order[(order.indexOf(state.trackingFilter) + 1) % order.length];
+  renderTrackingList();
+}
+
+function setTrackingFilter(status) {
+  state.trackingFilter = state.trackingFilter === status ? 'all' : status;
+  renderTrackingList();
+}
+
+function updateFleetStatusCounts() {
+  const activeCount = fleet.filter((t) => t.status === 'optimal').length;
+  const emptyCount = fleet.filter((t) => t.status === 'empty').length;
+  const hubCount = fleet.filter((t) => t.status === 'hub').length;
+  const alertCount = fleet.filter((t) => t.partAnomalyActive || t.status === 'danger').length;
+  const elA = document.getElementById('fleetCountActive');
+  const elE = document.getElementById('fleetCountEmpty');
+  const elH = document.getElementById('fleetCountHub');
+  if (elA) elA.textContent = String(activeCount);
+  if (elE) elE.textContent = String(emptyCount);
+  if (elH) elH.textContent = String(hubCount);
+
+  const kpiActive = document.getElementById('kpiFleetActive');
+  const kpiAlerts = document.getElementById('kpiFleetAlerts');
+  if (kpiActive) kpiActive.textContent = String(fleet.length);
+  if (kpiAlerts) kpiAlerts.textContent = String(alertCount);
+}
+
 function applyGoogleMapsKey() {
   const key = document.getElementById('gmapsKeyInput').value.trim();
   state.gmapsKey = key;
   try {
     if (key) localStorage.setItem('RP_GMAPS_KEY', key);
   } catch (_) {}
-  document.getElementById('apiEngineStatus').textContent = key ? 'Routes API Ativa' : 'Routes API Key';
+  document.getElementById('apiEngineStatus').textContent = key ? 'Routes API Ativa' : 'Torre IA · LEO 5G';
   document.getElementById('googleApiDrawer').classList.add('hidden');
   if (key) calculateCustomRealRoute();
 }
@@ -1238,7 +1741,26 @@ function switchMainView(view) {
   document.getElementById('tabInspectorBtn').classList.toggle('active', view === 'inspector');
   document.getElementById('tabDriverBtn').classList.toggle('active', view === 'driver');
 
-  if (view === 'inspector') document.getElementById('partAlertBadge').classList.add('hidden');
+  const titles = {
+    tower: 'Dashboard',
+    inspector: 'Garagem <span class="text-accent">Virtual</span>',
+    driver: 'Multimídia CarPlay'
+  };
+  const titleEl = document.getElementById('headerViewTitle');
+  if (titleEl) titleEl.innerHTML = titles[view] || 'Dashboard';
+
+  if (view === 'inspector') {
+    document.getElementById('partAlertBadge').classList.add('hidden');
+    renderGarageFleetStrip();
+    requestAnimationFrame(() => {
+      initGarage3DIfNeeded();
+      if (garage3D) {
+        garage3D.resize();
+        garage3D.syncVehicle(fleet.find((t) => t.id === state.selectedTruckId) || fleet[0]);
+        garage3D.resetOverview();
+      }
+    });
+  }
   if (view === 'driver') {
     document.getElementById('driverAlertBadge').classList.add('hidden');
     requestAnimationFrame(() => {
@@ -1255,9 +1777,7 @@ function populateTruckSelectors() {
   const opts = fleet
     .map((tr) => `<option value="${tr.id}" ${tr.id === state.selectedTruckId ? 'selected' : ''}>${tr.id} · ${tr.driver} (${tr.model})</option>`)
     .join('');
-  const s1 = document.getElementById('truckSelect');
   const s2 = document.getElementById('cpTruckSelect');
-  if (s1) s1.innerHTML = opts;
   if (s2) s2.innerHTML = opts;
 }
 
@@ -1265,13 +1785,21 @@ function selectTruck(id) {
   state.selectedTruckId = id;
   const tr = fleet.find((i) => i.id === id) || fleet[0];
 
-  const s1 = document.getElementById('truckSelect');
   const s2 = document.getElementById('cpTruckSelect');
-  if (s1 && s1.value !== id) s1.value = id;
   if (s2 && s2.value !== id) s2.value = id;
 
   // Painel Torre de Controle
-  document.getElementById('twinRoute').textContent = `${tr.route} · Mot. ${tr.driver}`;
+  const telLabel = document.getElementById('telemetryTruckLabel');
+  if (telLabel) telLabel.textContent = `${tr.id} · Telemetria OBD-II`;
+  const floatEta = document.getElementById('mapFloatEta');
+  if (floatEta) floatEta.textContent = `Chegada: ${tr.etaClock} · ${tr.totalRouteKm} km`;
+  const etaPill = document.getElementById('gmapCardEta');
+  if (etaPill && !(state.riskActive && tr.id === 'CAM-01')) {
+    const navEst = computeLiveNavigationTelemetry(tr);
+    etaPill.textContent = `${navEst.timeFmt} (${tr.totalRouteKm} km)`;
+    etaPill.className = 'map-eta-pill mono-num';
+  }
+  document.getElementById('twinRoute').textContent = `${tr.route} · ${tr.driver}`;
   document.getElementById('twinBadge').textContent = tr.health;
   document.getElementById('twinBadge').className =
     tr.status === 'empty' ? 'status-pill pill-amber' : tr.status === 'danger' ? 'status-pill pill-danger' : 'status-pill pill-emerald';
@@ -1280,30 +1808,64 @@ function selectTruck(id) {
   document.getElementById('twinWeight').textContent = `${tr.loadTons.toFixed(1).replace('.', ',')} t`;
   document.getElementById('twinLink').textContent = tr.link;
   document.getElementById('twinAiNote').textContent = tr.aiNote;
-  document.getElementById('chipFollowTower').textContent = `Seguir ${tr.id}`;
+  const followLbl = document.getElementById('chipFollowTowerLabel');
+  if (followLbl) followLbl.textContent = `Seguir ${tr.id}`;
+  const telSvgWrap = document.getElementById('telemetryTruckSvgWrap');
+  if (telSvgWrap && typeof getTruckBodyMeta === 'function' && typeof getMiniTruckSvg === 'function') {
+    const bodyMeta = getTruckBodyMeta(tr);
+    telSvgWrap.innerHTML = getMiniTruckSvg(bodyMeta.type, !!tr.partAnomalyActive, bodyMeta.cabStyle);
+  }
+  const telModel = document.getElementById('telemetryTruckModel');
+  if (telModel) telModel.textContent = tr.model;
+  const telStatus = document.getElementById('telemetryStatusBadge');
+  if (telStatus) {
+    const isAlert = !!tr.partAnomalyActive || tr.status === 'danger';
+    telStatus.classList.toggle('is-alert', isAlert);
+    telStatus.innerHTML = isAlert
+      ? '<i class="rf-dot rf-dot-red"></i>Em Alerta'
+      : '<i class="rf-dot rf-dot-green"></i>Operacional';
+  }
+  renderTrackingList();
 
-  // Módulo Inspeção IA de Peças
+  // Módulo Garagem Virtual & Inspeção IA (mantém câmera na Vista Geral ao trocar caminhão)
   document.getElementById('inspectorHeaderTitle').textContent =
-    `Gêmeo Digital de Peças · ${tr.id} (${tr.model} · Placa ${tr.plate} · Mot. ${tr.driver})`;
+    `Garagem Virtual · ${tr.id} (${tr.model} · Placa ${tr.plate} · Mot. ${tr.driver})`;
+  syncInspectorVisualStateForTruck(tr);
+  renderGarageFleetStrip();
+  selectPart(state.selectedPartKey, false);
+  if (garage3D) {
+    garage3D.syncVehicle(tr);
+    garage3D.resetOverview();
+  }
 
-  // Multimídia CarPlay — 100% personalizado para este motorista e seu respectivo caminhão
-  document.getElementById('cpTruckMeta').textContent =
-    `Placa ${tr.plate} · Carga: ${tr.loadTons.toFixed(1).replace('.', ',')} t (${tr.cargoName})`;
-  document.getElementById('driverGreeting').textContent = `${tr.driver} · ${tr.id}`;
-  document.getElementById('cpDriverVehicleSub').textContent = `${tr.model} · ${tr.cnh} · Integridade IA ${tr.healthPct}%`;
-  document.getElementById('cpLinkBadge').textContent = tr.link;
+  // Multimídia CarPlay — limpo, direto e sem redundância para o motorista
   document.getElementById('driverTipText').textContent = tr.driverTip;
   document.getElementById('driverSecurityText').textContent = tr.securityMsg;
   document.getElementById('driverHubText').textContent = tr.hubNotice;
-  document.getElementById('cpFuelAndCostLine').textContent =
-    `Tanque: ${tr.tankDesc} · Descanso em ${tr.restMin} min · Custo R$ ${formatBRL(tr.costKm)}/km`;
+
+  // Atualiza Donut de Combustível + 3 indicadores essenciais (Motor, Saúde, Descanso)
+  const pctMatch = String(tr.tankDesc || '').match(/(\d+)\s*%/);
+  const fuelPct = pctMatch ? Math.min(100, Math.max(5, parseInt(pctMatch[1], 10))) : 68;
+  const ringEl = document.getElementById('cpFuelRing');
+  if (ringEl) {
+    const circ = 213.6;
+    ringEl.setAttribute('stroke-dashoffset', (circ * (1 - fuelPct / 100)).toFixed(1));
+  }
+  const fuelTxt = document.getElementById('cpFuelPctText');
+  if (fuelTxt) fuelTxt.textContent = `${fuelPct}%`;
+  const tempEl = document.getElementById('cpMotorTemp');
+  if (tempEl) tempEl.textContent = `${88 + (fleet.indexOf(tr) % 5)} °C`;
+  const hMini = document.getElementById('cpHealthMini');
+  if (hMini) hMini.textContent = `${tr.healthPct}%`;
+  const rMini = document.getElementById('cpRestMini');
+  if (rMini) rMini.textContent = `${Math.max(0, Math.round(tr.restMin))} min`;
+
   document.getElementById('idealSpeedSign').textContent = String(tr.idealKmh);
-  document.getElementById('driverRestVal').textContent = `Faltam ${tr.restMin} min`;
-  document.getElementById('driverTankVal').textContent = tr.tankDesc;
+  updateCarPlayPriorityAlertUI(state.riskActive && tr.id === 'CAM-01');
 
   const btnAck = document.getElementById('btnAckEco');
   btnAck.disabled = false;
-  btnAck.textContent = `Ok, manter ritmo ideal (${tr.idealKmh} km/h)`;
+  btnAck.textContent = `Ok, seguir dica (${tr.idealKmh} km/h)`;
 
   updateLiveCabinTelemetryUI(tr);
 
@@ -1321,36 +1883,1204 @@ function updateFleetKpis() {
   document.getElementById('kpiSavings').textContent = `R$ ${state.savingsTotal.toLocaleString('pt-BR')}`;
 }
 
-// ==================== INSPEÇÃO IA DE PEÇAS ====================
-function renderPartsList() {
-  document.getElementById('partsListContainer').innerHTML = truckParts
-    .map((p) => {
-      const pillCls = p.health >= 90 ? 'pill-emerald' : p.health >= 75 ? 'pill-amber' : 'pill-danger';
+// ==================== HUB DA GARAGEM 3D & INSPEÇÃO IA DE PEÇAS ====================
+let garage3D = null;
+
+function getTruckBodyMeta(tr) {
+  const m = (tr.model || '').toLowerCase();
+  const cabStyle = tr.cabStyle || (m.includes('bicudo') ? 'bicudo' : m.includes('highline') ? 'scania_s' : m.includes('aero') ? 'aero_saia' : 'padrao');
+  if (m.includes('basculante')) return { type: 'basculante', cabStyle, label: 'AROCS 8x4 · BASCULANTE', color: 0x3b332b };
+  if (m.includes('cegonha')) return { type: 'cegonha', cabStyle, label: 'CEGONHA · PORTA-VEÍCULOS', color: 0x262d3a };
+  if (m.includes('florestal')) return { type: 'florestal', cabStyle, label: 'BICUDO · PORTA-TORAS', color: 0x3d2f24 };
+  if (m.includes('vuc')) return { type: 'vuc_bau', cabStyle, label: 'VUC ELÉTRICO URBANO 4x2', color: 0x1e3a4c };
+  if (m.includes('silo')) return { type: 'silo', cabStyle, label: 'DAF XG+ · SILO PRESSURIZADO', color: 0x334155 };
+  if (m.includes('tanque')) return { type: 'tanque', cabStyle, label: 'BICUDO AERO · TANQUE 32kL', color: 0x334155 };
+  if (m.includes('container')) return { type: 'container', cabStyle, label: 'SCANIA S · CONTAINER 40FT', color: 0x1e3a5f };
+  if (m.includes('aero')) return { type: 'bau_aero', cabStyle, label: 'FH AERO · BAÚ + SAIA LATERAL', color: 0x262d3a };
+  if (m.includes('bitrem')) return { type: 'bitrem', cabStyle, label: 'BITREM DUPLO 7 EIXOS', color: 0x2a3446 };
+  if (m.includes('graneleiro')) return { type: 'graneleiro', cabStyle, label: 'GRANELEIRO 6 EIXOS', color: 0x3b4d3f };
+  if (m.includes('baú frio') || m.includes('frio')) return { type: 'frio', cabStyle, label: 'BAÚ REFRIGERADO -18 °C', color: 0xe2e8f0 };
+  if (m.includes('prancha')) return { type: 'prancha', cabStyle, label: 'PRANCHA AGRÍCOLA', color: 0x334155 };
+  if (m.includes('sider')) return { type: 'sider', cabStyle, label: 'CARRETA SIDER', color: 0x1e3a4c };
+  return { type: 'bau', cabStyle, label: 'BAÚ FECHADO 6 EIXOS', color: 0x262d3a };
+}
+
+function getVehicleAvgHealth(tr) {
+  const parts = truckPartsByVehicle[tr.id] || [];
+  if (!parts.length) return tr.healthPct || 97;
+  return Math.round(parts.reduce((s, p) => s + p.health, 0) / parts.length);
+}
+
+function setGarageFilter(mode) {
+  state.garageFilter = mode;
+  ['all', 'alert', 'ok'].forEach((k) => {
+    const btn = document.getElementById(`garageFilter${k.charAt(0).toUpperCase() + k.slice(1)}`);
+    if (btn) btn.classList.toggle('active', mode === k);
+  });
+  renderGarageFleetStrip();
+}
+
+function getMiniTruckSvg(bodyType, isAlert, cabStyle = 'padrao') {
+  const s = isAlert ? '#ef4444' : '#f97316';
+  const f = isAlert ? 'rgba(239,68,68,0.12)' : 'rgba(249,115,22,0.10)';
+  const fTop = isAlert ? 'rgba(239,68,68,0.22)' : 'rgba(249,115,22,0.20)';
+
+  // Carreta específica em perspectiva 3/4 detalhada
+  let trailer = `
+    <polygon points="5,13 44,23 44,41 5,30" fill="${f}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+    <polygon points="5,13 18,7 57,17 44,23" fill="${fTop}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="44,23 57,17 57,35 44,41" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+    <line x1="18" y1="16" x2="18" y2="33" stroke="${s}" stroke-width="0.7" opacity="0.45"/>
+    <line x1="31" y1="20" x2="31" y2="37" stroke="${s}" stroke-width="0.7" opacity="0.45"/>`;
+
+  if (bodyType === 'basculante') {
+    trailer = `
+      <polygon points="7,16 44,24 44,39 9,29" fill="${f}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="7,16 19,11 55,19 44,24" fill="rgba(217,119,6,0.28)" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <line x1="18" y1="19" x2="23" y2="33" stroke="${s}" stroke-width="1"/><line x1="30" y1="22" x2="35" y2="36" stroke="${s}" stroke-width="1"/>`;
+  } else if (bodyType === 'cegonha') {
+    trailer = `
+      <line x1="5" y1="27" x2="52" y2="40" stroke="${s}" stroke-width="1.5"/>
+      <line x1="5" y1="15" x2="52" y2="27" stroke="${s}" stroke-width="1.5"/>
+      <line x1="12" y1="17" x2="12" y2="29" stroke="${s}" stroke-width="1.1"/><line x1="32" y1="22" x2="32" y2="34" stroke="${s}" stroke-width="1.1"/><line x1="48" y1="26" x2="48" y2="38" stroke="${s}" stroke-width="1.1"/>
+      <rect x="11" y="9" width="13" height="6" rx="2" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="1"/>
+      <rect x="29" y="14" width="13" height="6" rx="2" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="1"/>`;
+  } else if (bodyType === 'florestal') {
+    trailer = `
+      <polygon points="5,27 46,38 56,33 15,22" fill="${fTop}" stroke="${s}" stroke-width="1.2"/>
+      <line x1="12" y1="14" x2="12" y2="29" stroke="${s}" stroke-width="1.3"/><line x1="28" y1="18" x2="28" y2="33" stroke="${s}" stroke-width="1.3"/><line x1="44" y1="22" x2="44" y2="37" stroke="${s}" stroke-width="1.3"/>
+      <path d="M8,18 L46,28 M8,22 L46,32 M8,25 L46,35" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>`;
+  } else if (bodyType === 'vuc_bau') {
+    trailer = `
+      <polygon points="22,17 50,24 50,39 22,31" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="22,17 34,12 62,19 50,24" fill="rgba(16,185,129,0.24)" stroke="#10b981" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="50,24 62,19 62,34 50,39" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="1.2" stroke-linejoin="round"/>`;
+  } else if (bodyType === 'silo') {
+    trailer = `
+      <path d="M8,16 L46,26 A6,8 0 0,1 46,37 L8,27 A6,8 0 0,1 8,16 Z" fill="${f}" stroke="${s}" stroke-width="1.3"/>
+      <polygon points="14,29 20,38 26,32" fill="${fTop}" stroke="${s}" stroke-width="1.1"/>
+      <polygon points="28,33 34,42 40,36" fill="${fTop}" stroke="${s}" stroke-width="1.1"/>`;
+  } else if (bodyType === 'tanque') {
+    trailer = `
+      <path d="M8,16 L46,26 A7,9 0 0,1 46,41 L8,31 A7,9 0 0,1 8,16 Z" fill="${f}" stroke="${s}" stroke-width="1.3"/>
+      <ellipse cx="46" cy="33.5" rx="6.5" ry="7.8" fill="${fTop}" stroke="${s}" stroke-width="1.25"/>
+      <line x1="16" y1="18" x2="16" y2="33" stroke="${s}" stroke-width="0.9" opacity="0.7"/>
+      <line x1="29" y1="21.5" x2="29" y2="36.5" stroke="${s}" stroke-width="0.9" opacity="0.7"/>`;
+  } else if (bodyType === 'container') {
+    trailer = `
+      <polygon points="5,12 44,22 44,40 5,29" fill="${f}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="5,12 18,6 57,16 44,22" fill="${fTop}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="44,22 57,16 57,34 44,40" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <line x1="12" y1="14" x2="12" y2="31" stroke="${s}" stroke-width="0.8"/><line x1="19" y1="16" x2="19" y2="33" stroke="${s}" stroke-width="0.8"/>
+      <line x1="26" y1="18" x2="26" y2="35" stroke="${s}" stroke-width="0.8"/><line x1="33" y1="20" x2="33" y2="37" stroke="${s}" stroke-width="0.8"/>`;
+  } else if (bodyType === 'bitrem') {
+    trailer = `
+      <polygon points="3,12 22,17 22,34 3,28" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="3,12 14,7 33,12 22,17" fill="${fTop}" stroke="${s}" stroke-width="1.15" stroke-linejoin="round"/>
+      <polygon points="25,18 46,24 46,41 25,35" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="25,18 36,13 57,19 46,24" fill="${fTop}" stroke="${s}" stroke-width="1.15" stroke-linejoin="round"/>
+      <polygon points="46,24 57,19 57,36 46,41" fill="${f}" stroke="${s}" stroke-width="1.15" stroke-linejoin="round"/>`;
+  } else if (bodyType === 'graneleiro') {
+    trailer = `
+      <polygon points="6,19 45,29 45,41 6,30" fill="${f}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="6,19 18,13 57,23 45,29" fill="rgba(217,119,6,0.26)" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="45,29 57,23 57,35 45,41" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <line x1="17" y1="22" x2="17" y2="33" stroke="${s}" stroke-width="0.95" opacity="0.8"/>
+      <line x1="28" y1="25" x2="28" y2="36" stroke="${s}" stroke-width="0.95" opacity="0.8"/>
+      <line x1="38" y1="27" x2="38" y2="39" stroke="${s}" stroke-width="0.95" opacity="0.8"/>`;
+  } else if (bodyType === 'sider') {
+    trailer = `
+      <polygon points="5,13 44,23 44,41 5,30" fill="${f}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="5,13 18,7 57,17 44,23" fill="${fTop}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="44,23 57,17 57,35 44,41" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <line x1="16" y1="16" x2="16" y2="33" stroke="${s}" stroke-width="0.9" stroke-dasharray="2.2 1.6"/>
+      <line x1="27" y1="19" x2="27" y2="36" stroke="${s}" stroke-width="0.9" stroke-dasharray="2.2 1.6"/>
+      <line x1="37" y1="22" x2="37" y2="39" stroke="${s}" stroke-width="0.9" stroke-dasharray="2.2 1.6"/>`;
+  } else if (bodyType === 'frio') {
+    trailer = `
+      <polygon points="5,13 44,23 44,41 5,30" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="5,13 18,7 57,17 44,23" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="44,23 57,17 57,35 44,41" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="47,23 55,20 55,27 47,30" fill="#38bdf8" fill-opacity="0.72" stroke="#e0f2fe" stroke-width="0.7"/>`;
+  } else if (bodyType === 'prancha') {
+    trailer = `
+      <polygon points="5,27 45,38 57,32 17,21" fill="${fTop}" stroke="${s}" stroke-width="1.25" stroke-linejoin="round"/>
+      <polygon points="5,27 45,38 45,41 5,30" fill="${f}" stroke="${s}" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="16,18 35,23 35,32 16,27" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="16,18 26,14 45,19 35,23" fill="rgba(16,185,129,0.32)" stroke="#10b981" stroke-width="1.15" stroke-linejoin="round"/>`;
+  }
+
+  // Cabine específica: Bicudo Americano (Img 2) vs Cara-Chata / Aero (Img 1 e 3)
+  const cabSvg = (cabStyle === 'bicudo' || cabStyle === 'bicudo_chrome')
+    ? `<!-- Cabine Bicuda Long-Nose Sleeper (Img 2) -->
+      <polygon points="53,16 70,22 70,45 53,40" fill="${f}" stroke="${s}" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="53,16 64,12 80,18 70,22" fill="${fTop}" stroke="${s}" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="70,29 88,34 96,39 96,46 70,47" fill="${f}" stroke="${s}" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="70,29 82,25 95,31 88,34" fill="${fTop}" stroke="${s}" stroke-width="1.25" stroke-linejoin="round"/>
+      <polygon points="70,22 80,18 83,26 70,30" fill="#38bdf8" fill-opacity="0.42" stroke="${s}" stroke-width="0.9"/>
+      <line x1="89" y1="39" x2="95" y2="37" stroke="${s}" stroke-width="1.1"/>
+      <line x1="89" y1="42" x2="95" y2="40" stroke="${s}" stroke-width="1.1"/>
+      <ellipse cx="78" cy="48" rx="4.2" ry="5.6" fill="#0d1117" stroke="${s}" stroke-width="1.5"/><circle cx="78" cy="48" r="1.5" fill="${s}"/>`
+    : `<!-- Cabine Cara-Chata / Highline / Aero -->
+      <polygon points="54,20 75,26 75,46 54,40" fill="${f}" stroke="${s}" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="54,20 67,14 86,20 75,26" fill="${fTop}" stroke="${s}" stroke-width="1.35" stroke-linejoin="round"/>
+      <polygon points="75,26 86,20 92,29 92,43 75,49" fill="${f}" stroke="${s}" stroke-width="1.4" stroke-linejoin="round"/>
+      ${cabStyle === 'aero_saia' ? `<polygon points="54,20 62,13 67,14 54,20" fill="${fTop}" stroke="${s}" stroke-width="1.1"/>` : ''}
+      <polygon points="64,18 72,15 78,17 70,20" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-width="0.8"/>
+      <line x1="76" y1="17" x2="81" y2="9" stroke="${s}" stroke-width="0.9"/>
+      <polygon points="77,27 86,23 90,29 77,33" fill="#38bdf8" fill-opacity="0.4" stroke="${s}" stroke-width="0.9"/>
+      <polygon points="62,25 72,28 72,34 62,31" fill="#38bdf8" fill-opacity="0.28" stroke="${s}" stroke-width="0.8"/>
+      <line x1="78" y1="38" x2="90" y2="34" stroke="${s}" stroke-width="1.1"/>
+      <line x1="78" y1="41" x2="90" y2="37" stroke="${s}" stroke-width="1.1"/>
+      <line x1="78" y1="44" x2="90" y2="40" stroke="${s}" stroke-width="1.1"/>
+      <rect x="72" y="26" width="2.5" height="6" rx="1" fill="${s}"/>
+      <ellipse cx="67" cy="47" rx="4.2" ry="5.8" fill="#0d1117" stroke="${s}" stroke-width="1.5"/><circle cx="67" cy="47" r="1.6" fill="${s}"/>`;
+
+  return `<svg viewBox="0 0 104 56" class="garage-mini-truck" aria-hidden="true">
+    <ellipse cx="52" cy="49" rx="42" ry="4.5" fill="rgba(0,0,0,0.28)"/>
+    <ellipse cx="14" cy="36" rx="3.8" ry="5.2" fill="#0d1117" stroke="${s}" stroke-width="1.35"/><circle cx="14" cy="36" r="1.4" fill="${s}"/>
+    <ellipse cx="22" cy="38" rx="3.8" ry="5.2" fill="#0d1117" stroke="${s}" stroke-width="1.35"/><circle cx="22" cy="38" r="1.4" fill="${s}"/>
+    <ellipse cx="38" cy="42" rx="4.0" ry="5.5" fill="#0d1117" stroke="${s}" stroke-width="1.4"/><circle cx="38" cy="42" r="1.5" fill="${s}"/>
+    <ellipse cx="47" cy="44" rx="4.0" ry="5.5" fill="#0d1117" stroke="${s}" stroke-width="1.4"/><circle cx="47" cy="44" r="1.5" fill="${s}"/>
+    ${trailer}
+    ${cabSvg}
+  </svg>`;
+}
+
+let garageCarouselDragBound = false;
+let garageCarouselDragged = false;
+
+function initGarageCarouselDrag() {
+  const strip = document.getElementById('garageFleetStrip');
+  if (!strip || garageCarouselDragBound) return;
+  garageCarouselDragBound = true;
+
+  let isDown = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+
+  strip.addEventListener('pointerdown', (e) => {
+    isDown = true;
+    garageCarouselDragged = false;
+    startX = e.clientX;
+    startScrollLeft = strip.scrollLeft;
+    strip.classList.add('is-dragging');
+  });
+
+  window.addEventListener('pointermove', (e) => {
+    if (!isDown) return;
+    const dx = e.clientX - startX;
+    if (Math.abs(dx) > 5) garageCarouselDragged = true;
+    strip.scrollLeft = startScrollLeft - dx;
+  });
+
+  window.addEventListener('pointerup', () => {
+    if (!isDown) return;
+    isDown = false;
+    strip.classList.remove('is-dragging');
+  });
+}
+
+function scrollGarageCarousel(dir) {
+  const strip = document.getElementById('garageFleetStrip');
+  if (!strip) return;
+  strip.scrollBy({ left: dir * 280, behavior: 'smooth' });
+}
+
+function handleGarageCardClick(truckId) {
+  if (garageCarouselDragged) {
+    garageCarouselDragged = false;
+    return;
+  }
+  selectTruck(truckId);
+}
+
+function renderGarageFleetStrip() {
+  const container = document.getElementById('garageFleetStrip');
+  if (!container) return;
+  initGarageCarouselDrag();
+
+  const alertCount = fleet.filter((t) => t.partAnomalyActive || getVehicleAvgHealth(t) < 92).length;
+  const btnAll = document.getElementById('garageFilterAll');
+  const btnAlert = document.getElementById('garageFilterAlert');
+  if (btnAll) btnAll.textContent = `Todos (${fleet.length})`;
+  if (btnAlert) btnAlert.textContent = alertCount > 0 ? `Com Alerta (${alertCount})` : 'Com Alerta';
+
+  const items = fleet.filter((tr) => {
+    const hasAlert = tr.partAnomalyActive || getVehicleAvgHealth(tr) < 92;
+    if (state.garageFilter === 'alert') return hasAlert;
+    if (state.garageFilter === 'ok') return !hasAlert;
+    return true;
+  });
+
+  if (!items.length) {
+    container.innerHTML = `<div class="text-muted" style="padding:10px;font-size:12px;">Nenhum caminhão neste filtro. Todos os veículos estão saudáveis na garagem.</div>`;
+    return;
+  }
+
+  container.innerHTML = items
+    .map((tr) => {
+      const avg = getVehicleAvgHealth(tr);
+      const isSelected = tr.id === state.selectedTruckId;
+      const hasAlert = tr.partAnomalyActive;
+      const body = getTruckBodyMeta(tr);
+      const dotCls = hasAlert ? 'dot-danger' : avg >= 95 ? 'dot-ok' : 'dot-warn';
       return `
-        <button type="button" class="${p.key === state.selectedPartKey ? 'part-btn selected' : 'part-btn'}" onclick="selectPart('${p.key}')">
-          <div>
-            <strong style="font-size:13px">${p.num}. ${p.name}</strong>
-            <div style="font-size:12px;color:var(--text-secondary)">${p.m1}</div>
-          </div>
-          <span class="status-pill ${pillCls} mono-num">${p.health}%</span>
+        <button type="button" role="listitem"
+          class="garage-truck-card ${isSelected ? 'active' : ''} ${hasAlert ? 'has-alert' : ''}"
+          onclick="handleGarageCardClick('${tr.id}')"
+          title="${tr.id} · ${tr.model} · ${tr.driver} (${hasAlert ? 'Alerta IA' : avg + '%'})">
+          <span class="garage-card-dot ${dotCls}"></span>
+          ${getMiniTruckSvg(body.type, hasAlert, body.cabStyle)}
+          <span class="garage-card-id mono-num">${tr.id}</span>
+          <span class="garage-card-driver">${tr.driver}</span>
+        </button>`;
+    })
+    .join('');
+}
+
+const PART_CAMERA_PRESETS = {
+  engine:   { yaw: 0.62,  pitch: 0.30, dist: 5.4, target: [1.75, 1.15, 0.0],   xray: true },
+  gearbox:  { yaw: 1.18,  pitch: 0.22, dist: 5.2, target: [0.45, 0.78, 0.0],   xray: true },
+  tanks:    { yaw: 1.56,  pitch: 0.25, dist: 5.3, target: [-0.25, 0.76, 0.92], xray: false },
+  starlink: { yaw: 0.58,  pitch: 0.64, dist: 5.4, target: [1.45, 2.85, 0.0],   xray: false },
+  coupling: { yaw: 1.12,  pitch: 0.42, dist: 5.2, target: [-1.35, 1.02, 0.0],  xray: false },
+  battery:  { yaw: -1.52, pitch: 0.26, dist: 5.3, target: [-0.15, 0.78, -0.92], xray: false },
+  brakes:   { yaw: -2.18, pitch: 0.22, dist: 5.4, target: [-3.9, 0.54, -0.98], xray: false },
+  tires:    { yaw: 2.26,  pitch: 0.24, dist: 5.8, target: [-3.8, 0.56, 0.98],  xray: false }
+};
+
+class GarageTruck3DViewer {
+  constructor(viewportId, canvasId) {
+    this.viewport = document.getElementById(viewportId);
+    this.canvas = document.getElementById(canvasId);
+    this.hoverTip = document.getElementById('truck3dHoverTip');
+    if (!this.viewport || !this.canvas || !window.THREE) return;
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(38, 1.4, 0.1, 100);
+    this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, alpha: true });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+    // Iluminação limpa para destacar o preenchimento da peça selecionada
+    this.ambientLight = new THREE.AmbientLight(0xffffff, 0.72);
+    this.scene.add(this.ambientLight);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 0.95);
+    keyLight.position.set(7, 11, 8);
+    this.scene.add(keyLight);
+    const rimLight = new THREE.DirectionalLight(0xf97316, 0.5);
+    rimLight.position.set(-8, 6, -7);
+    this.scene.add(rimLight);
+
+    // Círculo e pequenas grades sutis sob o modelo 3D (sem caixa/card ao redor)
+    this.floorGroup = new THREE.Group();
+    const ringGeo = new THREE.RingGeometry(4.15, 4.24, 64);
+    this.floorRingMat = new THREE.MeshBasicMaterial({ color: this.getActiveLineHex(), side: THREE.DoubleSide, transparent: true, opacity: 0.42 });
+    const ring = new THREE.Mesh(ringGeo, this.floorRingMat);
+    ring.rotation.x = -Math.PI / 2;
+    ring.position.y = 0.01;
+    this.floorGroup.add(ring);
+
+    const grid = new THREE.GridHelper(9.2, 18, 0x262d3a, 0x171c26);
+    grid.position.y = 0.005;
+    this.floorGroup.add(grid);
+    this.scene.add(this.floorGroup);
+
+    this.truckRoot = new THREE.Group();
+    this.scene.add(this.truckRoot);
+
+    this.partGroups = {};
+    this.clickableMeshes = [];
+    this.structureLines = [];
+    this.structureShellMats = [];
+    this.currentTruckId = null;
+    this.currentLoadFlag = null;
+    this.currentTrailerFlag = null;
+
+    // Câmera isométrica 3/4 frontal (igual à referência CAD)
+    this.cam = {
+      yaw: 0.72, pitch: 0.26, dist: 9.8,
+      target: new THREE.Vector3(-1.15, 1.48, 0),
+      goalYaw: 0.72, goalPitch: 0.26, goalDist: 9.8,
+      goalTarget: new THREE.Vector3(-1.15, 1.48, 0)
+    };
+    this.dragging = false;
+    this.dragMoved = false;
+    this.lastX = 0;
+    this.lastY = 0;
+    this.hoveredPart = null;
+    this.raycaster = new THREE.Raycaster();
+    this.pointer = new THREE.Vector2();
+    this.clock = new THREE.Clock();
+
+    this.bindEvents();
+    this.resize();
+    this.animate();
+  }
+
+  getActiveLineHex() {
+    const isDay = document.body.classList.contains('theme-day');
+    if (state.garageLineColor === 'white') return isDay ? 0x1e293b : 0xf1f5f9;
+    return 0xf97316;
+  }
+
+  getSelectedFillHex() {
+    return state.garageLineColor === 'white' ? 0xf97316 : 0xf97316;
+  }
+
+  isPointerOverTruck(e) {
+    const rect = this.canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return false;
+    this.pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    this.pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+    this.raycaster.setFromCamera(this.pointer, this.camera);
+    return this.raycaster.intersectObjects(this.truckRoot.children, true).length > 0;
+  }
+
+  bindEvents() {
+    this.canvas.addEventListener('pointerdown', (e) => {
+      // Só permite girar/mexer se o ponteiro encostar na área do modelo 3D
+      if (!this.isPointerOverTruck(e)) return;
+      this.dragging = true;
+      this.dragMoved = false;
+      this.lastX = e.clientX;
+      this.lastY = e.clientY;
+      this.viewport.style.cursor = 'grabbing';
+      state.garageAutoSpin = false;
+      const spinBtn = document.getElementById('btnToggleAutoSpin');
+      if (spinBtn) spinBtn.classList.remove('active');
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (this.dragging) {
+        const dx = e.clientX - this.lastX;
+        const dy = e.clientY - this.lastY;
+        if (Math.abs(dx) + Math.abs(dy) > 3) this.dragMoved = true;
+        this.lastX = e.clientX;
+        this.lastY = e.clientY;
+        this.cam.goalYaw -= dx * 0.0085;
+        this.cam.goalPitch = Math.max(0.08, Math.min(1.24, this.cam.goalPitch + dy * 0.0065));
+      } else if (state.mainView === 'inspector') {
+        this.handleHover(e);
+      }
+    });
+
+    window.addEventListener('pointerup', () => {
+      this.dragging = false;
+      if (this.viewport) this.viewport.style.cursor = 'default';
+    });
+
+    this.canvas.addEventListener('click', (e) => {
+      if (this.dragMoved) return;
+      const hitKey = this.pickPartAtEvent(e);
+      if (hitKey) selectPart(hitKey);
+    });
+
+    this.canvas.addEventListener('wheel', (e) => {
+      // Zoom apenas quando o ponteiro estiver sobre o modelo 3D
+      if (!this.isPointerOverTruck(e)) return;
+      e.preventDefault();
+      this.cam.goalDist = Math.max(3.6, Math.min(12.5, this.cam.goalDist + e.deltaY * 0.0045));
+    }, { passive: false });
+
+    window.addEventListener('resize', () => this.resize());
+  }
+
+  pickPartAtEvent(e) {
+    const rect = this.canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    this.pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    this.pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+    this.raycaster.setFromCamera(this.pointer, this.camera);
+    const hits = this.raycaster.intersectObjects(this.clickableMeshes, false);
+    if (hits.length > 0 && hits[0].object.userData.partKey) {
+      return hits[0].object.userData.partKey;
+    }
+    return null;
+  }
+
+  handleHover(e) {
+    const rect = this.canvas.getBoundingClientRect();
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+      this.hoveredPart = null;
+      if (this.hoverTip) this.hoverTip.classList.add('hidden');
+      return;
+    }
+    const key = this.pickPartAtEvent(e);
+    const overTruck = key ? true : this.isPointerOverTruck(e);
+    this.hoveredPart = key;
+    this.viewport.style.cursor = key ? 'pointer' : (overTruck ? 'grab' : 'default');
+    if (key && this.hoverTip) {
+      const part = getCurrentTruckParts().find((p) => p.key === key);
+      if (part) {
+        this.hoverTip.textContent = `${part.num}. ${part.name} (${part.health}%) — Clique p/ focar`;
+        this.hoverTip.style.left = `${e.clientX - rect.left}px`;
+        this.hoverTip.style.top = `${e.clientY - rect.top}px`;
+        this.hoverTip.classList.remove('hidden');
+      }
+    } else if (this.hoverTip) {
+      this.hoverTip.classList.add('hidden');
+    }
+  }
+
+  resize() {
+    if (!this.viewport || !this.renderer) return;
+    const w = this.viewport.clientWidth;
+    const h = this.viewport.clientHeight;
+    if (w < 10 || h < 10) return;
+    this.camera.aspect = w / h;
+    this.camera.updateProjectionMatrix();
+    this.renderer.setSize(w, h, false);
+  }
+
+  // Cria malha estrutural CAD: corpo escuro semi-transparente + linhas brancas/laranjas nítidas
+  addWireframeShell(geo, x, y, z, rx = 0, ry = 0, rz = 0, isCabin = false, threshold = 16) {
+    const isDay = document.body.classList.contains('theme-day');
+    const shellMat = new THREE.MeshStandardMaterial({
+      color: isDay ? 0xe2e8f0 : 0x090d14,
+      roughness: 0.9,
+      metalness: 0.1,
+      transparent: true,
+      opacity: isCabin && state.garageXray ? 0.22 : 0.72,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1
+    });
+    shellMat.userData = { isCabin };
+    this.structureShellMats.push(shellMat);
+
+    const mesh = new THREE.Mesh(geo, shellMat);
+    mesh.position.set(x, y, z);
+    mesh.rotation.set(rx, ry, rz);
+
+    const edges = new THREE.EdgesGeometry(geo, threshold);
+    const lineMat = new THREE.LineBasicMaterial({
+      color: this.getActiveLineHex(),
+      transparent: true,
+      opacity: isCabin && state.garageXray ? 0.62 : 0.92
+    });
+    const wire = new THREE.LineSegments(edges, lineMat);
+    wire.userData.isCabin = isCabin;
+    mesh.add(wire);
+    this.structureLines.push(wire);
+
+    this.truckRoot.add(mesh);
+    return mesh;
+  }
+
+  // Cria peça interativa: normalmente wireframe limpo; quando SELECIONADA fica PREENCHIDA e luminosa!
+  addInteractivePart(partKey, geo, x, y, z, rx = 0, ry = 0, rz = 0, threshold = 15) {
+    const fillMat = new THREE.MeshStandardMaterial({
+      color: 0xf97316,
+      emissive: 0xf97316,
+      emissiveIntensity: 0.0,
+      roughness: 0.32,
+      metalness: 0.35,
+      transparent: true,
+      opacity: 0.08,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1
+    });
+
+    const mesh = new THREE.Mesh(geo, fillMat);
+    mesh.position.set(x, y, z);
+    mesh.rotation.set(rx, ry, rz);
+    mesh.userData.partKey = partKey;
+
+    const edges = new THREE.EdgesGeometry(geo, threshold);
+    const edgeMat = new THREE.LineBasicMaterial({
+      color: this.getActiveLineHex(),
+      transparent: true,
+      opacity: 0.92
+    });
+    const wire = new THREE.LineSegments(edges, edgeMat);
+    mesh.add(wire);
+    mesh.userData.wire = wire;
+
+    if (!this.partGroups[partKey]) this.partGroups[partKey] = [];
+    this.partGroups[partKey].push(mesh);
+    this.clickableMeshes.push(mesh);
+    this.truckRoot.add(mesh);
+    return mesh;
+  }
+
+  syncVehicle(tr) {
+    if (!tr || !window.THREE) return;
+    const meta = getTruckBodyMeta(tr);
+    const titleEl = document.getElementById('stage3dTruckTitle');
+    if (titleEl) titleEl.textContent = tr.id;
+    const bodyEl = document.getElementById('stage3dBodyType');
+    if (bodyEl) {
+      bodyEl.textContent = `${tr.model} · Placa ${tr.plate} · ${tr.driver}`;
+    }
+
+    const loadedFlag = tr.loadTons > 0;
+    if (
+      this.currentTruckId !== tr.id ||
+      this.currentLoadFlag !== loadedFlag ||
+      this.currentTrailerFlag !== state.garageShowTrailer
+    ) {
+      this.currentTruckId = tr.id;
+      this.currentLoadFlag = loadedFlag;
+      this.currentTrailerFlag = state.garageShowTrailer;
+      this.buildTruckGeometry(tr, meta);
+    }
+    this.applyXrayState();
+    this.applyLineColors();
+    this.updatePartHighlights(tr);
+  }
+
+  buildTruckGeometry(tr, meta) {
+    while (this.truckRoot.children.length > 0) {
+      this.truckRoot.remove(this.truckRoot.children[0]);
+    }
+    this.partGroups = {};
+    this.clickableMeshes = [];
+    this.structureLines = [];
+    this.structureShellMats = [];
+
+    // ==================== 1. CABINE ESPECÍFICA POR MODELO ====================
+    const cabStyle = meta.cabStyle || 'padrao';
+    const isBicudo = cabStyle === 'bicudo' || cabStyle === 'bicudo_chrome';
+    const isVuc = cabStyle === 'vuc';
+    const frontAxleX = isBicudo ? 2.15 : (isVuc ? 1.55 : 1.48);
+
+    if (isBicudo) {
+      // MODELO IMAGEM 2: BICUDO LONG-NOSE AERO SLEEPER (Volvo VNL 860 / Peterbilt 579)
+      const noseCab = new THREE.Shape();
+      noseCab.moveTo(0.05, 0.68);
+      noseCab.lineTo(3.25, 0.68);
+      noseCab.lineTo(3.42, 0.96);
+      noseCab.lineTo(3.28, 1.56);
+      noseCab.lineTo(2.15, 1.82);
+      noseCab.lineTo(1.88, 2.52);
+      noseCab.lineTo(1.22, 3.22);
+      noseCab.lineTo(0.08, 3.26);
+      noseCab.lineTo(0.05, 0.68);
+
+      const bicudoGeo = new THREE.ExtrudeGeometry(noseCab, {
+        depth: 1.92, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.07, bevelSegments: 3
+      });
+      bicudoGeo.translate(0, 0, -0.96);
+      this.addWireframeShell(bicudoGeo, 0, 0, 0, 0, 0, 0, true, 12);
+
+      this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.66, 1.24), 3.36, 1.22, 0, 0, 0, 0.14, true, 12);
+      for (let g = 0; g < 4; g++) {
+        this.addWireframeShell(new THREE.BoxGeometry(0.06, 0.06, 1.12), 3.42, 1.42 - g * 0.14, 0, 0, 0, 0.14, true, 12);
+      }
+      this.addWireframeShell(new THREE.BoxGeometry(0.32, 0.36, 2.08), 3.28, 0.76, 0, 0, 0, 0, false, 14);
+      this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.68, 1.76), 2.02, 2.18, 0, 0, 0, -0.34, true, 10);
+      [-1.16, 1.16].forEach((zs) => {
+        this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.46, 0.12), 1.82, 2.12, zs, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.CylinderGeometry(0.025, 0.025, 0.28, 8), 1.82, 2.26, zs * 0.88, Math.PI / 2, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(2.6, 0.44, 0.12), 0.15, 0.68, zs * 0.88, 0, 0, 0, false, 14);
+        // Escapamentos verticais duplos clássicos no Peterbilt Florestal
+        if (cabStyle === 'bicudo_chrome') {
+          this.addWireframeShell(new THREE.CylinderGeometry(0.075, 0.075, 2.65, 10), 0.12, 2.38, zs * 0.92, 0, 0, 0, false, 12);
+        }
+      });
+    } else if (isVuc) {
+      // CABINE COMPACTA VUC ELÉTRICO URBANO (4x2)
+      const vucShape = new THREE.Shape();
+      vucShape.moveTo(0.75, 0.62);
+      vucShape.lineTo(2.42, 0.62);
+      vucShape.lineTo(2.52, 0.92);
+      vucShape.lineTo(2.44, 1.62);
+      vucShape.lineTo(2.18, 2.34);
+      vucShape.lineTo(0.82, 2.38);
+      vucShape.lineTo(0.75, 0.62);
+      const vucGeo = new THREE.ExtrudeGeometry(vucShape, { depth: 1.74, bevelEnabled: true, bevelThickness: 0.06, bevelSize: 0.06, bevelSegments: 2 });
+      vucGeo.translate(0, 0, -0.87);
+      this.addWireframeShell(vucGeo, 0, 0, 0, 0, 0, 0, true, 12);
+      this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.64, 1.56), 2.32, 1.98, 0, 0, 0, -0.26, true, 10);
+      this.addWireframeShell(new THREE.BoxGeometry(0.24, 0.34, 1.82), 2.42, 0.78, 0, 0, 0, 0, false, 12);
+      [-1.02, 1.02].forEach((zs) => {
+        this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.36, 0.1), 2.05, 1.88, zs, 0, 0, 0, false, 12);
+      });
+    } else {
+      // CABINE CARA-CHATA (PADRÃO / SCANIA S HIGHLINE / VOLVO FH AERO / OFF-ROAD AROCS)
+      const cabHeight = cabStyle === 'scania_s' ? 3.16 : 3.00;
+      const cabShape = new THREE.Shape();
+      cabShape.moveTo(0.18, 0.62);
+      cabShape.lineTo(2.44, 0.62);
+      cabShape.lineTo(2.58, 0.88);
+      cabShape.lineTo(2.54, 1.76);
+      cabShape.lineTo(2.34, 2.66);
+      cabShape.lineTo(2.02, cabHeight);
+      cabShape.lineTo(0.32, cabHeight + 0.02);
+      cabShape.lineTo(0.14, cabHeight - 0.14);
+      cabShape.lineTo(0.18, 0.62);
+
+      const cabGeo = new THREE.ExtrudeGeometry(cabShape, {
+        depth: 1.98, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.07, bevelSegments: 3
+      });
+      cabGeo.translate(0, 0, -0.99);
+      this.addWireframeShell(cabGeo, 0, 0, 0, 0, 0, 0, true, 12);
+
+      // Quebra-mato + snorkel vertical no MB Arocs 8x4 Off-Road
+      if (cabStyle === 'offroad') {
+        this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.72, 1.78), 2.74, 1.18, 0, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.CylinderGeometry(0.08, 0.08, 2.1, 10), 0.25, 2.15, -1.08, 0, 0, 0, false, 12);
+      }
+
+      // Defletor traseiro triangular + saia lateral completa (MODELO IMAGEM 1: Volvo FH Aero!)
+      if (cabStyle === 'aero_saia') {
+        const defShape = new THREE.Shape();
+        defShape.moveTo(0.16, 2.98);
+        defShape.lineTo(1.55, 2.98);
+        defShape.lineTo(0.16, 3.55);
+        defShape.lineTo(0.16, 2.98);
+        const defGeo = new THREE.ExtrudeGeometry(defShape, { depth: 1.92, bevelEnabled: false });
+        defGeo.translate(0, 0, -0.96);
+        this.addWireframeShell(defGeo, 0, 0, 0, 0, 0, 0, false, 14);
+        [-1.02, 1.02].forEach((zs) => {
+          this.addWireframeShell(new THREE.BoxGeometry(2.1, 0.56, 0.12), -0.35, 0.72, zs, 0, 0, 0, false, 14);
+        });
+      }
+
+      // Interior visível (2 bancos esportivos + volante + painel) + faróis no teto (MODELO IMAGEM 3: Scania S Highline!)
+      if (cabStyle === 'scania_s') {
+        [-0.48, 0.48].forEach((sz) => {
+          this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.78, 0.42), 1.32, 2.18, sz, 0, 0, 0.14, false, 12);
+          this.addWireframeShell(new THREE.BoxGeometry(0.42, 0.12, 0.42), 1.52, 1.82, sz, 0, 0, 0, false, 12);
+        });
+        this.addWireframeShell(new THREE.TorusGeometry(0.19, 0.03, 8, 16), 1.96, 2.02, 0.48, 0, Math.PI / 2, 0.35, false, 12); // Volante
+        this.addWireframeShell(new THREE.BoxGeometry(0.32, 0.18, 1.72), 2.18, 1.88, 0, 0, 0, 0, false, 12); // Painel
+        // Faróis auxiliares embutidos no teto Highline
+        [-0.66, 0.66].forEach((tz) => {
+          this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.14, 0.28), 2.28, 2.96, tz, 0, 0, -0.15, false, 12);
+        });
+      }
+
+      // Quebra-sol aerodinâmico + 3 luzes de topo
+      this.addWireframeShell(new THREE.BoxGeometry(0.34, 0.16, 2.02), 2.48, 2.74, 0, 0, 0, -0.18, false, 14);
+      [-0.72, 0, 0.72].forEach((lz) => {
+        this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.06, 0.16), 2.62, 2.81, lz, 0, 0, 0, false, 12);
+      });
+
+      // Para-brisa panorâmico + 2 limpadores
+      this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.76, 1.84), 2.45, 2.24, 0, 0, 0, -0.22, true, 10);
+      this.addWireframeShell(new THREE.BoxGeometry(0.04, 0.04, 0.56), 2.55, 1.88, 0.42, 0.12, 0, 0, false, 12);
+      this.addWireframeShell(new THREE.BoxGeometry(0.04, 0.04, 0.56), 2.55, 1.88, -0.26, 0.12, 0, 0, false, 12);
+
+      // Janelas laterais + maçanetas + defletores de canto
+      [-1.03, 1.03].forEach((zs) => {
+        this.addWireframeShell(new THREE.BoxGeometry(1.18, 0.68, 0.06), 1.48, 2.24, zs, 0, 0, 0, true, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.18, 0.06, 0.05), 0.95, 1.56, zs * 1.02, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.26, 0.58, 0.12), 2.42, 1.48, zs * 0.96, 0, zs > 0 ? -0.35 : 0.35, 0, false, 12);
+      });
+
+      // Grade frontal (5 barras no Scania S, 4 barras nos demais)
+      const bars = cabStyle === 'scania_s' ? 5 : 4;
+      this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.68, 1.52), 2.56, 1.44, 0, 0, 0, 0, true, 12);
+      for (let g = 0; g < bars; g++) {
+        this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.06, 1.42 - g * 0.06), 2.61, 1.70 - g * 0.125, 0, 0, 0, 0, true, 12);
+      }
+
+      // Para-choque dianteiro + grade inferior + faróis
+      this.addWireframeShell(new THREE.BoxGeometry(0.32, 0.44, 2.08), 2.48, 0.78, 0, 0, 0, 0, false, 14);
+      this.addWireframeShell(new THREE.BoxGeometry(0.07, 0.07, 1.12), 2.64, 0.92, 0, 0, 0, 0, false, 12);
+      this.addWireframeShell(new THREE.BoxGeometry(0.07, 0.07, 1.06), 2.64, 0.78, 0, 0, 0, 0, false, 12);
+      [-0.78, 0.78].forEach((fz) => {
+        this.addWireframeShell(new THREE.BoxGeometry(0.1, 0.22, 0.34), 2.62, 0.88, fz, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.08, 0.1, 0.22), 2.63, 0.66, fz, 0, 0, 0, false, 12);
+      });
+
+      // Espelhos retrovisores duplos
+      [-1.22, 1.22].forEach((zs) => {
+        this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.48, 0.14), 2.16, 2.08, zs, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.18, 0.14), 2.16, 2.44, zs * 0.98, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.CylinderGeometry(0.025, 0.025, 0.28, 8), 2.16, 2.34, zs * 0.88, Math.PI / 2, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.CylinderGeometry(0.025, 0.025, 0.28, 8), 2.16, 1.88, zs * 0.88, Math.PI / 2, 0, 0, false, 12);
+      });
+    }
+
+    // Arcos de roda dianteira + degraus de embarque
+    const frontArch = new THREE.CylinderGeometry(0.64, 0.64, 0.38, 18, 1, true, -Math.PI * 0.44, Math.PI * 0.88);
+    [-0.98, 0.98].forEach((zs) => {
+      this.addWireframeShell(frontArch, frontAxleX, 0.54, zs, Math.PI / 2, 0, 0, false, 14);
+      if (cabStyle !== 'bicudo') {
+        this.addWireframeShell(new THREE.BoxGeometry(0.46, 0.07, 0.24), 2.12, 0.56, zs * 0.96, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.42, 0.07, 0.22), 2.10, 0.82, zs * 0.96, 0, 0, 0, false, 12);
+      }
+    });
+
+    // ==================== 2. CHASSI LONGARINAS, PROTETOR LATERAL & ESCAPAMENTO ====================
+    const chassisLen = isVuc ? 4.4 : (state.garageShowTrailer ? 7.8 : 5.1);
+    const chassisCenterX = isVuc ? 0.15 : (state.garageShowTrailer ? -1.45 : -0.25);
+    this.addWireframeShell(new THREE.BoxGeometry(chassisLen, 0.2, 0.14), chassisCenterX, 0.7, 0.42, 0, 0, 0, false, 14);
+    this.addWireframeShell(new THREE.BoxGeometry(chassisLen, 0.2, 0.14), chassisCenterX, 0.7, -0.42, 0, 0, 0, false, 14);
+    const crossXs = isVuc ? [-1.9, -1.0, -0.1, 0.8] : [-2.75, -1.95, -1.15, -0.35, 0.45];
+    crossXs.forEach((tx) => {
+      this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.16, 0.82), tx, 0.7, 0, 0, 0, 0, false, 14);
+    });
+
+    if (!isVuc) {
+      // Protetores laterais anti-ciclista + escapamento + para-lamas duplos 6x4
+      [-1.02, 1.02].forEach((zs) => {
+        this.addWireframeShell(new THREE.BoxGeometry(2.15, 0.08, 0.06), -0.45, 0.56, zs, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(2.15, 0.08, 0.06), -0.45, 0.76, zs, 0, 0, 0, false, 12);
+      });
+      this.addWireframeShell(new THREE.CylinderGeometry(0.06, 0.06, 0.95, 10), 0.72, 0.44, 0.78, 0, 0, Math.PI / 2, false, 12);
+      const rearFender = new THREE.CylinderGeometry(0.62, 0.62, 0.48, 18, 1, true, -Math.PI * 0.42, Math.PI * 0.84);
+      [-1.18, -2.32].forEach((fx) => {
+        [-0.96, 0.96].forEach((fz) => {
+          this.addWireframeShell(rearFender, fx, 0.54, fz, Math.PI / 2, 0, 0, false, 16);
+        });
+      });
+    } else {
+      // Para-lama traseiro único limpo para o VUC 4x2 (CAM-51)
+      const vucFender = new THREE.CylinderGeometry(0.56, 0.56, 0.42, 16, 1, true, -Math.PI * 0.42, Math.PI * 0.84);
+      [-0.92, 0.92].forEach((fz) => {
+        this.addWireframeShell(vucFender, -1.25, 0.52, fz, Math.PI / 2, 0, 0, false, 16);
+      });
+    }
+
+    // ==================== 3. AS 8 PEÇAS INTERATIVAS + TECNOLOGIAS ROTA PERFEITA ====================
+
+    // PEÇA 1: MOTOR 6-CILINDROS TURBO-DIESEL + INTERCOOLER + RADAR ADAS
+    this.addInteractivePart('engine', new THREE.BoxGeometry(1.16, 0.82, 0.82), 1.68, 1.16, 0);
+    this.addInteractivePart('engine', new THREE.CylinderGeometry(0.19, 0.19, 0.66, 16), 1.72, 1.68, 0.25, 0, 0, Math.PI / 2);
+    this.addInteractivePart('engine', new THREE.BoxGeometry(0.16, 0.62, 1.14), 2.38, 1.24, 0); // Intercooler/Radiador frontal
+
+    // PEÇA 2: TRANSMISSÃO AUTOMATIZADA 12v + CARDÃ + DIFERENCIAL
+    this.addInteractivePart('gearbox', new THREE.BoxGeometry(0.94, 0.52, 0.62), 0.56, 0.86, 0);
+    this.addInteractivePart('gearbox', new THREE.CylinderGeometry(0.1, 0.1, 1.65, 14), -0.68, 0.66, 0, 0, 0, Math.PI / 2);
+    this.addInteractivePart('gearbox', new THREE.SphereGeometry(0.24, 14, 12), -1.18, 0.54, 0);
+
+    // PEÇA 3: TANQUES DE DIESEL DUPLOS COM SENSOR ULTRASSÔNICO + ARLA 32 (lateral esquerda +Z)
+    this.addInteractivePart('tanks', new THREE.CylinderGeometry(0.3, 0.3, 1.48, 20), -0.25, 0.72, 0.78, 0, 0, Math.PI / 2);
+    this.addInteractivePart('tanks', new THREE.BoxGeometry(0.22, 0.12, 0.22), -0.25, 1.04, 0.78); // Sensor capacitivo topo tanque
+    this.addInteractivePart('tanks', new THREE.BoxGeometry(0.38, 0.42, 0.38), 0.72, 0.72, 0.78); // Tanque Arla 32
+
+    // PEÇA 4: ANTENA STARLINK LEO + ANTENA 5G + 4 CÂMERAS ROTACAM 360° + RADAR ADAS (adaptados por cabine!)
+    if (isBicudo) {
+      // CAM-31 e CAM-48 (Bicudo Sleeper): assentados perfeitamente no teto alto do sleeper e capô longo
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.84, 0.09, 0.68), 0.62, 3.31, 0);
+      this.addInteractivePart('starlink', new THREE.CylinderGeometry(0.016, 0.024, 0.68, 8), 0.92, 3.60, 0.48, 0.14, 0, -0.22);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.16, 0.11, 0.22), 1.90, 2.58, 0);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.12, 0.11, 0.14), 1.82, 1.84, 1.16);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.12, 0.11, 0.14), 1.82, 1.84, -1.16);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.16, 0.12, 0.22), 3.44, 0.76, 0);
+    } else if (isVuc) {
+      // CAM-51 (VUC Elétrico): Starlink compacta e antena 5G encaixadas no teto baixo do VUC
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.72, 0.08, 0.58), 1.46, 2.44, 0);
+      this.addInteractivePart('starlink', new THREE.CylinderGeometry(0.014, 0.022, 0.56, 8), 1.88, 2.68, 0.36, 0.12, 0, -0.22);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.14, 0.10, 0.20), 2.22, 2.36, 0);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.11, 0.10, 0.12), 2.05, 1.66, 1.02);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.11, 0.10, 0.12), 2.05, 1.66, -1.02);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.14, 0.11, 0.20), 2.54, 0.76, 0);
+    } else {
+      // Cabines cara-chata (Padrão / Scania S Highline / Volvo FH Aero / Arocs Off-Road)
+      const roofY = cabStyle === 'scania_s' ? 3.24 : 3.08;
+      const starX = cabStyle === 'aero_saia' ? 1.56 : 1.18;
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.88, 0.09, 0.72), starX, roofY, 0);
+      this.addInteractivePart('starlink', new THREE.CylinderGeometry(0.016, 0.026, 0.78, 8), 1.88, roofY + 0.34, 0.42, 0.16, 0, -0.3);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.18, 0.12, 0.24), 2.48, 2.74, 0);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.14, 0.12, 0.16), 2.16, 1.78, 1.22);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.14, 0.12, 0.16), 2.16, 1.78, -1.22);
+      this.addInteractivePart('starlink', new THREE.BoxGeometry(0.16, 0.14, 0.22), 2.64, 0.68, 0);
+    }
+
+    // PEÇA 5: QUINTA RODA, PINO-REI & SUSPENSÃO PNEUMÁTICA
+    this.addInteractivePart('coupling', new THREE.CylinderGeometry(0.54, 0.54, 0.14, 24), -1.48, 0.94, 0);
+    this.addInteractivePart('coupling', new THREE.BoxGeometry(0.88, 0.12, 0.98), -1.48, 0.84, 0);
+    this.addInteractivePart('coupling', new THREE.CylinderGeometry(0.16, 0.16, 0.3, 14), -1.18, 0.68, 0.5);
+    this.addInteractivePart('coupling', new THREE.CylinderGeometry(0.16, 0.16, 0.3, 14), -1.18, 0.68, -0.5);
+
+    // PEÇA 6: SISTEMA 24V, BATERIAS & EDGE AI NVIDIA JETSON ORIN + TPM 2.0 (lateral direita -Z)
+    this.addInteractivePart('battery', new THREE.BoxGeometry(1.06, 0.48, 0.46), -0.22, 0.72, -0.78);
+    this.addInteractivePart('battery', new THREE.BoxGeometry(0.46, 0.32, 0.32), 0.68, 0.78, -0.78); // Caixa Edge AI Jetson
+
+    // ==================== 4. SEMIRREBOQUE / CARRETA ESPECÍFICA POR CAMINHÃO ====================
+    const trailerAxles = [];
+    if (state.garageShowTrailer) {
+      if (meta.type === 'basculante') {
+        // Caçamba Basculante reforçada + pistão hidráulico frontal
+        this.addWireframeShell(new THREE.BoxGeometry(4.65, 1.56, 2.12), -2.45, 1.96, 0, 0, 0, 0, false, 14);
+        [-4.0, -3.0, -2.0, -1.0].forEach((bx) => {
+          this.addWireframeShell(new THREE.BoxGeometry(0.1, 1.52, 2.18), bx, 1.96, 0, 0, 0, 0, false, 12);
+        });
+        this.addWireframeShell(new THREE.CylinderGeometry(0.12, 0.16, 1.65, 10), -0.02, 1.82, 0, 0, 0, -0.18, false, 12);
+        trailerAxles.push(-3.45, -4.35);
+      } else if (meta.type === 'cegonha') {
+        // Cegonha 2 andares com pilares apoiados no chassi e 3 carros apoiados nas plataformas (zero flutuação!)
+        this.addWireframeShell(new THREE.BoxGeometry(5.6, 0.14, 2.12), -2.9, 1.02, 0, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(5.6, 0.12, 2.12), -2.9, 2.34, 0, 0, 0, 0, false, 12);
+        [-5.55, -3.75, -1.95, -0.25].forEach((px) => {
+          [-1.02, 1.02].forEach((pz) => {
+            this.addWireframeShell(new THREE.BoxGeometry(0.1, 1.38, 0.1), px, 1.68, pz, 0, 0, 0, false, 12);
+          });
+        });
+        // 3 carros 3D apoiados exatamente sobre o deck inferior (y=1.09) e superior (y=2.40)
+        [[-4.4, 2.66], [-2.05, 2.66], [-3.15, 1.35]].forEach(([cx, cy]) => {
+          this.addWireframeShell(new THREE.BoxGeometry(1.7, 0.44, 1.44), cx, cy, 0, 0, 0, 0, false, 12);
+          this.addWireframeShell(new THREE.BoxGeometry(0.95, 0.34, 1.24), cx - 0.08, cy + 0.36, 0, 0, 0, 0, false, 12);
+          [-0.52, 0.52].forEach((wx) => {
+            [-0.72, 0.72].forEach((wz) => {
+              this.addWireframeShell(new THREE.CylinderGeometry(0.16, 0.16, 0.12, 10), cx + wx, cy - 0.11, wz, Math.PI / 2, 0, 0, false, 14);
+            });
+          });
+        });
+        trailerAxles.push(-3.55, -4.45, -5.25);
+      } else if (meta.type === 'florestal') {
+        // Carreta Florestal com fueiros e feixe de toras 3D
+        this.addWireframeShell(new THREE.BoxGeometry(5.35, 0.2, 2.1), -2.85, 1.14, 0, 0, 0, 0, false, 12);
+        [-4.9, -3.5, -2.1, -0.7].forEach((fx) => {
+          [-1.02, 1.02].forEach((fz) => {
+            this.addWireframeShell(new THREE.BoxGeometry(0.1, 1.85, 0.1), fx, 2.08, fz, 0, 0, 0, false, 12);
+          });
+        });
+        [[-0.55, 1.55], [0, 1.55], [0.55, 1.55], [-0.28, 2.05], [0.28, 2.05], [0, 2.52]].forEach(([lz, ly]) => {
+          this.addWireframeShell(new THREE.CylinderGeometry(0.24, 0.24, 5.1, 12), -2.85, ly, lz, 0, 0, Math.PI / 2, false, 14);
+        });
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else if (meta.type === 'vuc_bau') {
+        // Baú Urbano Compacto alinhado atrás da cabine VUC 4x2 (CAM-51)
+        this.addWireframeShell(new THREE.BoxGeometry(2.85, 1.86, 1.84), -0.82, 1.76, 0, 0, 0, 0, false, 14);
+        this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.14, 1.78), -2.18, 0.56, 0, 0, 0, 0, false, 12);
+      } else if (meta.type === 'silo') {
+        // Carreta Silo Cimento Pressurizado em V com 3 cones inferiores
+        this.addWireframeShell(new THREE.CylinderGeometry(0.88, 0.88, 4.95, 20), -2.85, 2.38, 0, 0, 0, Math.PI / 2, false, 16);
+        [-4.1, -2.85, -1.6].forEach((sx) => {
+          this.addWireframeShell(new THREE.ConeGeometry(0.62, 0.88, 14), sx, 1.38, 0, Math.PI, 0, 0, false, 14);
+        });
+        this.addWireframeShell(new THREE.BoxGeometry(4.4, 0.06, 0.45), -2.85, 3.3, 0, 0, 0, 0, false, 12);
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else if (meta.type === 'tanque') {
+        // Carreta Tanque Cilíndrica MOPP com bocais superiores e passarela
+        this.addWireframeShell(new THREE.CylinderGeometry(0.96, 0.96, 5.15, 22), -2.85, 2.16, 0, 0, 0, Math.PI / 2, false, 16);
+        [-4.2, -2.85, -1.5].forEach((bx) => {
+          this.addWireframeShell(new THREE.CylinderGeometry(0.22, 0.22, 0.18, 12), bx, 3.16, 0, 0, 0, 0, false, 14);
+        });
+        this.addWireframeShell(new THREE.BoxGeometry(4.6, 0.06, 0.48), -2.85, 3.16, 0.42, 0, 0, 0, false, 12);
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else if (meta.type === 'container') {
+        // Container Marítimo 40ft corrugado com travas twist-lock
+        this.addWireframeShell(new THREE.BoxGeometry(5.4, 2.42, 2.14), -2.85, 2.34, 0, 0, 0, 0, false, 14);
+        for (let cx = -5.1; cx <= -0.6; cx += 0.55) {
+          this.addWireframeShell(new THREE.BoxGeometry(0.08, 2.36, 2.18), cx, 2.34, 0, 0, 0, 0, false, 12);
+        }
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else if (meta.type === 'bitrem') {
+        this.addWireframeShell(new THREE.BoxGeometry(2.65, 2.22, 2.12), -1.45, 2.24, 0, 0, 0, 0, false, 14);
+        this.addWireframeShell(new THREE.BoxGeometry(2.65, 2.22, 2.12), -4.35, 2.24, 0, 0, 0, 0, false, 14);
+        trailerAxles.push(-2.45, -3.55, -4.45, -5.25);
+      } else if (meta.type === 'graneleiro') {
+        this.addWireframeShell(new THREE.BoxGeometry(5.2, 1.38, 2.12), -2.75, 1.82, 0, 0, 0, 0, false, 14);
+        [-4.5, -3.3, -2.1, -0.9].forEach((rx) => {
+          this.addWireframeShell(new THREE.BoxGeometry(0.08, 1.38, 2.16), rx, 1.82, 0, 0, 0, 0, false, 12);
+        });
+        if (tr.loadTons > 0) {
+          this.addWireframeShell(new THREE.BoxGeometry(4.95, 0.28, 1.92), -2.75, 2.58, 0, 0, 0, 0, false, 14);
+        }
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else if (meta.type === 'prancha') {
+        this.addWireframeShell(new THREE.BoxGeometry(5.3, 0.24, 2.18), -2.8, 1.14, 0, 0, 0, 0, false, 14);
+        this.addWireframeShell(new THREE.BoxGeometry(2.55, 1.02, 1.54), -2.85, 1.78, 0, 0, 0, 0, false, 14);
+        this.addWireframeShell(new THREE.CylinderGeometry(0.42, 0.42, 1.62, 14), -2.2, 1.56, 0, Math.PI / 2, 0, 0, false, 14);
+        trailerAxles.push(-3.55, -4.45, -5.25);
+      } else if (meta.type === 'sider') {
+        this.addWireframeShell(new THREE.BoxGeometry(5.35, 2.38, 2.12), -2.8, 2.32, 0, 0, 0, 0, false, 14);
+        [-4.6, -3.4, -2.2, -1.0].forEach((sx) => {
+          this.addWireframeShell(new THREE.BoxGeometry(0.06, 2.34, 2.15), sx, 2.32, 0, 0, 0, 0, false, 12);
+        });
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      } else {
+        // Baú Fechado (CAM-01, CAM-08) ou Baú Frio -18°C (CAM-23) — igual ao baú limpo da imagem!
+        this.addWireframeShell(new THREE.BoxGeometry(5.35, 2.46, 2.14), -2.8, 2.36, 0, 0, 0, 0, false, 14);
+        // Luzes de gabarito no topo frontal do baú (igual à imagem!)
+        this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.08, 0.16), -0.18, 3.56, 0.96, 0, 0, 0, false, 12);
+        this.addWireframeShell(new THREE.BoxGeometry(0.12, 0.08, 0.16), -0.18, 3.56, -0.96, 0, 0, 0, false, 12);
+        // Lacre Eletrônico Satelital + RotaCAM traseira
+        this.addInteractivePart('starlink', new THREE.BoxGeometry(0.14, 0.16, 0.24), -5.52, 3.45, 0);
+        if (meta.type === 'frio') {
+          // Unidade frigorífica Thermo King na frente do baú
+          this.addWireframeShell(new THREE.BoxGeometry(0.46, 0.84, 1.48), 0.1, 2.98, 0, 0, 0, 0, false, 14);
+        }
+        trailerAxles.push(-3.45, -4.35, -5.15);
+      }
+      // Para-choque traseiro + caixa de ferramentas lateral sob a carreta (exceto VUC que já tem para-choque próprio)
+      if (!isVuc) {
+        this.addWireframeShell(new THREE.BoxGeometry(0.98, 0.46, 0.48), -2.15, 0.76, 0.78, 0, 0, 0, false, 14);
+        this.addWireframeShell(new THREE.BoxGeometry(0.14, 0.16, 2.02), -5.45, 0.58, 0, 0, 0, 0, false, 14);
+      }
+    }
+
+    // ==================== 5. RODAS DETALHADAS (PNEUS TPMS = PEÇA 8 | FREIOS = PEÇA 7) ====================
+    const allAxles = isVuc
+      ? [
+          { x: frontAxleX, dual: false, isHotAxle: false },
+          { x: -1.25, dual: true, isHotAxle: true }
+        ]
+      : [
+          { x: frontAxleX, dual: false, isHotAxle: false },
+          { x: -1.18, dual: true, isHotAxle: !state.garageShowTrailer },
+          { x: -2.32, dual: true, isHotAxle: false },
+          ...trailerAxles.map((tx, idx) => ({ x: tx, dual: true, isHotAxle: idx === 1 }))
+        ];
+
+    allAxles.forEach((ax) => {
+      [-0.98, 0.98].forEach((az) => {
+        const w = ax.dual ? 0.44 : 0.30;
+        // Pneu principal com banda detalhada (Peça 8)
+        this.addInteractivePart('tires', new THREE.CylinderGeometry(0.51, 0.51, w, 24), ax.x, 0.51, az, Math.PI / 2, 0, 0, 18);
+        // Aro interno + Tambor/Disco de Freio + Sensor Térmico (Peça 7)
+        const drum = this.addInteractivePart('brakes', new THREE.CylinderGeometry(0.29, 0.29, w + 0.05, 18), ax.x, 0.51, az, Math.PI / 2, 0, 0, 16);
+        drum.userData.isHotBrake = ax.isHotAxle && az < 0;
+        // Calota / Cubo central de parafusos
+        this.addWireframeShell(new THREE.CylinderGeometry(0.14, 0.14, w + 0.09, 12), ax.x, 0.51, az, Math.PI / 2, 0, 0, false, 15);
+      });
+    });
+  }
+
+  applyLineColors() {
+    const lineHex = this.getActiveLineHex();
+    if (this.floorRingMat) this.floorRingMat.color.setHex(lineHex);
+    this.structureLines.forEach((w) => {
+      w.material.color.setHex(lineHex);
+      w.material.opacity = w.userData.isCabin && state.garageXray ? 0.58 : 0.92;
+    });
+    const tr = fleet.find((t) => t.id === state.selectedTruckId) || fleet[0];
+    this.updatePartHighlights(tr);
+  }
+
+  applyXrayState() {
+    this.structureShellMats.forEach((m) => {
+      if (m.userData && m.userData.isCabin) {
+        m.opacity = state.garageXray ? 0.16 : 0.78;
+        m.needsUpdate = true;
+      }
+    });
+    this.structureLines.forEach((w) => {
+      if (w.userData.isCabin) {
+        w.material.opacity = state.garageXray ? 0.56 : 0.95;
+      }
+    });
+  }
+
+  updatePartHighlights(tr) {
+    const selected = state.selectedPartKey;
+    const baseLine = this.getActiveLineHex();
+
+    Object.keys(this.partGroups).forEach((key) => {
+      this.partGroups[key].forEach((mesh) => {
+        const mat = mesh.material;
+        const wire = mesh.userData.wire;
+        const isHotAlert = key === 'brakes' && tr && tr.partAnomalyActive && mesh.userData.isHotBrake;
+
+        if (isHotAlert) {
+          // Peça em anomalia térmica: preenchida em vermelho incandescente!
+          mat.color.setHex(0xef4444);
+          mat.emissive.setHex(0xff1e1e);
+          mat.emissiveIntensity = 0.95;
+          mat.opacity = 0.92;
+          if (wire) { wire.material.color.setHex(0xffffff); wire.material.opacity = 1.0; }
+        } else if (key === selected) {
+          // PEÇA SELECIONADA: PREENCHIDA SÓLIDA E SUPER EVIDENTE!
+          const fillHex = state.garageLineColor === 'white' ? 0xf97316 : 0xf97316;
+          mat.color.setHex(fillHex);
+          mat.emissive.setHex(fillHex);
+          mat.emissiveIntensity = 0.55;
+          mat.opacity = 0.88;
+          if (wire) { wire.material.color.setHex(0xffffff); wire.material.opacity = 1.0; }
+        } else {
+          // Peça não selecionada: apenas linhas limpas do blueprint
+          mat.color.setHex(baseLine);
+          mat.emissive.setHex(0x000000);
+          mat.emissiveIntensity = 0.0;
+          mat.opacity = 0.07;
+          if (wire) { wire.material.color.setHex(baseLine); wire.material.opacity = 0.85; }
+        }
+        mat.needsUpdate = true;
+      });
+    });
+  }
+
+  focusPart(partKey) {
+    const preset = PART_CAMERA_PRESETS[partKey];
+    if (!preset) return;
+
+    if (preset.xray && !state.garageXray) {
+      state.garageXray = true;
+      const btn = document.getElementById('btnToggleXray');
+      if (btn) btn.classList.add('active');
+      this.applyXrayState();
+    }
+
+    const twoPi = Math.PI * 2;
+    const delta = ((preset.yaw - this.cam.yaw) % twoPi + twoPi + Math.PI) % twoPi - Math.PI;
+    this.cam.goalYaw = this.cam.yaw + delta;
+    this.cam.goalPitch = preset.pitch;
+    this.cam.goalDist = preset.dist;
+    this.cam.goalTarget.set(preset.target[0], preset.target[1], preset.target[2]);
+
+    const tr = fleet.find((t) => t.id === state.selectedTruckId) || fleet[0];
+    this.updatePartHighlights(tr);
+  }
+
+  resetOverview() {
+    this.cam.goalYaw = 0.72;
+    this.cam.goalPitch = 0.26;
+    this.cam.goalDist = state.garageShowTrailer ? 9.8 : 6.6;
+    this.cam.goalTarget.set(state.garageShowTrailer ? -1.15 : -0.1, 1.48, 0);
+  }
+
+  syncTheme() {
+    const isDay = document.body.classList.contains('theme-day');
+    this.structureShellMats.forEach((m) => m.color.setHex(isDay ? 0xe2e8f0 : 0x090d14));
+    this.applyLineColors();
+  }
+
+  animate() {
+    requestAnimationFrame(() => this.animate());
+    if (!this.renderer || state.mainView !== 'inspector') return;
+
+    const t = this.clock.getElapsedTime();
+    if (state.garageAutoSpin && !this.dragging) {
+      this.cam.goalYaw += 0.0045;
+    }
+
+    this.cam.yaw += (this.cam.goalYaw - this.cam.yaw) * 0.095;
+    this.cam.pitch += (this.cam.goalPitch - this.cam.pitch) * 0.095;
+    this.cam.dist += (this.cam.goalDist - this.cam.dist) * 0.095;
+    this.cam.target.lerp(this.cam.goalTarget, 0.095);
+
+    const cx = this.cam.target.x + this.cam.dist * Math.cos(this.cam.pitch) * Math.sin(this.cam.yaw);
+    const cy = this.cam.target.y + this.cam.dist * Math.sin(this.cam.pitch);
+    const cz = this.cam.target.z + this.cam.dist * Math.cos(this.cam.pitch) * Math.cos(this.cam.yaw);
+    this.camera.position.set(cx, cy, cz);
+    this.camera.lookAt(this.cam.target);
+
+    // Pulso suave no preenchimento da peça selecionada e pulso rápido em anomalia térmica
+    const tr = fleet.find((i) => i.id === state.selectedTruckId);
+    const selPulse = 0.48 + Math.sin(t * 4.5) * 0.22;
+    if (this.partGroups[state.selectedPartKey]) {
+      this.partGroups[state.selectedPartKey].forEach((mesh) => {
+        if (!(state.selectedPartKey === 'brakes' && tr && tr.partAnomalyActive && mesh.userData.isHotBrake)) {
+          mesh.material.emissiveIntensity = selPulse;
+        }
+      });
+    }
+    if (tr && tr.partAnomalyActive && this.partGroups.brakes) {
+      this.partGroups.brakes.forEach((mesh) => {
+        if (mesh.userData.isHotBrake) {
+          mesh.material.emissiveIntensity = 0.85 + Math.sin(t * 9.0) * 0.5;
+        }
+      });
+    }
+
+    this.renderer.render(this.scene, this.camera);
+  }
+}
+
+function toggleGarageLineColor() {
+  state.garageLineColor = state.garageLineColor === 'orange' ? 'white' : 'orange';
+  const lbl = document.getElementById('lineColorLabel');
+  if (lbl) lbl.textContent = state.garageLineColor === 'orange' ? 'Linhas' : 'Brancas';
+  if (garage3D) garage3D.applyLineColors();
+}
+
+function toggleGarageTrailer() {
+  state.garageShowTrailer = !state.garageShowTrailer;
+  const btn = document.getElementById('btnToggleTrailer');
+  if (btn) btn.classList.toggle('active', state.garageShowTrailer);
+  if (garage3D) {
+    const tr = fleet.find((t) => t.id === state.selectedTruckId) || fleet[0];
+    garage3D.syncVehicle(tr);
+    garage3D.resetOverview();
+  }
+}
+
+function initGarage3DIfNeeded() {
+  if (!garage3D && window.THREE && document.getElementById('truck3dCanvas')) {
+    garage3D = new GarageTruck3DViewer('truck3dViewport', 'truck3dCanvas');
+    garage3D.syncTheme();
+  }
+}
+
+function toggleGarageXray() {
+  state.garageXray = !state.garageXray;
+  const btn = document.getElementById('btnToggleXray');
+  if (btn) btn.classList.toggle('active', state.garageXray);
+  if (garage3D) garage3D.applyXrayState();
+}
+
+function toggleGarageAutoSpin() {
+  state.garageAutoSpin = !state.garageAutoSpin;
+  const btn = document.getElementById('btnToggleAutoSpin');
+  if (btn) btn.classList.toggle('active', state.garageAutoSpin);
+}
+
+function resetGarageCamera() {
+  state.garageAutoSpin = false;
+  const btn = document.getElementById('btnToggleAutoSpin');
+  if (btn) btn.classList.remove('active');
+  if (garage3D) garage3D.resetOverview();
+}
+
+function syncInspectorVisualStateForTruck(tr) {
+  const label = document.getElementById('simPartLabel');
+  if (label) label.textContent = tr.partAnomalyActive ? 'Restaurar Saúde das Peças' : 'Simular Desgaste em Peça';
+  if (garage3D) garage3D.updatePartHighlights(tr);
+}
+
+const PART_TILE_ICONS = {
+  // 1. Motor Turbo-Diesel
+  engine: '<rect x="5" y="8" width="14" height="9" rx="2"/><path d="M9 8V5h6v3M3 11h2M19 11h2M8 17v2M16 17v2"/>',
+  // 2. Transmissão / Câmbio
+  gearbox: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>',
+  // 3. Tanques Diesel & Arla
+  tanks: '<path d="M4 20V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v14"/><path d="M15 10h2a2 2 0 0 1 2 2v4a1 1 0 0 0 2 0v-6l-3-3"/><path d="M3 20h13"/><rect x="7" y="7" width="5" height="4" rx="1"/>',
+  // 4. Antena Starlink LEO + RotaCAM
+  starlink: '<path d="M4 10a8 8 0 0 1 16 0"/><path d="M7.5 13a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="16.5" r="1.5"/><path d="M12 18v3M9 21h6"/>',
+  // 5. Quinta Roda & Engate
+  coupling: '<circle cx="12" cy="11" r="6"/><circle cx="12" cy="11" r="2"/><path d="M12 11l4.5 4.5M6 20h12"/>',
+  // 6. Sistema 24V / Bateria & Edge AI
+  battery: '<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5h2v2M15 7V5h2v2M12.5 10l-2 3.5h3l-2 3.5"/>',
+  // 7. Freios ABS/EBS (Disco + Pinça)
+  brakes: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M17.5 6.5a8 8 0 0 1 0 11" stroke-width="3"/>',
+  // 8. Conjunto de Pneus TPMS
+  tires: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/>'
+};
+
+function renderPartsList() {
+  const parts = getCurrentTruckParts();
+  document.getElementById('partsListContainer').innerHTML = parts
+    .map((p) => {
+      const isSelected = p.key === state.selectedPartKey;
+      const isDanger = p.health < 75;
+      const dotCls = p.health >= 90 ? 'dot-ok' : p.health >= 75 ? 'dot-warn' : 'dot-danger';
+      const iconPath = PART_TILE_ICONS[p.key] || PART_TILE_ICONS.engine;
+      return `
+        <button type="button"
+          class="part-tile-btn ${isSelected ? 'selected' : ''} ${isDanger ? 'tile-danger' : ''}"
+          onclick="selectPart('${p.key}')"
+          title="${p.num}. ${p.name} — ${p.health}% (${p.m1})"
+          aria-label="${p.num}. ${p.name}, integridade ${p.health}%">
+          <span class="part-tile-num mono-num">${p.num}</span>
+          <span class="part-tile-dot ${dotCls}"></span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPath}</svg>
         </button>`;
     })
     .join('');
 
-  const avgHealth = Math.round(truckParts.reduce((s, p) => s + p.health, 0) / truckParts.length);
+  const avgHealth = Math.round(parts.reduce((s, p) => s + p.health, 0) / parts.length);
   const badge = document.getElementById('overallHealthBadge');
   badge.textContent = `Integridade ${avgHealth}%`;
   badge.className = avgHealth >= 92 ? 'status-pill pill-emerald' : 'status-pill pill-amber';
 }
 
-function selectPart(partKey) {
+function selectPart(partKey, shouldFocusCamera = true) {
   state.selectedPartKey = partKey;
-  const p = truckParts.find((i) => i.key === partKey) || truckParts[0];
+  const parts = getCurrentTruckParts();
+  const p = parts.find((i) => i.key === partKey) || parts[0];
 
   document.getElementById('partDetailTitle').textContent = `${p.num}. ${p.name}`;
   document.getElementById('partDetailCode').textContent = p.code;
-  document.getElementById('partDetailBadge').textContent = p.health >= 85 ? `${p.health}% Íntegro` : `${p.health}% Atenção IA`;
-  document.getElementById('partDetailBadge').className = p.health >= 85 ? 'status-pill pill-emerald' : 'status-pill pill-danger';
+  document.getElementById('partDetailBadge').textContent = p.health >= 85 ? `${p.health}% Íntegro` : `${p.health}% Alerta`;
+  document.getElementById('partDetailBadge').className = p.health >= 85 ? 'gd-status-badge' : 'gd-status-badge pill-danger';
   document.getElementById('partDetailPct').textContent = `${p.health}%`;
   document.getElementById('partDetailPct').className = p.health >= 85 ? 'mono-num text-emerald' : 'mono-num text-danger';
 
@@ -1363,45 +3093,54 @@ function selectPart(partKey) {
   document.getElementById('partMetric3').textContent = p.m3;
   document.getElementById('partMetric4').textContent = p.m4;
   document.getElementById('partAiVerdict').textContent = p.verdict;
+
+  const focusEl = document.getElementById('stage3dFocusLabel');
+  if (focusEl) focusEl.textContent = `Foco: ${p.num}. ${p.name}`;
+
   renderPartsList();
+  if (garage3D) {
+    if (shouldFocusCamera) {
+      garage3D.focusPart(partKey);
+    } else {
+      const tr = fleet.find((t) => t.id === state.selectedTruckId) || fleet[0];
+      garage3D.updatePartHighlights(tr);
+    }
+  }
 }
 
 function simulatePartAnomaly() {
-  state.partAnomalyActive = !state.partAnomalyActive;
-  const brakes = truckParts.find((p) => p.key === 'brakes');
-  const wheelRect = document.getElementById('svgBrakeWheelHighlight');
-  const circle = document.getElementById('hotspotBrakesCircle');
+  const tr = fleet.find((i) => i.id === state.selectedTruckId) || fleet[0];
+  tr.partAnomalyActive = !tr.partAnomalyActive;
+  const parts = getCurrentTruckParts();
+  const brakes = parts.find((p) => p.key === 'brakes');
 
-  if (state.partAnomalyActive) {
+  if (tr.partAnomalyActive) {
     brakes.health = 62;
     brakes.m1 = 'Temp. Eixo 2 Dir: 214 °C';
     brakes.m3 = 'Lona direita: 24% (Gasta)';
     brakes.m4 = 'Revisar em até 180 km';
-    brakes.verdict = 'ALERTA PREDITIVO IA: Aquecimento assimétrico no tambor do 2º eixo direito da carreta. Ordem preventiva já reservada no próximo Hub.';
-    wheelRect.setAttribute('stroke', '#ef4444');
-    wheelRect.setAttribute('fill', '#7f1d1d');
-    circle.setAttribute('fill', '#ef4444');
-    document.getElementById('simPartLabel').textContent = 'Restaurar Saúde das Peças';
+    brakes.verdict = `ALERTA PREDITIVO IA (${tr.id}): Aquecimento assimétrico no tambor do 2º eixo direito. Ordem preventiva já reservada em ${tr.nextHubName}.`;
     document.getElementById('partAlertBadge').classList.remove('hidden');
+    syncInspectorVisualStateForTruck(tr);
+    renderGarageFleetStrip();
     selectPart('brakes');
-    showToast('IA Preditiva detectou aquecimento no Freio Eixo 2 (214 °C) antes de quebra na estrada!');
+    showToast(`IA Preditiva detectou aquecimento no Freio Eixo 2 do ${tr.id} (214 °C) antes de quebra na estrada!`);
   } else {
     brakes.health = 94;
     brakes.m1 = 'Temp. máx: 138 °C';
     brakes.m3 = 'Lonas: 82% vida';
     brakes.m4 = '18.600 km restantes';
     brakes.verdict = 'Temperatura simétrica em todos os tambores/discos.';
-    wheelRect.setAttribute('stroke', '#38bdf8');
-    wheelRect.setAttribute('fill', '#0f2942');
-    circle.setAttribute('fill', '#10b981');
-    document.getElementById('simPartLabel').textContent = 'Simular Desgaste Preditivo em Peça';
+    syncInspectorVisualStateForTruck(tr);
+    renderGarageFleetStrip();
     selectPart('brakes');
-    showToast('Manutenção concluída: todos os componentes 100% operacionais.');
+    showToast(`Manutenção concluída no ${tr.id}: todos os componentes 100% operacionais.`);
   }
 }
 
 function schedulePreventiveOrder() {
-  const p = truckParts.find((i) => i.key === state.selectedPartKey);
+  const parts = getCurrentTruckParts();
+  const p = parts.find((i) => i.key === state.selectedPartKey) || parts[0];
   const tr = fleet.find((i) => i.id === state.selectedTruckId) || fleet[0];
   showToast(`Check-up preventivo registrado para ${tr.id} (${tr.driver}) em ${tr.nextHubName}: ${p.name}.`);
 }
@@ -1418,10 +3157,10 @@ function switchCarPlayApp(app) {
 
   document.getElementById('cpScreenCam').classList.toggle('hidden', app !== 'cam');
   document.getElementById('cpScreenPhone').classList.toggle('hidden', app !== 'phone');
-  document.getElementById('cpScreenApps').classList.toggle('hidden', app !== 'apps');
 
-  ['Split', 'Map', 'Cam', 'Phone', 'Apps'].forEach((n) => {
-    document.getElementById(`cpBtn${n}`).classList.toggle('active', app === n.toLowerCase());
+  ['Split', 'Map', 'Cam', 'Phone'].forEach((n) => {
+    const btn = document.getElementById(`cpBtn${n}`);
+    if (btn) btn.classList.toggle('active', app === n.toLowerCase());
   });
 
   if (isMapOrSplit) {
@@ -1436,7 +3175,7 @@ function changeRadioStation(dir) {
 
 function toggleRadioPlay() {
   state.radioPlaying = !state.radioPlaying;
-  document.getElementById('btnPlayPauseRadio').textContent = state.radioPlaying ? 'Tocando' : 'Pausado';
+  document.getElementById('btnPlayPauseRadio').textContent = state.radioPlaying ? '⏸' : '▶';
 }
 
 function triggerCarPlayCall(title, spokenMsg) {
@@ -1452,6 +3191,45 @@ function triggerCarPlayCall(title, spokenMsg) {
 }
 
 // ==================== SIMULAÇÕES EM TEMPO REAL ====================
+function updateCarPlayPriorityAlertUI(isPriorityRisk) {
+  const secWidget = document.getElementById('cpWidgetSecurity');
+  const secHeading = document.getElementById('cpSecurityHeading');
+  const mediaWidget = document.getElementById('cpWidgetMedia');
+  const ackRiskBtn = document.getElementById('btnAckRisk');
+  if (!secWidget || !secHeading || !mediaWidget || !ackRiskBtn) return;
+
+  secWidget.classList.toggle('cp-widget-priority', isPriorityRisk);
+  mediaWidget.classList.toggle('hidden', isPriorityRisk);
+  ackRiskBtn.classList.toggle('hidden', !isPriorityRisk);
+  ackRiskBtn.disabled = false;
+  ackRiskBtn.textContent = 'Ok, ciente do desvio seguro';
+  secHeading.textContent = isPriorityRisk
+    ? 'ALERTA PRIORITÁRIO DE SEGURANÇA'
+    : 'Próxima Parada';
+  secHeading.className = isPriorityRisk ? 'text-danger cp-stop-title' : 'text-accent cp-stop-title';
+}
+
+function ackPriorityRiskAlert() {
+  const ackRiskBtn = document.getElementById('btnAckRisk');
+  const mediaWidget = document.getElementById('cpWidgetMedia');
+  if (ackRiskBtn) {
+    ackRiskBtn.textContent = 'Desvio confirmado ✓';
+    ackRiskBtn.disabled = true;
+  }
+  if (mediaWidget) mediaWidget.classList.remove('hidden');
+  showToast('Motorista confirmou recebimento do desvio seguro pela BR-040.');
+}
+
+function speakPriorityAlert(text) {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'pt-BR';
+    u.rate = 1.02;
+    window.speechSynthesis.speak(u);
+  }
+}
+
 function simulateRiskEvent() {
   state.riskActive = !state.riskActive;
   const cam01 = fleet[0];
@@ -1464,27 +3242,40 @@ function simulateRiskEvent() {
     cam01.securityMsg = 'ALERTA 22h: Rota desviada automaticamente evitando risco e chuva forte na BR-116 Serra.';
 
     document.getElementById('latencyReadout').textContent = '168 ms';
-    document.getElementById('kpiRisk').textContent = `${score} → 19 / 100`;
+    document.getElementById('kpiRisk').textContent = `${score} → 19`;
     document.getElementById('kpiRiskSub').textContent = 'BR-116 Serra interditada (22h) · Desvio ativo';
-    document.getElementById('simRiskLabel').textContent = 'Restaurar Rota Original';
+    document.getElementById('simRiskLabel').textContent = 'Restaurar Rota';
     document.getElementById('driverAlertBadge').classList.remove('hidden');
 
     document.getElementById('gmapCardEta').textContent = '6 h 02 min (522 km)';
-    document.getElementById('gmapCardEta').className = 'gmap-eta-alert mono-num';
+    document.getElementById('gmapCardEta').className = 'map-eta-pill alert mono-num';
     document.getElementById('gmapCardVia').textContent = 'Desvio Seguro via BR-040 · Evitando risco 22h na Serra';
+
+    const alertBar = document.getElementById('liveAlertBanner');
+    if (alertBar) alertBar.classList.add('alert-active');
+    const alertTitle = document.getElementById('liveAlertTitle');
+    if (alertTitle) alertTitle.textContent = 'Bloqueio BR-116 Serra (22h) · Desvio seguro BR-040 ativo para CAM-01';
+    const alertBadge = document.getElementById('liveAlertBadge');
+    if (alertBadge) alertBadge.textContent = '+44 min · Risco 19/100';
 
     if (state.selectedTruckId === 'CAM-01') {
       document.getElementById('signDistText').textContent = '350 m';
       document.getElementById('signRoadCode').textContent = 'Desvio Seguro · BR-040';
       document.getElementById('signRoadName').textContent = 'Pegue a saída patrulhada à direita';
       document.getElementById('driverSecurityText').textContent = cam01.securityMsg;
+      updateCarPlayPriorityAlertUI(true);
     }
+
+    speakPriorityAlert(
+      `Atenção ${cam01.driver}. Bloqueio por risco e chuva forte na Serra da BR-116 às 22 horas. Rota desviada automaticamente pela BR-040 para sua segurança.`
+    );
 
     state.showRisk = true;
     document.getElementById('btnLayerRisk').classList.add('active');
+    renderTrackingList();
     towerGmap.setCenter(-22.65, -44.2, 8);
     carplayGmap.render();
-    showToast(`Risco ${score}/100 na Serra às 22h! Rota do CAM-01 desviada em 168 ms.`);
+    showToast(`Risco ${score}/100 na Serra às 22h! Rota do CAM-01 desviada em 168 ms com aviso de voz na cabine.`);
   } else {
     cam01.waypoints = cam01.baseWaypoints.slice();
     cam01.arc = buildArcMetrics(cam01.waypoints);
@@ -1492,16 +3283,24 @@ function simulateRiskEvent() {
     cam01.securityMsg = 'Trajeto monitorado via satélite · Pista expressa da Dutra liberada.';
 
     document.getElementById('latencyReadout').textContent = '142 ms';
-    document.getElementById('kpiRisk').textContent = '18 / 100';
+    document.getElementById('kpiRisk').textContent = '18/100';
     document.getElementById('kpiRiskSub').textContent = 'Trânsito Google ao vivo sincronizado';
-    document.getElementById('simRiskLabel').textContent = 'Simular Risco / Recálculo IA';
+    document.getElementById('simRiskLabel').textContent = 'Simular Risco IA';
 
     document.getElementById('gmapCardEta').textContent = '5 h 18 min (439 km)';
-    document.getElementById('gmapCardEta').className = 'gmap-eta-green mono-num';
+    document.getElementById('gmapCardEta').className = 'map-eta-pill mono-num';
     document.getElementById('gmapCardVia').textContent = 'Via BR-116 (Rod. Pres. Dutra) · R$ 4,88/km';
+
+    const alertBar = document.getElementById('liveAlertBanner');
+    if (alertBar) alertBar.classList.remove('alert-active');
+    const alertTitle = document.getElementById('liveAlertTitle');
+    if (alertTitle) alertTitle.textContent = 'Monitoramento BR-116 ativo · Sem bloqueios na serra (Trânsito livre)';
+    const alertBadge = document.getElementById('liveAlertBadge');
+    if (alertBadge) alertBadge.textContent = 'Risco 18 / 100';
 
     state.showRisk = false;
     document.getElementById('btnLayerRisk').classList.remove('active');
+    updateCarPlayPriorityAlertUI(false);
     selectTruck(state.selectedTruckId);
     showToast('Trecho liberado. Rota principal BR-116 restaurada.');
   }
@@ -1518,9 +3317,11 @@ function allocateReturnFreight() {
   cam04.health = 'Retorno Alocado';
   cam04.aiNote = 'Carga de 18t alocada em Uberlândia (+R$ 6.400 líquidos)';
   cam04.hubNotice = 'Coleta confirmada na Doca B em Uberlândia (+R$ 6.400 líquidos garantidos).';
+  truckPartsByVehicle['CAM-04'] = createTruckPartsForVehicle(cam04);
 
   state.savingsTotal += 6400;
   updateFleetKpis();
+  updateFleetStatusCounts();
   populateTruckSelectors();
 
   document.getElementById('kpiBackhaul').textContent = '96,8%';
@@ -1528,7 +3329,7 @@ function allocateReturnFreight() {
   document.getElementById('backhaulTag').textContent = 'Alocado';
   document.getElementById('backhaulTag').className = 'status-pill pill-emerald';
   const btn = document.getElementById('btnMatchBackhaul');
-  btn.textContent = 'Carga Alocada no CAM-04 (Enviado ao Multimídia)';
+  btn.textContent = 'Alocado ✓';
   btn.disabled = true;
 
   selectTruck('CAM-04');
@@ -1548,16 +3349,61 @@ function authorizeVucTransshipment() {
 
   state.savingsTotal += 2950;
   updateFleetKpis();
+  updateFleetStatusCounts();
   const btn = document.getElementById('btnAuthorizeVuc');
-  btn.textContent = '3 VUCs Reservados na Doca 02 (Guarulhos)';
+  btn.textContent = '3 VUCs OK ✓';
   btn.disabled = true;
   selectTruck('CAM-12');
   showToast('Baldeação confirmada para o CAM-12 (André Souza) no Hub Guarulhos.');
 }
 
+function confirmHubRelay() {
+  if (state.relayDone) return;
+  state.relayDone = true;
+  const cam01 = fleet.find((t) => t.id === 'CAM-01');
+  const cam08 = fleet.find((t) => t.id === 'CAM-08');
+
+  if (cam01) {
+    cam01.restMin = 240; // Nova janela de 4h conforme Lei 13.103/2015
+    cam01.hubNotice = 'Troca de semirreboque concluída no Hub Km 120 (Resende) · Jornada renovada (4h00).';
+    cam01.aiNote = 'Revezamento Hub Resende concluído · Carga seguindo 24h dentro da Lei do Descanso';
+  }
+  if (cam08) {
+    cam08.status = 'optimal';
+    cam08.restMin = 240;
+    cam08.health = 'Troca Concluída';
+    cam08.hubNotice = 'Semirreboque engatado no Hub Km 120 (Resende) · Prosseguindo para destino final.';
+    cam08.aiNote = 'Drop-and-hook concluído com CAM-01 (-40% ociosidade operacional)';
+  }
+
+  state.savingsTotal += 1850;
+  updateFleetKpis();
+  updateFleetStatusCounts();
+
+  const relayCountEl = document.getElementById('fleetCountRelay');
+  if (relayCountEl) relayCountEl.textContent = '0';
+  const btn = document.getElementById('btnConfirmRelay');
+  if (btn) {
+    btn.textContent = 'Troca OK ✓';
+    btn.disabled = true;
+  }
+
+  selectTruck('CAM-08');
+  focusSelectedTruckOnMap();
+  showToast('Revezamento RF05 concluído no Hub Km 120 (Resende): CAM-01 ↔ CAM-08 sincronizados dentro da Lei do Descanso!');
+}
+
 function toggleDayNightTheme() {
   const isDay = document.body.classList.toggle('theme-day');
   document.getElementById('themeBtnLabel').textContent = isDay ? 'Modo Noite' : 'Modo Sol';
+  const slot = document.getElementById('themeIconSlot');
+  if (slot) {
+    slot.setAttribute('data-icon', isDay ? 'moon' : 'sun');
+    mountIcons();
+  }
+  if (towerGmap) towerGmap.render();
+  if (carplayGmap) carplayGmap.render();
+  if (garage3D) garage3D.syncTheme();
 }
 
 function toggleSimulationSpeed() {
@@ -1565,10 +3411,10 @@ function toggleSimulationSpeed() {
   const nextIdx = (modes.indexOf(state.simSpeed) + 1) % modes.length;
   state.simSpeed = modes[nextIdx];
   const labels = {
-    1: 'Velocidade Frota: 1x (Real km/h)',
-    5: 'Velocidade Frota: 5x',
-    25: 'Velocidade Frota: 25x',
-    0: 'Frota Pausada'
+    1: '1x Real',
+    5: '5x Rápido',
+    25: '25x Turbo',
+    0: 'Pausado'
   };
   document.getElementById('simSpeedText').textContent = labels[state.simSpeed];
 }
@@ -1598,15 +3444,40 @@ function speakDriverGuidance() {
 }
 
 function toggleCameraExpand(camEl) {
-  camEl.classList.toggle('expanded');
+  const wasExpanded = camEl.classList.contains('expanded');
+  document.querySelectorAll('#cpScreenCam .cam-feed').forEach((el) => {
+    el.classList.remove('expanded');
+    const hint = el.querySelector('.cam-expand-hint');
+    if (hint) hint.textContent = 'Ampliar';
+  });
+  if (!wasExpanded) {
+    camEl.classList.add('expanded');
+    const hint = camEl.querySelector('.cam-expand-hint');
+    if (hint) hint.textContent = 'Reduzir';
+    camEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
 }
 
 function updateClocks() {
   const now = new Date();
   const hh = String(now.getHours()).padStart(2, '0');
   const mm = String(now.getMinutes()).padStart(2, '0');
+  const timeStr = `${hh}:${mm}`;
+  const months = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+  const dateStr = `${now.getDate()} ${months[now.getMonth()]}`;
+
   const el = document.getElementById('cpClock');
-  if (el) el.textContent = `${hh}:${mm}`;
+  if (el) el.textContent = timeStr;
+  const topT = document.getElementById('topClockTime');
+  if (topT) topT.textContent = timeStr;
+  const topD = document.getElementById('topClockDate');
+  if (topD) topD.textContent = dateStr;
+  const mapUpd = document.getElementById('mapUpdatedLabel');
+  if (mapUpd) {
+    const dd = String(now.getDate()).padStart(2, '0');
+    const mo = String(now.getMonth() + 1).padStart(2, '0');
+    mapUpd.textContent = `Atualizado em: ${timeStr} · ${dd}/${mo}`;
+  }
 }
 
 let toastTimer;
@@ -1636,6 +3507,11 @@ function animateRealisticFleet(now) {
       // Avança exatamente os metros correspondentes a (km/h / 3.6) * dt
       const metersDelta = (tr.liveSpeed / 3.6) * state.simSpeed * dt * tr.direction;
       tr.traveledMeters += metersDelta;
+
+      // Contagem regressiva contínua da Lei do Descanso (RF05)
+      if (tr.restMin > 0) {
+        tr.restMin = Math.max(0, tr.restMin - (dt * state.simSpeed) / 60);
+      }
 
       if (tr.traveledMeters >= tr.arc.totalMeters - 20) {
         tr.traveledMeters = tr.arc.totalMeters - 25;
@@ -1686,12 +3562,14 @@ function animateRealisticFleet(now) {
 function initSystem() {
   mountIcons();
   populateTruckSelectors();
+  updateFleetStatusCounts();
+  renderGarageFleetStrip();
   renderPartsList();
   selectPart('engine');
   updateFleetKpis();
   initGoogleRealtimeMaps();
   selectTruck('CAM-01');
-  document.getElementById('simSpeedText').textContent = 'Velocidade Frota: 1x (Real km/h)';
+  document.getElementById('simSpeedText').textContent = '1x Real';
   updateClocks();
   setInterval(updateClocks, 10000);
   lastFrameTime = performance.now();
