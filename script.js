@@ -124,7 +124,7 @@ const fleet = [
     link: 'Starlink LEO + 5G',
     health: 'Saúde 98%',
     healthPct: 98,
-    aiNote: 'IA GOAT: Reduzir p/ 70 km/h na subida (+4% diesel)',
+    aiNote: 'Track AI: Reduzir p/ 70 km/h na subida (+4% diesel)',
     driverTip: 'Mantenha 60 km/h no acesso à Dutra e estabilize em 70 km/h na subida para economizar 4% de diesel.',
     securityMsg: 'Trajeto monitorado via satélite · Pista expressa da Dutra liberada.',
     hubNotice: 'Parada no Hub Km 120 (Resende) p/ troca de carreta c/ CAM-08 · Vaga 04 reservada.',
@@ -680,7 +680,7 @@ function createTruckPartsForVehicle(tr) {
   const oilTemp = 88 + (fleet.indexOf(tr) % 5);
   return [
     { key: 'engine', num: 1, name: 'Motor Turbo-Diesel & Injeção', code: `SAE J1939 · ${tr.model}`, health: Math.min(100, baseH), m1: `${oilTemp} °C (Óleo normal)`, m2: '2,1 bar (Turbo OK)', m3: '0,14 g (Vibração limpa)', m4: '14.200 km p/ revisão', verdict: `Queima equilibrada no ${tr.id} (${tr.model}). Sem risco de falha mecânica.` },
-    { key: 'gearbox', num: 2, name: 'Transmissão Automatizada & Embreagem', code: 'Sensor TCU · Caixa 12 Velocidades', health: Math.max(90, baseH - 2), m1: '78 °C (Fluido OK)', m2: 'Desgaste disco: 12%', m3: 'Trocas suaves IA', m4: '38.000 km restantes', verdict: 'Trocas de marcha sincronizadas com a topografia pela IA GOAT, reduzindo desgaste.' },
+    { key: 'gearbox', num: 2, name: 'Transmissão Automatizada & Embreagem', code: 'Sensor TCU · Caixa 12 Velocidades', health: Math.max(90, baseH - 2), m1: '78 °C (Fluido OK)', m2: 'Desgaste disco: 12%', m3: 'Trocas suaves IA', m4: '38.000 km restantes', verdict: 'Trocas de marcha sincronizadas com a topografia pela Track AI, reduzindo desgaste.' },
     { key: 'tanks', num: 3, name: 'Tanques de Diesel Duplos & Arla 32', code: 'Sensor Ultrassônico/Capacitivo (±0,2%)', health: 99, m1: tr.tankDesc, m2: `Vazão: ${tr.kmL.toFixed(2).replace('.', ',')} km/L`, m3: 'Arla 32: 74% nível', m4: 'Zero vazamento/furto', verdict: `Curva de consumo do ${tr.id} compatível com a carga atual (${loadLabel}).` },
     { key: 'starlink', num: 4, name: 'Antena Starlink LEO + Câmeras RotaCAM', code: `SD-WAN · ${tr.link}`, health: 100, m1: 'Latência: 142 ms', m2: 'Uptime: 99,98%', m3: '4 Câmeras PoE IR OK', m4: 'Lentes limpas / REC', verdict: `Visibilidade 360° ativa no ${tr.id} via ${tr.link}.` },
     { key: 'coupling', num: 5, name: 'Quinta Roda, Pino-Rei & Suspensão Ar', code: 'Células de Carga por Eixo + Trava', health: Math.max(92, baseH - 1), m1: loadLabel, m2: 'Trava: Engatada OK', m3: 'Bolsas ar: 6,8 bar', m4: '22.500 km p/ lubrif.', verdict: `Peso distribuído uniformemente no ${tr.id}. Trava antifurto selada.` },

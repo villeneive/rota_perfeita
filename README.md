@@ -3,6 +3,7 @@
 Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de Controle Logística com IA Preditiva, Gêmeo Digital, Telemetria Satelital LEO e Multimídia de Cabine).
 
 - **Aplicação Web Pronta (HTML + CSS + JS Externos):** [`index.html`](./index.html) · [`style.css`](./style.css) · [`script.js`](./script.js)
+- **Documentação de Engenharia de Dados (Track AI & Proposta `PROP-TT-2026-012`):** [`DOCUMENTACAO_ENGENHARIA_DE_DADOS.md`](./DOCUMENTACAO_ENGENHARIA_DE_DADOS.md)
 
 ---
 
@@ -12,7 +13,7 @@ Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de 
 
 | Dor Operacional | Solução Rota Perfeita | Impacto / ROI Mensurável |
 |---|---|---|
-| Alto consumo de diesel e desgaste prematuro | Telemetria OBD-II/CAN J1939 + sensores capacitivos de tanque + Copiloto Eco-Driving IA GOAT | Redução de R$ 5,94/km para **R$ 4,82/km** (-18,8% a -21%) |
+| Alto consumo de diesel e desgaste prematuro | Telemetria OBD-II/CAN J1939 + sensores capacitivos de tanque + Copiloto Eco-Driving Track AI | Redução de R$ 5,94/km para **R$ 4,82/km** (-18,8% a -21%) |
 | Frete morto (retorno vazio ~38% das viagens) | Motor geoespacial de Match de Retorno em tempo real no corredor da rota | Ocupação de retorno elevada para **>94%** (+28% margem líquida) |
 | Roubo de carga e sinistros climáticos | Bloqueio dinâmico de rodovias por mancha criminal horária + radar meteorológico + trava satelital | **-92% em sinistros** e -35% no prêmio de seguro (RCTR-C/RC-DC) |
 | Ociosidade por Lei do Descanso (Lei 13.103/2015) | Orquestração *drop-and-hook* em Hubs de revezamento (troca de carreta/motorista) | Ativo rodando **22h/dia** legalmente (+40% giro de frota) |
@@ -22,7 +23,7 @@ Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de 
 
 ### 1.2 Stack Tecnológica Enterprise
 
-- **IA Preditiva ("IA GOAT") & Roteirização:** Cluster Cloud GPU NVIDIA H200 + NVIDIA cuOpt (VRP dinâmico `< 500 ms`) + PyTorch / TensorRT + Apache Kafka & Apache Flink.
+- **IA Preditiva ("Track AI") & Roteirização:** Cluster Cloud GPU NVIDIA H200 + NVIDIA cuOpt (VRP dinâmico `< 500 ms`) + PyTorch / TensorRT + Apache Kafka & Apache Flink.
 - **Digital Twin (Gêmeo Digital):** NVIDIA Omniverse / Azure Digital Twins sincronizado a 10 Hz por veículo (motor, freios, pneus TPMS, suspensão e consumo).
 - **Telemetria IoT & Borda (Edge AI):** Módulo embarcado NVIDIA Jetson Orin Nano + interface CAN-Bus SAE J1939 / OBD-II + sensor ultrassônico/capacitivo de diesel (`±0,2%`) + **RotaCAM** (4 câmeras PoE Full-HD IR com visão computacional ADAS/DMS).
 - **Conectividade Híbrida:** Antenas planas **Starlink Flat High Performance (LEO)** em movimento + Dual-SIM 5G Multi-Operadora com failover SD-WAN sub-segundo + cache SQLite criptografado em borda.
@@ -43,7 +44,7 @@ Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de 
 | Fase | Sprints | Entregáveis Principais | Marco |
 |---|---|---|---|
 | 1. Fundação & Telemetria Edge | Sprints 1–3 | Ingestão CAN/OBD-II + sensores de tanque, failover 5G/Starlink e segurança mTLS/TPM 2.0 | Telemetria Real-Time |
-| 2. Gêmeo Digital & IA GOAT | Sprints 4–6 | Réplica Digital Twin da frota, modelos preditivos de falha/consumo e motor NVIDIA cuOpt (`<500 ms`) | Motor Preditivo Ativo |
+| 2. Gêmeo Digital & Track AI | Sprints 4–6 | Réplica Digital Twin da frota, modelos preditivos de falha/consumo e motor NVIDIA cuOpt (`<500 ms`) | Motor Preditivo Ativo |
 | 3. Reversa, Hubs & Risco | Sprints 7–9 | Match de frete de retorno, orquestrador de revezamento/baldeação VUC e bloqueio dinâmico de risco | Torre de Controle Web |
 | 4. Cabine UX & Rollout Nacional | Sprints 10–12 | Multimídia GPS + RotaCAM validado pelas Heurísticas de Nielsen, piloto em 50 carretas e escala p/ 500 | **Go-Live Nacional** |
 
@@ -57,11 +58,11 @@ Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de 
 |---|---|---|
 | **RF01** | Telemetria e Consumo Real | Integrar sensores IoT no tanque e barramento OBD-II/CAN J1939 para calcular em tempo real o gasto exato em `R$/km`, ajustando a rota conforme peso atual (PBTC) e altimetria. |
 | **RF02** | Telemetria e Consumo Real | Analisar cubagem, peso e restrições municipais (ex: ZMRC) para recomendar baldeação de carreta pesada para caminhões menores (VUC/Toco) em hubs urbanos. |
-| **RF03** | IA "GOAT" Preditiva | Monitorar condução (RPM, frenagem brusca, inércia em rampa) via ML e orientar marcha/velocidade ideal na cabine em linguagem simples para economia de diesel. |
+| **RF03** | Track AI Preditiva | Monitorar condução (RPM, frenagem brusca, inércia em rampa) via ML e orientar marcha/velocidade ideal na cabine em linguagem simples para economia de diesel. |
 | **RF04** | Logística Reversa & Hubs | Identificar caminhões em retorno vazio (frete morto) e alocar cargas compatíveis em tempo real no corredor da rota, rateando o custo operacional. |
 | **RF05** | Logística Reversa & Hubs | Calcular janelas e hubs estratégicos para troca de motoristas ou desengate rápido de semirreboques (*drop-and-hook*), operando 24h sem violar a Lei 13.103/2015. |
 | **RF06** | Gestão de Risco Dinâmico | Cruzar manchas criminais por faixa horária, severidade climática e tráfego para bloquear rotas perigosas (ex: madrugada/tempestade) e desviar automaticamente. |
-| **RF07** | IA "GOAT" Preditiva | Processar sinais térmicos/vibração do motor e freios junto às 4 câmeras **RotaCAM** para manutenção preditiva antes de pane na rodovia e eliminação de pontos cegos. |
+| **RF07** | Track AI Preditiva | Processar sinais térmicos/vibração do motor e freios junto às 4 câmeras **RotaCAM** para manutenção preditiva antes de pane na rodovia e eliminação de pontos cegos. |
 | **RF08** | Multimídia do Motorista | Exibir guia visual de faixa estilo rodoviário e avisos sonoros/visuais não-técnicos na central multimídia, seguindo as Heurísticas de Usabilidade de Nielsen. |
 
 ### 2.2 Requisitos Não-Funcionais (RNF01 a RNF05)
@@ -86,7 +87,7 @@ $$C_{km} = \frac{CT_{rota}}{\sum_{i=1}^{n} d_i}$$
 
 $$SR(t) = \min\Big(100,\; 100 \cdot \big(0{,}35 \cdot I_{crim}(r,h) + 0{,}25 \cdot I_{clima}(r,t) + 0{,}20 \cdot V_{carga} + 0{,}10 \cdot F_{condutor}(t) + 0{,}10 \cdot S_{sombra}(r)\big)\Big)$$
 
-- **Gatilho de Bloqueio Automático (`RF06`):** Se $SR(t) \ge 70$, o trecho $r$ recebe bloqueio imediato no grafo e a IA GOAT recalcula desvio seguro em `< 500 ms`.
+- **Gatilho de Bloqueio Automático (`RF06`):** Se $SR(t) \ge 70$, o trecho $r$ recebe bloqueio imediato no grafo e a Track AI recalcula desvio seguro em `< 500 ms`.
 
 ---
 
@@ -97,7 +98,7 @@ $$SR(t) = \min\Big(100,\; 100 \cdot \big(0{,}35 \cdot I_{crim}(r,h) + 0{,}25 \cd
 flowchart LR
   MOT(["Motorista"])
   TOR(["Operador da Torre de Controle"])
-  GOAT(["Motor IA GOAT - Cloud GPU"])
+  TRACKAI(["Motor Track AI - Cloud GPU"])
   IOT(["Sensores IoT / OBD-II / RotaCAM"])
   EXT(["APIs Externas - Mapas, Clima, Risco"])
 
@@ -108,7 +109,7 @@ flowchart LR
       UC03["UC03: Planejar Rota Customizada"]
     end
 
-    subgraph MOD2["Modulo 2: IA GOAT e Gemeo Digital"]
+    subgraph MOD2["Modulo 2: Track AI e Gemeo Digital"]
       UC04["UC04: Orientar Conducao Eco-Driving"]
       UC05["UC05: Monitorar Integridade de Pecas 8 Subsistemas"]
       UC06["UC06: Prever Falha e Agendar Check-up em Hub"]
@@ -135,13 +136,13 @@ flowchart LR
   EXT --> UC07
   EXT --> UC09
 
-  GOAT --> UC01
-  GOAT --> UC02
-  GOAT --> UC04
-  GOAT --> UC06
-  GOAT --> UC07
-  GOAT --> UC08
-  GOAT --> UC09
+  TRACKAI --> UC01
+  TRACKAI --> UC02
+  TRACKAI --> UC04
+  TRACKAI --> UC06
+  TRACKAI --> UC07
+  TRACKAI --> UC08
+  TRACKAI --> UC09
 
   TOR --> UC01
   TOR --> UC02
@@ -241,7 +242,7 @@ classDiagram
     +Boolean bloqueado
   }
 
-  class MotorIAGoat {
+  class TrackAI {
     +Int latenciaMediaMs
     +calcularCustoRota(Caminhao cam, Rota rota) Float
     +calcularScoreRisco(Trecho trecho, Int hora) Int
@@ -303,11 +304,11 @@ classDiagram
   Rota "1" *-- "1..*" Trecho : compostaPor
   Caminhao "1" *-- "1" CentralCarPlay : embarca
   CentralCarPlay "1" o-- "0..*" AlertaCabine : exibe
-  MotorIAGoat ..> Rota : otimiza
-  MotorIAGoat ..> FreteRetorno : aloca
-  MotorIAGoat ..> HubRevezamento : agenda
-  MotorIAGoat ..> OrdemBaldeacaoVUC : recomenda
-  MotorIAGoat ..> AlertaCabine : emite
+  TrackAI ..> Rota : otimiza
+  TrackAI ..> FreteRetorno : aloca
+  TrackAI ..> HubRevezamento : agenda
+  TrackAI ..> OrdemBaldeacaoVUC : recomenda
+  TrackAI ..> AlertaCabine : emite
 ```
 
 ### 3.3 Diagrama de Sequência (Recálculo `<500 ms` por Risco, Frete de Retorno ou Falha Preditiva)
@@ -316,28 +317,28 @@ sequenceDiagram
   autonumber
   participant IOT as Sensores OBD-II / Starlink
   participant TWIN as Gemeo Digital (Cloud)
-  participant GOAT as Motor IA GOAT (GPU)
+  participant TRACKAI as Motor Track AI (GPU)
   participant TORRE as Torre de Controle Web
   participant CAR as Central CarPlay (Cabine)
 
   IOT->>TWIN: Telemetria criptografada mTLS/AES-256 (GPS, Peso, RPM, Temp. Freios)
-  TWIN->>GOAT: Atualiza estado do caminhao + consulta clima, risco e fretes
+  TWIN->>TRACKAI: Atualiza estado do caminhao + consulta clima, risco e fretes
 
   alt Score de Risco >= 70 (Ex: BR-116 Serra as 22h + Chuva)
-    GOAT->>GOAT: Bloqueia trecho e recalcula desvio BR-040 (< 500 ms)
-    GOAT-->>TORRE: Atualiza Mapa Brasil, banner de alerta e KPI Risco (86 -> 19)
-    GOAT-->>CAR: Push de rota desviada + Alerta simples + Leitura por voz
+    TRACKAI->>TRACKAI: Bloqueia trecho e recalcula desvio BR-040 (< 500 ms)
+    TRACKAI-->>TORRE: Atualiza Mapa Brasil, banner de alerta e KPI Risco (86 -> 19)
+    TRACKAI-->>CAR: Push de rota desviada + Alerta simples + Leitura por voz
     CAR-->>IOT: Confirma recebimento via link redundante 5G/Starlink
   else Retorno Vazio Detectado (CAM-04 na BR-050)
-    GOAT->>GOAT: Match geoespacial de carga 18t no corredor (< 500 ms)
-    GOAT-->>TORRE: Exibe oportunidade (+R$ 6.400 liquidos)
-    TORRE->>GOAT: Operador aprova alocacao do frete de retorno
-    GOAT-->>CAR: Atualiza parada de coleta (Uberlandia Doca B) no Guia de Rota
+    TRACKAI->>TRACKAI: Match geoespacial de carga 18t no corredor (< 500 ms)
+    TRACKAI-->>TORRE: Exibe oportunidade (+R$ 6.400 liquidos)
+    TORRE->>TRACKAI: Operador aprova alocacao do frete de retorno
+    TRACKAI-->>CAR: Atualiza parada de coleta (Uberlandia Doca B) no Guia de Rota
   else Anomalia Preditiva no Gemeo Digital (Freio Eixo 2 a 214 C)
-    TWIN->>GOAT: Sinaliza degradacao termica antes de pane
-    GOAT-->>TORRE: Destaca peca #7 em vermelho no Raio-X e alerta operador
+    TWIN->>TRACKAI: Sinaliza degradacao termica antes de pane
+    TRACKAI-->>TORRE: Destaca peca #7 em vermelho no Raio-X e alerta operador
     TORRE->>TWIN: Agenda check-up preventivo no proximo Hub
-    GOAT-->>CAR: Notifica motorista com orientacao simples de parada segura
+    TRACKAI-->>CAR: Notifica motorista com orientacao simples de parada segura
   end
 ```
 
@@ -360,7 +361,7 @@ stateDiagram-v2
   EmBaldeacaoVUC --> RetornoVazio: Carga transferida para VUCs
 
   EmRotaOtima --> RetornoVazio: Entrega final concluida sem carga de volta
-  RetornoVazio --> MatchAlocado: IA GOAT + Torre alocam frete de retorno (RF04)
+  RetornoVazio --> MatchAlocado: Track AI + Torre alocam frete de retorno (RF04)
   MatchAlocado --> EmRotaOtima: Coleta realizada no corredor
 
   RetornoVazio --> EmPatio: Retorno a base concluido
@@ -380,7 +381,7 @@ flowchart TB
   subgraph CLOUD["Camada Cloud Enterprise (SRS / Simulado)"]
     ING["Ingestao Streaming - Kafka / Flink"]
     DT["Gemeo Digital 10 Hz - 8 Subsistemas"]
-    AI["Motor IA GOAT - NVIDIA H200 / cuOpt < 500ms"]
+    AI["Motor Track AI - NVIDIA H200 / cuOpt < 500ms"]
     EXT["APIs Externas - Google Routes / OSRM / Clima / Risco"]
   end
 

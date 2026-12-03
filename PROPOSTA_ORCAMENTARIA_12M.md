@@ -62,7 +62,7 @@ Para garantir viabilidade financeira real sem comprometer a cobertura nacional:
 |---|---|---|---:|
 | **C.1** | **Plataforma Web Torre de Controle:** Painel geoespacial em tempo real, Gêmeo Digital 1:1, Match de Frete de Retorno e Gestão de Hubs/ZMRC | Projeto Fechado | `R$ 760.000,00` |
 | **C.2** | **Aplicação Embarcada CarPlay & Integração IoT:** Interface de cabine por motorista/placa, integração RotaCAM 4 câmeras e parser CAN J1939 | Projeto Fechado | `R$ 620.000,00` |
-| **C.3** | **Motor de IA Preditiva ("IA GOAT"):** Algoritmos de desgaste térmico/mecânico de peças, score horário de risco criminal/climático e Eco-Driving | Projeto Fechado | `R$ 490.000,00` |
+| **C.3** | **Motor de IA Preditiva ("Track AI"):** Algoritmos de desgaste térmico/mecânico de peças, score horário de risco criminal/climático e Eco-Driving | Projeto Fechado | `R$ 490.000,00` |
 | **C.4** | **Implantação, Integração ERP/TMS & Treinamento:** Conector fiscal/manifesto (MDF-e/CT-e), acompanhamento em pátio e capacitação de 650+ motoristas | Projeto Fechado | `R$ 350.000,00` |
 | **C.5** | **Licenciamento SaaS Truck Tracker & Suporte 24x7 (SLA 99,9%):** `R$ 110,00`/caminhão/mês × 650 caminhões × 12 meses (evolução contínua e Nível 3) | 12 × `R$ 71.500,00` | `R$ 858.000,00` |
 | — | **Subtotal Bloco C (Faturamento Bruto Equipe Truck Tracker — Ano 1)** | — | **`R$ 3.078.000,00`** |
