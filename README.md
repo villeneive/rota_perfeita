@@ -3,7 +3,8 @@
 Documentação executiva e de engenharia do sistema **Rota Perfeita** (Torre de Controle Logística com IA Preditiva, Gêmeo Digital, Telemetria Satelital LEO e Multimídia de Cabine).
 
 - **Aplicação Web Pronta (HTML + CSS + JS Externos):** [`index.html`](./index.html) · [`style.css`](./style.css) · [`script.js`](./script.js)
-- **Documentação de Engenharia de Dados (Track AI & Proposta `PROP-TT-2026-012`):** [`DOCUMENTACAO_ENGENHARIA_DE_DADOS.md`](./DOCUMENTACAO_ENGENHARIA_DE_DADOS.md)
+- **Proposta de Engenharia de Software (IFAC — SRS, UML & Viabilidade):** [`PROPOSTA_ENGENHARIA_DE_SOFTWARE.md`](./PROPOSTA_ENGENHARIA_DE_SOFTWARE.md) · [`Proposta_Engenharia_de_Software_Rota_Perfeita.pdf`](./Proposta_Engenharia_de_Software_Rota_Perfeita.pdf)
+- **Documentação de Engenharia de Dados (Track AI & Proposta `PROP-TT-2026-012`):** [`DOCUMENTACAO_ENGENHARIA_DE_DADOS.md`](./DOCUMENTACAO_ENGENHARIA_DE_DADOS.md) · [`Documentacao_Engenharia_de_Dados_Rota_Perfeita.pdf`](./Documentacao_Engenharia_de_Dados_Rota_Perfeita.pdf)
 
 ---
 
