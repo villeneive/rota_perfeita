@@ -391,13 +391,11 @@ stateDiagram-v2
 - **Framework Ágil:** **Scrum** com **12 Sprints de 2 semanas (24 semanas)** distribuídas nos **4 Marcos Físico-Financeiros** da `PROP-TT-2026-012`, seguidos de sustentação SaaS/DataOps até o Mês 12.
 - **Gestão de Configuração:** versionamento em **Git/GitHub** (`villeneive/rota_perfeita`), revisão de código por pares, validação de sintaxe (`node --check script.js`) e controle de contratos de dados via *Schema Registry*.
 
-### 8.2 Squad Dedicada de Implantação (Proposta `PROP-TT-2026-012` — 8 Profissionais)
-- `1` Arquiteto de Software Sênior / Tech Lead
-- `2` Engenheiros Full-Stack (Torre Web, Mapas & Integrações TMS)
-- `2` Engenheiros Mobile/CarPlay & Sistemas Embarcados CAN-Bus
-- `1` Engenheiro de Dados & Machine Learning (**Track AI** e Medallion Lakehouse)
-- `1` Especialista em UX Automotivo, QA & Homologação de Hardware
-- `1` Coordenador de Implantação em Campo & Suporte Nível 3
+### 8.2 Equipe de Desenvolvimento do Projeto (5 Desenvolvedores)
+O desenvolvimento do sistema e da documentação técnica do projeto **Rota Perfeita** é conduzido por **5 desenvolvedores** (2º Período de Sistemas para Internet — IFAC):
+- **Integrantes:** **Eduardo Amaro**, **Pedro Antunes**, **Sandro Rodrigo**, **Thierry Barrozo** e **Villeneive Dias**.
+- **Frentes técnicas cobertas pela equipe:** Arquitetura & Desenvolvimento Web (Torre de Controle e Mapas), Visualização 3D WebGL (`Three.js` / Gêmeo Digital) & UX de Cabine (`AppMotorista` CarPlay), Engenharia de Dados & Lógica Preditiva (**Track AI**), Engenharia de Requisitos & Modelagem UML, e Garantia de Qualidade (QA) & Documentação.
+*(Nota: na escala industrial da proposta comercial `PROP-TT-2026-012`, o Bloco C prevê ampliação para 8 profissionais dedicados durante os 12 meses de implantação em campo nos 650 caminhões e suporte Nível 3 24x7.)*
 
 ### 8.3 Estratégia de Testes e Qualidade (QA)
 1. **Testes Unitários e de Contrato:** validação de `calcRouteCost`, `calcRiskScore`, física geodésica (`Haversine`) e contrato `telemetry.can.raw.v1` (com *Dead Letter Queue* para pacotes inválidos).
